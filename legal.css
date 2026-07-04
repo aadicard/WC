@@ -1,0 +1,127 @@
+/* =========================================
+   PRIVACY POLICY PAGE
+========================================= */
+
+.privacy-policy-page{
+    padding:80px 20px;
+    background:#f8faf9;
+}
+
+.privacy-container{
+    max-width:1000px;
+    margin:auto;
+
+    background:#fff;
+
+    padding:60px;
+
+    border-radius:16px;
+
+    box-shadow:
+    0 8px 30px rgba(0,0,0,.06);
+}
+
+/* MAIN TITLE */
+
+.privacy-container h1{
+    font-size:42px;
+    color:#0f6b45;
+    margin-bottom:30px;
+    font-weight:700;
+}
+
+/* SECTION TITLES */
+
+.privacy-container h2{
+    margin-top:40px;
+    margin-bottom:15px;
+
+    color:#0f6b45;
+
+    font-size:28px;
+
+    font-weight:700;
+}
+
+.privacy-container h3{
+    margin-top:25px;
+    margin-bottom:10px;
+
+    font-size:20px;
+    color:#222;
+}
+
+/* PARAGRAPHS */
+
+.privacy-container p{
+    font-size:17px;
+    line-height:1.9;
+    color:#444;
+    margin-bottom:18px;
+}
+
+/* LISTS */
+
+.privacy-container ul{
+    margin:15px 0 25px 20px;
+}
+
+.privacy-container li{
+    margin-bottom:10px;
+    line-height:1.8;
+    color:#444;
+    font-size:16px;
+}
+
+/* CONTACT BOX */
+
+.privacy-contact-box{
+    background:#f4fbf8;
+
+    border-left:5px solid #0f6b45;
+
+    padding:25px;
+
+    border-radius:10px;
+
+    margin-top:15px;
+
+    line-height:1.9;
+}
+
+/* LINKS */
+
+.privacy-container a{
+    color:#0f6b45;
+    text-decoration:none;
+}
+
+.privacy-container a:hover{
+    text-decoration:underline;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .privacy-policy-page{
+        padding:50px 15px;
+    }
+
+    .privacy-container{
+        padding:30px 22px;
+    }
+
+    .privacy-container h1{
+        font-size:32px;
+    }
+
+    .privacy-container h2{
+        font-size:24px;
+    }
+
+    .privacy-container p,
+    .privacy-container li{
+        font-size:15px;
+    }
+}

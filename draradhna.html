@@ -1,0 +1,122 @@
+<!-- =====================================================
+     SCRIPTS
+===================================================== -->
+<script>
+function sendCombined(event) {
+    event.preventDefault();
+
+    const f = event.target;
+
+    const message =
+        `New Appointment Request:\n\n` +
+        `Name: ${f.name.value}\n` +
+        `Age: ${f.age.value}\n` +
+        `City: ${f.city.value}\n` +
+        `Phone: ${f.phone.value}\n` +
+        `Email: ${f.email.value}\n` +
+        `Symptoms: ${f.symptoms.value}\n` +
+        `Duration: ${f.duration.value}`;
+
+    // WhatsApp
+    const wa = `https://wa.me/918400000666?text=${encodeURIComponent(message)}`;
+    window.open(wa, "_blank");
+
+    // Email
+    const mail =
+        `mailto:drjitendrashuklamd@gmail.com?subject=New Appointment&body=${encodeURIComponent(message)}`;
+    window.location.href = mail;
+}
+</script>
+<script>
+  function toggleSidebar() {
+    const sidebar = document.getElementById("contactSidebar");
+    const toggleBtn = document.getElementById("sidebarToggle");
+
+    sidebar.classList.toggle("active");
+
+    if (sidebar.classList.contains("active")) {
+      toggleBtn.innerHTML = "✕";
+    } else {
+      toggleBtn.innerHTML = "☰";
+    }
+  }
+</script>
+<script>
+  const backToTopBtn = document.getElementById("backToTop");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 400) {
+      backToTopBtn.style.display = "flex";
+    } else {
+      backToTopBtn.style.display = "none";
+    }
+  });
+
+  backToTopBtn.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
+<!-- MOBILE STICKY CTA -->
+<div class="mobile-sticky-cta">
+  <a href="tel:+918400000666" class="cta-call">
+    📞 Call Now for Appointment
+  </a>
+</div>
+<script>
+const sections = document.querySelectorAll("section[id]");
+const navLinks = document.querySelectorAll(".nav a");
+
+window.addEventListener("scroll", () => {
+
+    let current = "";
+
+    sections.forEach(section => {
+        const sectionTop = section.offsetTop - 150;
+
+        if(window.scrollY >= sectionTop){
+            current = section.getAttribute("id");
+        }
+    });
+
+    navLinks.forEach(link => {
+
+        link.classList.remove("active");
+
+        if(link.getAttribute("href") === "#" + current){
+            link.classList.add("active");
+        }
+
+    });
+
+});
+</script>
+<script>
+document
+.getElementById("translateBtn")
+.addEventListener("click", function () {
+
+    const combo =
+    document.querySelector(".goog-te-combo");
+
+    if(combo){
+        combo.value = "hi";
+        combo.dispatchEvent(
+            new Event("change")
+        );
+    }
+});
+</script>
+<div id="google_translate_element"></div>
+<script src="js/mobile-menu.js"></script>
+<script src="js/scroll-animations.js"></script>
+<script src="js/footer-accordion.js"></script>
+<script src="js/include.js"></script>
+<script src="js/doctor-videos.js"></script>
+<script src="js/testimonial.js"></script>
+<script src="js/translate.js"></script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>

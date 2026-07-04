@@ -1,0 +1,152 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel"><head><!--[if gte mso 9]><xml><x:ExcelWorkbook><x:ExcelWorksheets><x:ExcelWorksheet><x:Name>Example Table</x:Name><x:WorksheetOptions><x:DisplayGridlines/></x:WorksheetOptions></x:ExcelWorksheet></x:ExcelWorksheets></x:ExcelWorkbook></xml><![endif]--></head><body><table>
+                        <div class="container">
+                            <table id="hdrData" style="width: 100%; align-content: space-around" class="table table-bordered">
+	<tbody><tr>
+		<td>
+                                        <label>Display Page</label>
+                                        <select name="ddlSelPage" onchange="javascript:setTimeout('__doPostBack(\'ddlSelPage\',\'\')', 0)" id="ddlSelPage" aria-label="Focus Sector Filter" style="width:60px;">
+			<option selected="selected" value="10">10</option>
+			<option value="50">50</option>
+			<option value="100">100</option>
+			<option value="200">200</option>
+			<option value="500">500</option>
+			<option value="1000">1000</option>
+
+		</select>
+                                    </td>
+		<td>
+                                        <label>Total Available Plots : <span id="lblPlotsNo">3780</span></label>
+                                    </td>
+		<td style="">
+                                        <label>&nbsp;</label>
+                                        <input name="expoExcle" type="button" id="expoExcle" class="dt-button  btn btn-success" onclick="tableToExcel('statisticsContent', 'Example Table')" value="Export to Excel">
+                                    </td>
+	</tr>
+</tbody></table>
+
+                            <div>
+	<table cellspacing="0" rules="all" class="table table-striped table-bordered table-hover request-table" border="1" id="grdPlotData" style="border-collapse:collapse;">
+		<tbody><tr>
+			<th align="center" scope="col">S.No</th><th scope="col">Proposed Sector</th><th scope="col">District</th><th scope="col">Industrial Area Name</th><th scope="col">Estimate Price(Per SQMTR)</th><th scope="col">Plot Number</th><th scope="col">Available Plot Size (SQMTR)</th><th scope="col">Total Estimated Cost (In Rupee)</th><th scope="col">Land Locator</th><th scope="col">Book Now</th>
+		</tr><tr>
+			<td>
+                                            <span id="grdPlotData_lblApplication_0">1</span>
+                                        </td><td> ELECTRONICS HARDWARE (includes items under Electronics, Electronic  Hardware and ESDM) </td><td>AGRA</td><td>Kosi Kalan</td><td>3350.00</td><td>E-12</td><td>841.00</td><td>
+                                            <span id="grdPlotData_totalcost_0">3221030</span>
+                                        </td><td>
+                                     <a id="grdPlotData_HyperLink12_0" class="btn btn-primary" href="https://onemapup.nic.in/upsida/map.aspx?UNIQUEPLOTID=136135E-122" target="_blank">GIS</a>
+
+                                         </td><td>
+                                            <a id="grdPlotData_lnkBookNow_0" class="btn btn-success" href="javascript:__doPostBack('grdPlotData$ctl02$lnkBookNow','')"><b>Nivesh Mitra</b></a>
+                                        </td>
+		</tr><tr>
+			<td>
+                                            <span id="grdPlotData_lblApplication_1">2</span>
+                                        </td><td>AUTOMOBILES (includes Automobile and Auto Components)</td><td>AGRA</td><td>Kosi Kalan</td><td>3350.00</td><td>E-12</td><td>841.00</td><td>
+                                            <span id="grdPlotData_totalcost_1">3221030</span>
+                                        </td><td>
+                                     <a id="grdPlotData_HyperLink12_1" class="btn btn-primary" href="https://onemapup.nic.in/upsida/map.aspx?UNIQUEPLOTID=136135E-122" target="_blank">GIS</a>
+
+                                         </td><td>
+                                            <a id="grdPlotData_lnkBookNow_1" class="btn btn-success" href="javascript:__doPostBack('grdPlotData$ctl03$lnkBookNow','')"><b>Nivesh Mitra</b></a>
+                                        </td>
+		</tr><tr>
+			<td>
+                                            <span id="grdPlotData_lblApplication_2">3</span>
+                                        </td><td>BIOTECHNOLOGY  CHEMICALS (includes chemicals, petrochemicals, Plastics and Allied  Products) </td><td>AGRA</td><td>Kosi Kalan</td><td>3350.00</td><td>E-12</td><td>841.00</td><td>
+                                            <span id="grdPlotData_totalcost_2">3221030</span>
+                                        </td><td>
+                                     <a id="grdPlotData_HyperLink12_2" class="btn btn-primary" href="https://onemapup.nic.in/upsida/map.aspx?UNIQUEPLOTID=136135E-122" target="_blank">GIS</a>
+
+                                         </td><td>
+                                            <a id="grdPlotData_lnkBookNow_2" class="btn btn-success" href="javascript:__doPostBack('grdPlotData$ctl04$lnkBookNow','')"><b>Nivesh Mitra</b></a>
+                                        </td>
+		</tr><tr>
+			<td>
+                                            <span id="grdPlotData_lblApplication_3">4</span>
+                                        </td><td>CAPITAL GOODS (including precision tools, light engineering, heavy  engineering, foundries, machine tools)</td><td>AGRA</td><td>Kosi Kalan</td><td>3350.00</td><td>E-12</td><td>841.00</td><td>
+                                            <span id="grdPlotData_totalcost_3">3221030</span>
+                                        </td><td>
+                                     <a id="grdPlotData_HyperLink12_3" class="btn btn-primary" href="https://onemapup.nic.in/upsida/map.aspx?UNIQUEPLOTID=136135E-122" target="_blank">GIS</a>
+
+                                         </td><td>
+                                            <a id="grdPlotData_lnkBookNow_3" class="btn btn-success" href="javascript:__doPostBack('grdPlotData$ctl05$lnkBookNow','')"><b>Nivesh Mitra</b></a>
+                                        </td>
+		</tr><tr>
+			<td>
+                                            <span id="grdPlotData_lblApplication_4">5</span>
+                                        </td><td>CHEMICALS (includes chemicals, petrochemicals, Plastics and Allied  Products)</td><td>AGRA</td><td>Kosi Kalan</td><td>3350.00</td><td>E-12</td><td>841.00</td><td>
+                                            <span id="grdPlotData_totalcost_4">3221030</span>
+                                        </td><td>
+                                     <a id="grdPlotData_HyperLink12_4" class="btn btn-primary" href="https://onemapup.nic.in/upsida/map.aspx?UNIQUEPLOTID=136135E-122" target="_blank">GIS</a>
+
+                                         </td><td>
+                                            <a id="grdPlotData_lnkBookNow_4" class="btn btn-success" href="javascript:__doPostBack('grdPlotData$ctl06$lnkBookNow','')"><b>Nivesh Mitra</b></a>
+                                        </td>
+		</tr><tr>
+			<td>
+                                            <span id="grdPlotData_lblApplication_5">6</span>
+                                        </td><td>CONSTRUCTION(includes construction materials like cement, ceramic, stones  etc)</td><td>AGRA</td><td>Kosi Kalan</td><td>3350.00</td><td>E-12</td><td>841.00</td><td>
+                                            <span id="grdPlotData_totalcost_5">3221030</span>
+                                        </td><td>
+                                     <a id="grdPlotData_HyperLink12_5" class="btn btn-primary" href="https://onemapup.nic.in/upsida/map.aspx?UNIQUEPLOTID=136135E-122" target="_blank">GIS</a>
+
+                                         </td><td>
+                                            <a id="grdPlotData_lnkBookNow_5" class="btn btn-success" href="javascript:__doPostBack('grdPlotData$ctl07$lnkBookNow','')"><b>Nivesh Mitra</b></a>
+                                        </td>
+		</tr><tr>
+			<td>
+                                            <span id="grdPlotData_lblApplication_6">7</span>
+                                        </td><td>DEFENCE AND AEROSPACE MANUFACTURING (includes Defence Sector  Manufacturing, Aerospace and Precision Manufacturing)</td><td>AGRA</td><td>Kosi Kalan</td><td>3350.00</td><td>E-12</td><td>841.00</td><td>
+                                            <span id="grdPlotData_totalcost_6">3221030</span>
+                                        </td><td>
+                                     <a id="grdPlotData_HyperLink12_6" class="btn btn-primary" href="https://onemapup.nic.in/upsida/map.aspx?UNIQUEPLOTID=136135E-122" target="_blank">GIS</a>
+
+                                         </td><td>
+                                            <a id="grdPlotData_lnkBookNow_6" class="btn btn-success" href="javascript:__doPostBack('grdPlotData$ctl08$lnkBookNow','')"><b>Nivesh Mitra</b></a>
+                                        </td>
+		</tr><tr>
+			<td>
+                                            <span id="grdPlotData_lblApplication_7">8</span>
+                                        </td><td>FOOD PROCESSING (includes Mega Food Parks, Food Parks, Beverages, etc)</td><td>AGRA</td><td>Kosi Kalan</td><td>3350.00</td><td>E-12</td><td>841.00</td><td>
+                                            <span id="grdPlotData_totalcost_7">3221030</span>
+                                        </td><td>
+                                     <a id="grdPlotData_HyperLink12_7" class="btn btn-primary" href="https://onemapup.nic.in/upsida/map.aspx?UNIQUEPLOTID=136135E-122" target="_blank">GIS</a>
+
+                                         </td><td>
+                                            <a id="grdPlotData_lnkBookNow_7" class="btn btn-success" href="javascript:__doPostBack('grdPlotData$ctl09$lnkBookNow','')"><b>Nivesh Mitra</b></a>
+                                        </td>
+		</tr><tr>
+			<td>
+                                            <span id="grdPlotData_lblApplication_8">9</span>
+                                        </td><td>GEMS AND JEWELLERY</td><td>AGRA</td><td>Kosi Kalan</td><td>3350.00</td><td>E-12</td><td>841.00</td><td>
+                                            <span id="grdPlotData_totalcost_8">3221030</span>
+                                        </td><td>
+                                     <a id="grdPlotData_HyperLink12_8" class="btn btn-primary" href="https://onemapup.nic.in/upsida/map.aspx?UNIQUEPLOTID=136135E-122" target="_blank">GIS</a>
+
+                                         </td><td>
+                                            <a id="grdPlotData_lnkBookNow_8" class="btn btn-success" href="javascript:__doPostBack('grdPlotData$ctl10$lnkBookNow','')"><b>Nivesh Mitra</b></a>
+                                        </td>
+		</tr><tr>
+			<td>
+                                            <span id="grdPlotData_lblApplication_9">10</span>
+                                        </td><td>IT &amp;ITeS</td><td>AGRA</td><td>Kosi Kalan</td><td>3350.00</td><td>E-12</td><td>841.00</td><td>
+                                            <span id="grdPlotData_totalcost_9">3221030</span>
+                                        </td><td>
+                                     <a id="grdPlotData_HyperLink12_9" class="btn btn-primary" href="https://onemapup.nic.in/upsida/map.aspx?UNIQUEPLOTID=136135E-122" target="_blank">GIS</a>
+
+                                         </td><td>
+                                            <a id="grdPlotData_lnkBookNow_9" class="btn btn-success" href="javascript:__doPostBack('grdPlotData$ctl11$lnkBookNow','')"><b>Nivesh Mitra</b></a>
+                                        </td>
+		</tr><tr>
+			<td colspan="10"><table>
+				<tbody><tr>
+					<td><span>1</span></td><td><a href="javascript:__doPostBack('grdPlotData','Page$2')">2</a></td><td><a href="javascript:__doPostBack('grdPlotData','Page$3')">3</a></td><td><a href="javascript:__doPostBack('grdPlotData','Page$4')">4</a></td><td><a href="javascript:__doPostBack('grdPlotData','Page$5')">5</a></td><td><a href="javascript:__doPostBack('grdPlotData','Page$6')">6</a></td><td><a href="javascript:__doPostBack('grdPlotData','Page$7')">7</a></td><td><a href="javascript:__doPostBack('grdPlotData','Page$8')">8</a></td><td><a href="javascript:__doPostBack('grdPlotData','Page$9')">9</a></td><td><a href="javascript:__doPostBack('grdPlotData','Page$10')">10</a></td><td><a href="javascript:__doPostBack('grdPlotData','Page$11')">...</a></td>
+				</tr>
+			</tbody></table></td>
+		</tr>
+	</tbody></table>
+</div>
+                            
+                        </div>
+                    </table></body></html>

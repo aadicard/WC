@@ -1,0 +1,311 @@
+/* ============================
+   DISEASE HERO
+============================ */
+
+.disease-hero {
+  position: relative;
+  background: url("../images/parkinsons-bg.jpg") center/cover no-repeat;
+  padding: 80px 40px;
+  color: #fff;
+}
+
+.disease-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.disease-hero-content {
+  position: relative;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.disease-hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.breadcrumb {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.breadcrumb span {
+  margin: 0 6px;
+}
+
+/* ============================
+   INTRO BOX
+============================ */
+
+.disease-intro {
+  padding: 60px 40px;
+  background: #f6f8f7;
+}
+
+.disease-intro-box {
+  max-width: 1200px;
+  margin: auto;
+  background: #fff;
+  border-radius: 14px;
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 40px;
+  padding: 40px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+}
+
+.intro-text h2 {
+  color: var(--green-dark);
+  margin-bottom: 15px;
+}
+
+.intro-text p {
+  margin-bottom: 14px;
+  line-height: 1.7;
+}
+
+.intro-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 14px;
+}
+
+.btn-call,
+.btn-book {
+  padding: 12px 22px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn-call {
+  background: #d43b3b;
+  color: #fff;
+}
+
+.btn-book {
+  background: var(--green-dark);
+  color: #fff;
+}
+
+.intro-media img {
+  width: 100%;
+  border-radius: 10px;
+}
+.disease-section {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 0 40px;
+}
+
+.disease-section.alt {
+  background: #f6f8f7;
+  padding: 50px 40px;
+}
+
+.disease-section h2 {
+  color: var(--green-dark);
+  margin-bottom: 15px;
+}
+
+.disease-section ul {
+  padding-left: 18px;
+}
+
+.disease-section li {
+  margin-bottom: 8px;
+}
+.disease-container{
+    display:grid;
+    grid-template-columns:1fr 360px;
+    gap:50px;
+    max-width:1400px;
+    margin:auto;
+    padding:60px 40px;
+}
+
+.sticky-appointment{
+    position:sticky;
+    top:140px;
+}
+
+.image-placeholder{
+    height:350px;
+    background:#eef3f0;
+    border:2px dashed #cdd8d2;
+    border-radius:16px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:30px 0;
+}
+
+.disease-banner{
+    height:450px;
+    background:#eef3f0;
+    border-radius:20px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:40px;
+}
+.disease-card{
+    background:#fff;
+    padding:25px;
+    border-radius:14px;
+    margin-bottom:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,.06);
+}
+
+.disease-card h3{
+    color:var(--green-dark);
+    margin-bottom:10px;
+}
+@media(max-width:992px){
+
+    .disease-container{
+        grid-template-columns:1fr;
+    }
+
+    .sticky-appointment{
+        position:static;
+    }
+}
+/* =========================================
+   RELATED CONDITIONS
+========================================= */
+
+.related-diseases{
+
+    padding:80px 40px;
+
+    background:#f6f8f7;
+}
+
+.related-diseases .section-header{
+
+    text-align:center;
+
+    margin-bottom:50px;
+}
+
+.related-diseases .section-tag{
+
+    display:inline-block;
+
+    color:var(--green-dark);
+
+    font-weight:600;
+
+    margin-bottom:12px;
+}
+
+.related-diseases h2{
+
+    font-size:38px;
+
+    color:#1f1f1f;
+}
+
+.related-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+    max-width:1200px;
+
+    margin:auto;
+}
+
+.related-card{
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:16px;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.08);
+
+    transition:.3s ease;
+
+    text-decoration:none;
+}
+
+.related-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.12);
+}
+
+.related-card h3{
+
+    color:var(--green-dark);
+
+    margin-bottom:10px;
+}
+
+.related-card p{
+
+    color:#666;
+
+    line-height:1.6;
+}
+/* =========================================
+   DISEASE CTA
+========================================= */
+
+.disease-cta{
+
+    background:#f6f8f7;
+
+    padding:60px;
+
+    border-radius:20px;
+
+    margin:70px 0;
+
+    text-align:center;
+}
+
+.disease-cta h2{
+
+    font-size:42px;
+
+    color:#222;
+
+    margin-bottom:20px;
+}
+
+.disease-cta p{
+
+    max-width:800px;
+
+    margin:auto;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#555;
+}
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .disease-intro-box {
+    grid-template-columns: 1fr;
+  }
+
+  .disease-hero h1 {
+    font-size: 30px;
+  }
+}
