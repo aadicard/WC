@@ -1,0 +1,597 @@
+/* ==========================================
+   DOCTOR HERO
+========================================== */
+
+.doctor-hero{
+
+    background:#f8fbf9;
+
+    padding:70px 40px;
+}
+
+.doctor-hero-container{
+
+    max-width:1400px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:380px 1fr;
+
+    gap:60px;
+
+    align-items:start;
+}
+
+.doctor-image-card{
+
+    background:#fff;
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+.doctor-image-card img{
+
+    width:100%;
+
+    display:block;
+}
+
+.doctor-contact-buttons{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    margin-top:25px;
+}
+
+.doctor-call-btn,
+.doctor-book-btn{
+
+    padding:16px;
+
+    border-radius:12px;
+
+    text-align:center;
+
+    font-weight:600;
+
+    text-decoration:none;
+}
+
+.doctor-call-btn{
+
+    background:#0f6b45;
+
+    color:#fff;
+}
+
+.doctor-book-btn{
+
+    background:#fff;
+
+    color:#0f6b45;
+
+    border:2px solid #0f6b45;
+}
+
+.doctor-breadcrumb{
+
+    font-size:14px;
+
+    margin-bottom:20px;
+
+    color:#777;
+}
+
+.doctor-breadcrumb a{
+
+    color:#0f6b45;
+
+    text-decoration:none;
+}
+
+.doctor-badge{
+
+    display:inline-block;
+
+    background:#e6f5ed;
+
+    color:#0f6b45;
+
+    padding:8px 18px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    margin-bottom:20px;
+}
+
+.doctor-info-section h1{
+
+    font-size:56px;
+
+    line-height:1.1;
+
+    color:#1f1f1f;
+
+    margin-bottom:10px;
+}
+
+.doctor-info-section h2{
+
+    color:#0f6b45;
+
+    font-size:24px;
+
+    margin-bottom:25px;
+}
+
+.doctor-intro{
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    color:#555;
+
+    max-width:850px;
+}
+
+.doctor-highlights{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+
+    margin-top:40px;
+}
+
+.highlight-card{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.05);
+}
+
+.highlight-card i{
+
+    font-size:26px;
+
+    color:#0f6b45;
+
+    margin-bottom:12px;
+}
+
+.highlight-card h3{
+
+    font-size:28px;
+
+    color:#0f6b45;
+
+    margin-bottom:8px;
+}
+
+.highlight-card p{
+
+    font-size:14px;
+
+    color:#666;
+}
+
+.doctor-expertise{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+    margin-top:40px;
+}
+
+.doctor-expertise span{
+
+    background:#fff;
+
+    border:1px solid #d8e6de;
+
+    padding:10px 18px;
+
+    border-radius:50px;
+
+    font-size:14px;
+
+    color:#0f6b45;
+
+    font-weight:500;
+}
+/* ==========================================
+   MAIN CONTENT
+========================================== */
+
+.doctor-content-section{
+
+    padding:80px 40px;
+}
+
+.doctor-content-container{
+
+    max-width:1400px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 380px;
+
+    gap:50px;
+}
+
+.doctor-content-card{
+
+    background:#fff;
+
+    padding:40px;
+
+    border-radius:24px;
+
+    margin-bottom:30px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.05);
+}
+
+.doctor-content-card h2{
+
+    color:#0f6b45;
+
+    margin-bottom:20px;
+
+    font-size:30px;
+}
+
+.doctor-content-card p{
+
+    color:#555;
+
+    line-height:1.9;
+
+    margin-bottom:15px;
+}
+
+/* LIST */
+
+.doctor-list{
+
+    padding-left:25px;
+}
+
+.doctor-list li{
+
+    margin-bottom:12px;
+
+    line-height:1.8;
+}
+
+/* SPECIALIZATION GRID */
+
+.specialization-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(2,minmax(200px,1fr));
+
+    gap:18px;
+}
+
+.specialization-item{
+
+    background:#f6faf8;
+
+    border:1px solid #dbe9e2;
+
+    padding:18px;
+
+    border-radius:14px;
+
+    color:#0f6b45;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.specialization-item:hover{
+
+    transform:translateY(-3px);
+
+    background:#eaf5ef;
+}
+
+/* CONSULTATION */
+
+.consultation-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+    gap:20px;
+}
+
+.consult-box{
+
+    background:#f8fbf9;
+
+    padding:25px;
+
+    border-radius:18px;
+}
+
+.consult-box i{
+
+    font-size:28px;
+
+    color:#0f6b45;
+
+    margin-bottom:15px;
+}
+
+.consult-box h3{
+
+    margin-bottom:10px;
+
+    color:#222;
+}
+
+/* SIDEBAR */
+
+.sticky-appointment{
+
+    position:sticky;
+
+    top:140px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .doctor-content-container{
+
+        grid-template-columns:1fr;
+    }
+
+    .sticky-appointment{
+
+        position:static;
+    }
+
+    .doctor-sidebar{
+
+        order:2;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .specialization-grid,
+    .consultation-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .doctor-content-section{
+
+        padding:50px 20px;
+    }
+
+}
+/* ==========================================
+   COMMON SECTION HEADER
+========================================== */
+
+.section-header{
+
+    text-align:center;
+
+    max-width:800px;
+
+    margin:0 auto 60px;
+}
+
+.section-header h2{
+
+    font-size:42px;
+
+    color:#1f1f1f;
+
+    margin:15px 0;
+}
+
+.section-header p{
+
+    color:#666;
+
+    line-height:1.8;
+}
+
+/* ==========================================
+   VIDEOS
+========================================== */
+
+.doctor-videos-section{
+
+    padding:100px 40px;
+
+    background:#f8fbf9;
+}
+
+.doctor-video-grid{
+
+    max-width:1400px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:30px;
+}
+
+.doctor-video-card{
+
+    background:#fff;
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.06);
+}
+
+.video-placeholder{
+
+    height:240px;
+
+    background:#e8f0ec;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    color:#777;
+}
+
+.doctor-video-card h3{
+
+    padding:25px;
+}
+
+/* ==========================================
+   SUCCESS STORIES
+========================================== */
+
+.doctor-success-stories{
+
+    padding:100px 40px;
+}
+
+.success-story-grid{
+
+    max-width:1400px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:25px;
+}
+
+.success-story-card{
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+}
+
+/* ==========================================
+   FAQ
+========================================== */
+
+.doctor-faq{
+
+    padding:100px 40px;
+
+    background:#f8fbf9;
+}
+
+.faq-container{
+
+    max-width:1000px;
+
+    margin:auto;
+}
+
+.faq-container details{
+
+    background:#fff;
+
+    margin-bottom:18px;
+
+    border-radius:16px;
+
+    padding:22px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.04);
+}
+
+.faq-container summary{
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    color:#0f6b45;
+}
+
+.faq-container p{
+
+    margin-top:15px;
+
+    color:#555;
+
+    line-height:1.8;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .doctor-video-grid,
+    .success-story-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .doctor-videos-section,
+    .doctor-success-stories,
+    .doctor-faq{
+
+        padding:70px 20px;
+    }
+
+}

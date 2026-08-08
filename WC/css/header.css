@@ -1,0 +1,390 @@
+/* =========================================================
+   TOP INFO BAR
+   ========================================================= */
+
+.top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: var(--green-dark);
+  color: var(--white);
+  font-size: 13px;
+  z-index: 1001;
+}
+
+.top-bar-left,
+.top-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 40px;
+}
+
+.top-bar a {
+  color: var(--white);
+  transition: opacity var(--transition-fast);
+}
+
+.top-bar a:hover {
+  opacity: 0.8;
+}
+
+.top-cta {
+  background: #e53935;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: bold;
+}
+.info-icon{
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:15px;
+
+    color:#ffffff;
+
+    margin-right:8px;
+
+    transition:.25s ease;
+}
+
+.info-item:hover .info-icon{
+
+    color:#d4f3e5;
+
+    transform:translateY(-1px);
+}
+.info-item{
+
+    display:flex;
+    align-items:center;
+
+    gap:6px;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    transition:.25s ease;
+}
+
+.info-item:hover{
+
+    color:#d4f3e5;
+}
+
+/* =========================================================
+   HEADER & NAVIGATION
+   ========================================================= */
+.header{
+    position: fixed;
+    top: 44px;
+    left: 0;
+
+    width: 100%;
+    height: 84px;
+
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+
+    padding:0 50px;
+
+    background:#f6f5f2;
+
+    border-bottom:1px solid rgba(0,0,0,.08);
+
+    box-shadow:0 2px 10px rgba(0,0,0,.05);
+
+    z-index:1000;
+}
+header.header{
+    margin-top:0 !important;
+}
+.hero-slider{
+    margin-top:0 !important;
+    padding-top:0 !important;
+}
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+.logo-link{
+  display:flex;
+  align-items:center;
+  text-decoration:none;
+  transform: translateY(8px);
+}
+
+.logo{
+  height:72px;
+  cursor:pointer;
+  transition:transform .25s ease;
+}
+
+.logo-link:hover .logo{
+  transform:scale(1.03);
+}
+
+/* =========================================================
+   NAVIGATION
+   ========================================================= */
+
+.nav{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:42px;
+    height:100%; transform: translateY(8px);
+}
+
+.nav a{
+    display:flex;
+    align-items:center;
+
+    height:100%;
+
+    color:var(--green-dark);
+
+    font-size:16px;
+
+    font-weight:600;
+
+    position:relative;
+
+    transition:
+        color .25s ease,
+        transform .25s ease;
+}
+
+/* Hover */
+
+.nav a:hover{
+    color:#0b5e3c;
+    transform:translateY(-1px);
+}
+
+/* Underline */
+
+.nav a::after{
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:18px;
+
+    width:0;
+    height:3px;
+
+    background:var(--green-dark);
+
+    border-radius:999px;
+
+    transition:width .25s ease;
+}
+
+.nav a:hover::after{
+    width:100%;
+}
+
+/* Active page */
+
+.nav a.active::after{
+    width:100%;
+}
+/* =========================================================
+   GOOGLE TRANSLATE
+   ========================================================= */
+
+.translate-btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+
+    min-width:95px;
+    height:38px;
+
+    padding:0 16px;
+
+    border:none;
+    border-radius:999px;
+
+    background:rgba(255,255,255,.15);
+
+    color:#fff;
+
+    font-size:13px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:all .25s ease;
+}
+
+.translate-btn:hover{
+    background:#fff;
+    color:var(--green-dark);
+    transform:translateY(-2px);
+}
+
+.translate-btn.active{
+    background:#ffffff;
+    color:var(--green-dark);
+}
+
+/* Hide Google widget */
+#google_translate_element{
+    display:none !important;
+}
+
+body{
+    top:0 !important;
+}
+
+iframe.skiptranslate{
+    visibility:hidden !important;
+    height:0 !important;
+}
+
+.goog-te-banner-frame{
+    visibility:hidden !important;
+    height:0 !important;
+}
+/* Hide Google branding */
+.goog-logo-link{
+    display:none !important;
+}
+
+.goog-te-gadget{
+    font-size:0 !important;
+}
+
+/* Remove Google-added spacing */
+body{
+    top:0 !important;
+}
+
+/* Hide translate tooltip */
+.goog-tooltip{
+    display:none !important;
+}
+
+.goog-tooltip:hover{
+    display:none !important;
+}
+
+.goog-text-highlight{
+    background:none !important;
+    box-shadow:none !important;
+}
+
+/* Hide popup frame */
+iframe.goog-te-banner-frame{
+    display:none !important;
+}
+/* =========================================================
+   APPOINTMENT BUTTON
+   ========================================================= */
+
+.top-cta{
+  background:#ef4444;
+
+  color:#fff !important;
+
+  padding:12px 24px;
+
+  border-radius:6px;
+
+  font-weight:700;
+
+  transition:all .25s ease;
+}
+
+.top-cta:hover{
+  background:#dc2626;
+
+  transform:translateY(-2px);
+}
+
+/* Remove underline from CTA button */
+
+.top-cta::after{
+  display:none;
+}
+/* =========================================
+   TABLET HEADER FIX
+========================================= */
+
+@media (min-width:768px) and (max-width:1024px) and (orientation:portrait) {
+
+  :root{
+    --top-bar-height:52px;
+    --main-header-height:80px;
+    --fixed-header-total:
+      calc(var(--top-bar-height) + var(--main-header-height));
+  }
+
+}
+
+@media (min-width:768px) and (max-width:1024px) and (orientation:landscape) {
+
+  :root{
+    --top-bar-height:56px;
+    --main-header-height:92px;
+    --fixed-header-total:
+      calc(var(--top-bar-height) + var(--main-header-height));
+  }
+
+}
+
+/* =========================================
+   MOBILE HEADER
+========================================= */
+
+@media (max-width:700px){
+
+  .nav{
+    display:none;
+  }
+
+  .top-bar{
+    display:none;
+  }
+
+  .header{
+    position:relative;
+    top:0;
+  }
+
+  body{
+    padding-top:0 !important;
+  }
+
+}
+
+/* =========================================
+   MOBILE LANDSCAPE
+========================================= */
+
+@media (max-width:1024px) and (orientation:landscape){
+
+  .top-bar{
+    display:none !important;
+  }
+
+  .header{
+    top:0;
+  }
+
+}

@@ -1,0 +1,2252 @@
+.contact-hero{
+
+    position:relative;
+
+    min-height:540px;
+
+    background:url("/images/contact-hero.webp") center center/cover no-repeat;
+
+    display:flex;
+
+    align-items:center;
+
+    overflow:hidden;
+}
+
+.hero-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(7,48,28,.82) 0%,
+        rgba(10,72,44,.72) 35%,
+        rgba(13,91,56,.30) 60%,
+        rgba(13,91,56,.05) 100%
+    );
+}
+
+.hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:1000px;
+
+    margin-left:7%;
+
+    color:#fff;
+}
+
+.breadcrumb{
+
+      margin-top:30px;
+
+    margin-bottom:28px;
+
+    font-size:15px;
+
+    opacity:.95;
+
+}
+
+.breadcrumb a{
+
+    color:#fff;
+
+    text-decoration:none;
+}
+
+.breadcrumb span{
+
+    margin:0 8px;
+}
+
+.hero-tag{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:40px;
+
+    letter-spacing:2px;
+
+    font-size:13px;
+
+    margin-bottom:20px;
+}
+
+.hero-content h1{
+
+    font-size:62px;
+
+    line-height:1.05;
+
+    margin-bottom:22px;
+
+    font-weight:700;
+}
+
+.hero-content h1 span{
+
+    display:block;
+
+    color:#8EE36A;
+}
+
+.hero-content p{
+
+    font-size:22px;
+
+    line-height:1.7;
+
+    margin-bottom:35px;
+
+    color:#edf7ef;
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:18px;
+}
+
+.hero-btn{
+
+    padding:16px 32px;
+
+    border-radius:60px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.35s;
+}
+
+.hero-btn.primary{
+
+    background:#1b8f53;
+
+    color:#fff;
+}
+
+.hero-btn.secondary{
+
+    background:#fff;
+
+    color:#147245;
+}
+
+.hero-btn:hover{
+
+    transform:translateY(-4px);
+}
+/* =========================================
+   CONTACT SECTION
+========================================= */
+
+.contact-section{
+
+    padding:80px 30px 100px;
+
+    background:#fcfdfc;
+}
+
+.section-heading{
+
+    text-align:center;
+
+    max-width:760px;
+
+    margin:0 auto 55px;
+}
+
+.section-heading h2{
+
+    font-size:42px;
+
+    color:#0f6b45;
+
+    margin-bottom:16px;
+}
+
+.section-heading p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#6b7280;
+}
+
+/* =========================================
+   GRID
+========================================= */
+
+.contact-options{
+
+    max-width:1380px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:250px 1fr 250px;
+
+    gap:36px;
+
+    align-items:start;
+}
+
+/* =========================================
+   SIDE PANELS
+========================================= */
+
+.contact-side{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+}
+
+.contact-side h3{
+
+    font-size:22px;
+
+    color:#0f6b45;
+
+    margin-bottom:8px;
+}
+
+/* =========================================
+   CONTACT CARDS
+========================================= */
+
+.contact-card{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+    padding:18px 20px;
+
+    background:#ffffff;
+
+    border:1px solid #edf3ef;
+
+    border-radius:16px;
+
+    text-decoration:none;
+
+    color:#222;
+
+    box-shadow:
+    0 3px 12px rgba(0,0,0,.04);
+
+    transition:
+    transform .25s ease,
+    box-shadow .25s ease,
+    border-color .25s ease;
+
+    overflow:hidden;
+}
+
+.contact-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:16px;
+
+    bottom:16px;
+
+    width:3px;
+
+    border-radius:999px;
+
+    background:#0f6b45;
+
+    opacity:.10;
+
+    transition:.25s;
+}
+
+.contact-card:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+    0 12px 28px rgba(15,107,69,.08);
+
+    border-color:#d7ebe0;
+}
+
+.contact-card:hover::before{
+
+    opacity:1;
+}
+
+.contact-card i{
+
+    width:48px;
+
+    height:48px;
+
+    flex-shrink:0;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#eef8f3;
+
+    color:#0f6b45;
+
+    font-size:20px;
+}
+
+.contact-card span{
+
+    display:block;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    margin-bottom:4px;
+}
+
+.contact-card small{
+
+    display:block;
+
+    color:#6b7280;
+
+    font-size:13px;
+
+    line-height:1.6;
+}
+
+.timing-card{
+
+    cursor:default;
+}
+
+.timing-card address{
+
+    font-style:normal;
+}
+
+/* =========================================
+   APPOINTMENT CARD
+========================================= */
+
+.appointment-wrapper{
+
+    width:100%;
+}
+
+.appointment-card{
+
+    background:#ffffff;
+
+    border:1px solid #edf3ef;
+
+    border-radius:24px;
+
+    padding:42px;
+
+    box-shadow:
+    0 10px 40px rgba(0,0,0,.05);
+}
+
+.appointment-card h3{
+
+    text-align:center;
+
+    color:#0f6b45;
+
+    font-size:34px;
+
+    margin-bottom:12px;
+}
+
+.contact-subtitle{
+
+    text-align:center;
+
+    color:#6b7280;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+}
+
+/* =========================================
+   FORM
+========================================= */
+
+.contact-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+.form-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+}
+
+.form-group label{
+
+    font-weight:600;
+
+    color:#374151;
+}
+
+.contact-form input,
+.contact-form textarea{
+
+    width:100%;
+
+    padding:15px 18px;
+
+    border:1px solid #dbe7df;
+
+    border-radius:12px;
+
+    background:#fff;
+
+    font-size:15px;
+
+    transition:.25s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+
+    outline:none;
+
+    border-color:#0f6b45;
+
+    box-shadow:
+    0 0 0 4px rgba(15,107,69,.08);
+}
+
+.contact-form textarea{
+
+    resize:vertical;
+
+    min-height:130px;
+}
+
+.consent{
+
+    font-size:14px;
+}
+
+.consent label{
+
+    display:flex;
+
+    gap:10px;
+
+    align-items:flex-start;
+}
+
+.contact-form button{
+
+    margin-top:10px;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#0f6b45;
+
+    color:#fff;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.25s;
+}
+
+.contact-form button:hover{
+
+    background:#0c5b3a;
+
+    transform:translateY(-2px);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media(max-width:1100px){
+
+    .contact-options{
+
+        grid-template-columns:1fr;
+    }
+
+    .contact-side{
+
+        max-width:650px;
+
+        width:100%;
+
+        margin:auto;
+    }
+
+    .appointment-card{
+
+        padding:32px;
+    }
+}
+
+@media(max-width:768px){
+
+    .contact-hero{
+
+        height:300px;
+    }
+
+    .contact-hero h1{
+
+        font-size:38px;
+    }
+
+    .contact-hero p{
+
+        font-size:17px;
+    }
+
+    .section-heading h2{
+
+        font-size:32px;
+    }
+
+    .appointment-card{
+
+        padding:24px;
+    }
+
+    .contact-card{
+
+        padding:16px;
+    }
+}
+/* =====================================================
+   QUICK CONTACT
+===================================================== */
+
+.quick-contact{
+
+    padding:100px 20px;
+
+    background:#f7faf8;
+}
+
+.contact-grid{
+
+    max-width:1300px;
+
+    margin:60px auto 0;
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+}
+
+/* CARD */
+
+.contact-box{
+
+    background:#ffffff;
+
+    border-radius:24px;
+
+    padding:38px;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    color:#1f2937;
+
+    border:1px solid #edf2ef;
+
+    box-shadow:
+    0 12px 35px rgba(0,0,0,.05);
+
+    transition:.35s;
+}
+
+.contact-box:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 24px 60px rgba(15,107,69,.10);
+}
+
+/* ICON */
+
+.contact-icon{
+
+    width:82px;
+
+    height:82px;
+
+    border-radius:50%;
+
+    margin:auto auto 26px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:34px;
+
+    transition:.35s;
+}
+
+.phone{
+
+    background:#eef8f3;
+
+    color:#0f6b45;
+}
+
+.whatsapp{
+
+    background:#ebfff1;
+
+    color:#25D366;
+}
+
+.email{
+
+    background:#f4f6ff;
+
+    color:#4F46E5;
+}
+
+.map{
+
+    background:#fff3ea;
+
+    color:#ff6a00;
+}
+
+.facebook{
+
+    background:#edf4ff;
+
+    color:#1877F2;
+}
+
+.youtube{
+
+    background:#fff1f1;
+
+    color:#ff0000;
+}
+
+.contact-box:hover .contact-icon{
+
+    transform:scale(1.08) rotate(-8deg);
+}
+
+.contact-box h3{
+
+    font-size:24px;
+
+    margin-bottom:10px;
+
+    color:#1f2937;
+}
+
+.contact-box p{
+
+    color:#667085;
+
+    line-height:1.8;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px){
+
+.contact-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:700px){
+
+.quick-contact{
+
+padding:70px 18px;
+
+}
+
+.contact-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.contact-box{
+
+padding:32px;
+
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:700px){
+
+.quick-contact{
+
+padding:70px 18px;
+
+}
+
+.section-heading h2{
+
+font-size:32px;
+
+}
+
+.quick-contact-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.quick-card{
+
+padding:30px;
+
+}
+
+}
+/* =====================================================
+   APPOINTMENT SECTION
+===================================================== */
+
+.appointment-section{
+
+    padding:110px 20px;
+
+    background:
+    linear-gradient(
+        180deg,
+        #ffffff,
+        #f7fbf9
+    );
+
+}
+
+.appointment-container{
+
+    max-width:1400px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1.25fr .75fr;
+
+    gap:45px;
+
+    align-items:start;
+}
+
+/* =====================================================
+   LEFT CARD
+===================================================== */
+
+.appointment-card{
+
+    background:#ffffff;
+
+    border-radius:28px;
+
+    padding:50px;
+
+    border:1px solid #e8efeb;
+
+    box-shadow:
+    0 25px 70px rgba(0,0,0,.06);
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.appointment-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:
+    linear-gradient(
+        90deg,
+        #0f6b45,
+        #23a56c
+    );
+
+}
+
+.appointment-card h2{
+
+    font-size:38px;
+
+    color:#1f2937;
+
+    margin:18px 0 16px;
+}
+
+.appointment-description{
+
+    color:#6b7280;
+
+    line-height:1.8;
+
+    margin-bottom:38px;
+}
+
+/* =====================================================
+   FORM
+===================================================== */
+
+.form-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:22px;
+}
+
+.form-group{
+
+    margin-bottom:24px;
+}
+
+.form-group label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    font-weight:600;
+
+    color:#374151;
+
+    font-size:15px;
+}
+
+.form-group input,
+.form-group textarea{
+
+    width:100%;
+
+    padding:18px 20px;
+
+    border-radius:16px;
+
+    border:1px solid #dce7e1;
+
+    background:#ffffff;
+
+    font-size:15px;
+
+    font-family:inherit;
+
+    transition:
+    border-color .3s,
+    box-shadow .3s,
+    transform .3s;
+}
+
+.form-group textarea{
+
+    resize:vertical;
+
+    min-height:150px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder{
+
+    color:#a0a7b3;
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+
+    outline:none;
+
+    border-color:#0f6b45;
+
+    box-shadow:
+    0 0 0 5px rgba(15,107,69,.08);
+
+}
+
+.form-consent{
+
+    margin:10px 0 35px;
+}
+
+.form-consent label{
+
+    display:flex;
+
+    gap:12px;
+
+    align-items:flex-start;
+
+    line-height:1.7;
+
+    color:#555;
+
+    font-size:14px;
+}
+
+.form-consent input{
+
+    margin-top:4px;
+}
+
+.appointment-btn{
+
+    width:100%;
+
+    height:60px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #0f6b45,
+        #188958
+    );
+
+    color:#ffffff;
+
+    font-size:17px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+}
+
+.appointment-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 20px 40px rgba(15,107,69,.22);
+}
+
+/* =====================================================
+   RIGHT SIDE
+===================================================== */
+
+.clinic-card{
+
+    background:#ffffff;
+
+    border-radius:28px;
+
+    padding:35px;
+
+    border:1px solid #e8efeb;
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.05);
+
+    position:sticky;
+
+    top:120px;
+}
+
+/* =====================================================
+   MAP
+===================================================== */
+
+.clinic-map{
+
+    overflow:hidden;
+
+    border-radius:22px;
+
+    margin-bottom:35px;
+}
+
+.clinic-map iframe{
+
+    width:100%;
+
+    height:320px;
+
+    border:none;
+}
+
+/* =====================================================
+   DETAILS
+===================================================== */
+
+.clinic-details{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+}
+
+.clinic-item{
+
+    display:flex;
+
+    gap:18px;
+
+    align-items:flex-start;
+}
+
+.clinic-item i{
+
+    width:54px;
+
+    height:54px;
+
+    border-radius:50%;
+
+    background:#eef8f3;
+
+    color:#0f6b45;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:20px;
+
+    flex-shrink:0;
+}
+
+.clinic-item strong{
+
+    display:block;
+
+    margin-bottom:6px;
+
+    color:#1f2937;
+}
+
+.clinic-item p{
+
+    margin:0;
+
+    line-height:1.8;
+
+    color:#667085;
+}
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.clinic-actions{
+
+    margin-top:35px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+}
+
+.clinic-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    height:56px;
+
+    border-radius:14px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.clinic-btn.primary{
+
+    background:#0f6b45;
+
+    color:#fff;
+}
+
+.clinic-btn.primary:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 16px 35px rgba(15,107,69,.25);
+}
+
+.clinic-btn.secondary{
+
+    border:2px solid #0f6b45;
+
+    color:#0f6b45;
+}
+
+.clinic-btn.secondary:hover{
+
+    background:#0f6b45;
+
+    color:#fff;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:1100px){
+
+.appointment-container{
+
+grid-template-columns:1fr;
+
+}
+
+.clinic-card{
+
+position:static;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.appointment-section{
+
+padding:70px 18px;
+
+}
+
+.appointment-card{
+
+padding:30px;
+
+}
+
+.clinic-card{
+
+padding:28px;
+
+}
+
+.form-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.appointment-card h2{
+
+font-size:30px;
+
+}
+
+}
+/* =====================================================
+   CLINIC CARD
+===================================================== */
+
+.clinic-card{
+
+    background:#ffffff;
+
+    border-radius:28px;
+
+    padding:35px;
+
+    border:1px solid #e8eeea;
+
+    box-shadow:
+    0 18px 50px rgba(0,0,0,.05);
+
+    position:sticky;
+
+    top:130px;
+}
+
+.clinic-card h2{
+
+    margin:18px 0 25px;
+
+    color:#1f2937;
+
+    font-size:30px;
+
+    line-height:1.35;
+}
+
+/* =====================================================
+   GOOGLE MAP
+===================================================== */
+
+.clinic-map{
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+    margin-bottom:30px;
+
+    border:1px solid #e8eeea;
+}
+
+.clinic-map iframe{
+
+    width:100%;
+
+    height:320px;
+
+    border:none;
+}
+
+/* =====================================================
+   CLINIC DETAILS
+===================================================== */
+
+.clinic-details{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:24px;
+
+    margin-bottom:35px;
+}
+
+.clinic-item{
+
+    display:flex;
+
+    gap:18px;
+
+    align-items:flex-start;
+}
+
+.clinic-item i{
+
+    width:52px;
+
+    height:52px;
+
+    border-radius:50%;
+
+    background:#eef8f3;
+
+    color:#0f6b45;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:20px;
+
+    flex-shrink:0;
+}
+
+.clinic-item strong{
+
+    display:block;
+
+    margin-bottom:6px;
+
+    color:#1f2937;
+}
+
+.clinic-item p{
+
+    margin:0;
+
+    line-height:1.7;
+
+    color:#667085;
+}
+
+/* =====================================================
+   DIRECTIONS BUTTON
+===================================================== */
+
+.directions-btn{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    width:100%;
+
+    height:56px;
+
+    border-radius:14px;
+
+    text-decoration:none;
+
+    color:#ffffff;
+
+    font-weight:700;
+
+    background:
+    linear-gradient(
+        135deg,
+        #0f6b45,
+        #168354
+    );
+
+    transition:.3s;
+}
+
+.directions-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 15px 35px rgba(15,107,69,.22);
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:1100px){
+
+    .appointment-container{
+
+        grid-template-columns:1fr;
+    }
+
+    .clinic-card{
+
+        position:static;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .appointment-section{
+
+        padding:70px 18px;
+    }
+
+    .appointment-card{
+
+        padding:28px;
+    }
+
+    .clinic-card{
+
+        padding:28px;
+    }
+
+    .appointment-card h2{
+
+        font-size:30px;
+    }
+
+    .clinic-card h2{
+
+        font-size:26px;
+    }
+
+    .form-grid{
+
+        grid-template-columns:1fr;
+    }
+
+}
+/* =====================================================
+   WHY CHOOSE US
+===================================================== */
+
+.why-us{
+
+    padding:110px 20px;
+
+    background:#f7fbf9;
+
+}
+
+.why-grid{
+
+    max-width:1350px;
+
+    margin:70px auto 0;
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:32px;
+
+}
+
+.why-card{
+
+    background:#ffffff;
+
+    border-radius:24px;
+
+    padding:42px 35px;
+
+    text-align:center;
+
+    border:1px solid #edf2ef;
+
+    box-shadow:
+    0 15px 45px rgba(0,0,0,.05);
+
+    transition:.35s;
+
+}
+
+.why-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 25px 60px rgba(15,107,69,.10);
+
+}
+
+.why-icon{
+
+    width:88px;
+
+    height:88px;
+
+    margin:auto auto 28px;
+
+    border-radius:50%;
+
+    background:
+    linear-gradient(
+        135deg,
+        #edf8f3,
+        #d9f2e5
+    );
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:#0f6b45;
+
+    font-size:34px;
+
+    transition:.35s;
+
+}
+
+.why-card:hover .why-icon{
+
+    background:#0f6b45;
+
+    color:#ffffff;
+
+    transform:rotate(-10deg);
+
+}
+
+.why-card h3{
+
+    font-size:24px;
+
+    margin-bottom:18px;
+
+    color:#1f2937;
+
+}
+
+.why-card p{
+
+    color:#667085;
+
+    line-height:1.9;
+
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media(max-width:1100px){
+
+.why-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:700px){
+
+.why-us{
+
+padding:70px 18px;
+
+}
+
+.why-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.why-card{
+
+padding:34px 28px;
+
+}
+
+}
+/* =====================================================
+   VISIT OUR CLINIC
+===================================================== */
+
+.visit-clinic{
+
+    padding:100px 20px;
+
+    background:#ffffff;
+}
+
+.visit-container{
+
+    max-width:1350px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:60px;
+
+    align-items:center;
+}
+
+/* IMAGE */
+
+.visit-image img{
+
+    width:100%;
+
+    height:620px;
+
+    object-fit:cover;
+
+    border-radius:28px;
+
+    box-shadow:
+    0 25px 70px rgba(0,0,0,.08);
+}
+
+/* CONTENT */
+
+.visit-content h2{
+
+    font-size:42px;
+
+    margin:18px 0 20px;
+
+    color:#1f2937;
+}
+
+.visit-content>p{
+
+    color:#667085;
+
+    line-height:1.9;
+
+    margin-bottom:40px;
+}
+
+/* FEATURES */
+
+.visit-features{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:28px;
+}
+
+.visit-item{
+
+    display:flex;
+
+    gap:18px;
+
+    align-items:flex-start;
+}
+
+.visit-item i{
+
+    width:56px;
+
+    height:56px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#edf8f3;
+
+    color:#0f6b45;
+
+    font-size:22px;
+
+    flex-shrink:0;
+}
+
+.visit-item strong{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:#1f2937;
+}
+
+.visit-item p{
+
+    margin:0;
+
+    color:#667085;
+
+    line-height:1.8;
+}
+
+/* BUTTONS */
+
+.visit-buttons{
+
+    display:flex;
+
+    gap:18px;
+
+    margin-top:45px;
+}
+
+.visit-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    text-decoration:none;
+
+    padding:16px 28px;
+
+    border-radius:14px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.visit-btn.primary{
+
+    background:#0f6b45;
+
+    color:#ffffff;
+}
+
+.visit-btn.primary:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 18px 35px rgba(15,107,69,.25);
+}
+
+.visit-btn.secondary{
+
+    border:2px solid #0f6b45;
+
+    color:#0f6b45;
+}
+
+.visit-btn.secondary:hover{
+
+    background:#0f6b45;
+
+    color:#ffffff;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px){
+
+.visit-container{
+
+grid-template-columns:1fr;
+
+}
+
+.visit-image img{
+
+height:420px;
+
+}
+
+}
+
+@media(max-width:700px){
+
+.visit-clinic{
+
+padding:70px 18px;
+
+}
+
+.visit-content h2{
+
+font-size:32px;
+
+}
+
+.visit-buttons{
+
+flex-direction:column;
+
+}
+
+.visit-btn{
+
+justify-content:center;
+
+}
+
+}
+/* =====================================================
+   TRUST STATS
+===================================================== */
+
+.stats-section{
+
+    padding:90px 20px;
+
+    background:#ffffff;
+
+}
+
+.stats-container{
+
+    max-width:1300px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:28px;
+
+}
+
+.stat-card{
+
+    background:#ffffff;
+
+    border-radius:24px;
+
+    padding:45px 25px;
+
+    text-align:center;
+
+    border:1px solid #edf2ef;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.05);
+
+    transition:.35s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 25px 60px rgba(15,107,69,.10);
+
+}
+
+.stat-icon{
+
+    width:82px;
+
+    height:82px;
+
+    margin:auto auto 25px;
+
+    border-radius:50%;
+
+    background:
+    linear-gradient(
+        135deg,
+        #edf8f3,
+        #d9f2e5
+    );
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:34px;
+
+    color:#0f6b45;
+
+    transition:.35s;
+
+}
+
+.stat-card:hover .stat-icon{
+
+    background:#0f6b45;
+
+    color:#fff;
+
+    transform:rotate(-8deg);
+
+}
+
+.stat-card h2{
+
+    font-size:42px;
+
+    color:#0f6b45;
+
+    margin-bottom:14px;
+
+}
+
+.stat-card p{
+
+    color:#667085;
+
+    line-height:1.8;
+
+}
+
+/* Tablet */
+
+@media(max-width:1000px){
+
+.stats-container{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:700px){
+
+.stats-section{
+
+padding:70px 18px;
+
+}
+
+.stats-container{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/* =====================================================
+   FAQ SECTION
+===================================================== */
+
+.faq-section{
+
+    padding:110px 20px;
+
+    background:#f8fbfa;
+
+}
+
+.faq-container{
+
+    max-width:950px;
+
+    margin:70px auto 0;
+
+}
+
+.faq-item{
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    margin-bottom:18px;
+
+    border:1px solid #e7efea;
+
+    box-shadow:
+    0 12px 35px rgba(0,0,0,.04);
+
+    transition:.3s;
+
+}
+
+.faq-item:hover{
+
+    box-shadow:
+    0 20px 45px rgba(15,107,69,.08);
+
+}
+
+.faq-question{
+
+    width:100%;
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:28px 30px;
+
+    font-size:19px;
+
+    font-weight:600;
+
+    color:#1f2937;
+
+    text-align:left;
+
+}
+
+.faq-question i{
+
+    color:#0f6b45;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.faq-answer{
+
+    max-height:0;
+
+    overflow:hidden;
+
+    transition:
+    max-height .4s ease,
+    padding .4s ease;
+
+}
+
+.faq-answer p{
+
+    padding:0 30px 30px;
+
+    line-height:1.9;
+
+    color:#667085;
+
+}
+
+.faq-item.active .faq-answer{
+
+    max-height:300px;
+
+}
+
+.faq-item.active .faq-question i{
+
+    transform:rotate(180deg);
+
+}
+
+@media(max-width:768px){
+
+.faq-section{
+
+padding:70px 18px;
+
+}
+
+.faq-question{
+
+font-size:17px;
+
+padding:22px;
+
+}
+
+.faq-answer p{
+
+padding:0 22px 22px;
+
+}
+
+}
+/* =====================================================
+   FINAL CTA
+===================================================== */
+
+.final-cta{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:110px 20px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #0f6b45,
+        #17784d,
+        #209260
+    );
+
+    text-align:center;
+
+    color:#ffffff;
+
+}
+
+/* ==========================================
+   PATTERN
+========================================== */
+
+.cta-pattern{
+
+    position:absolute;
+
+    inset:0;
+
+    opacity:.08;
+
+    background:
+
+    radial-gradient(circle at 20% 20%,
+    rgba(255,255,255,.18) 2px,
+    transparent 2px),
+
+    radial-gradient(circle at 80% 70%,
+    rgba(255,255,255,.14) 2px,
+    transparent 2px);
+
+    background-size:120px 120px;
+
+}
+
+/* ==========================================
+   CONTENT
+========================================== */
+
+.cta-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.final-cta h2{
+
+    font-size:52px;
+
+    line-height:1.2;
+
+    margin:22px 0;
+
+}
+
+.final-cta p{
+
+    font-size:20px;
+
+    line-height:1.9;
+
+    color:#edf8f2;
+
+    max-width:760px;
+
+    margin:auto auto 50px;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+.final-cta{
+
+padding:80px 18px;
+
+}
+
+.final-cta h2{
+
+font-size:36px;
+
+}
+
+.final-cta p{
+
+font-size:17px;
+
+}
+
+.cta-buttons{
+
+flex-direction:column;
+
+}
+
+.cta-btn{
+
+width:100%;
+
+}
+
+}

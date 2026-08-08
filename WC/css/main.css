@@ -1,0 +1,748 @@
+
+/* ==========================================================
+   CSS VARIABLES
+========================================================== */
+
+:root{
+
+    /* Brand Colors */
+
+    --green-dark:#0F6B45;
+    --green:#177245;
+    --green-light:#2DA56A;
+    --green-soft:#EAF7F0;
+
+    --accent:#F04A43;
+
+    /* Neutral */
+
+    --white:#ffffff;
+    --black:#000000;
+
+    --text-dark:#2B2B2B;
+    --text-medium:#5F6368;
+    --text-light:#8A9099;
+
+    --border:#E5E7EB;
+
+    --background:#ffffff;
+    --background-light:#F7FAF8;
+
+    /* Shadows */
+
+    --shadow-xs:0 2px 8px rgba(0,0,0,.05);
+
+    --shadow-sm:0 6px 20px rgba(0,0,0,.08);
+
+    --shadow-md:0 12px 35px rgba(0,0,0,.12);
+
+    --shadow-lg:0 25px 70px rgba(0,0,0,.16);
+
+    /* Radius */
+
+    --radius-sm:8px;
+
+    --radius-md:14px;
+
+    --radius-lg:22px;
+
+    --radius-xl:40px;
+
+    --radius-round:50%;
+
+    /* Transition */
+
+    --transition:.35s ease;
+
+    /* Header Heights */
+
+    --topbar-height:44px;
+
+    --header-height:76px;
+
+    --header-total:
+    calc(
+    var(--topbar-height)
+    +
+    var(--header-height)
+    );
+
+    /* Max Width */
+
+    --container:1320px;
+
+}
+/* ==========================================================
+   RESET
+========================================================== */
+
+*,
+*::before,
+*::after{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+/* ==========================================================
+   HTML
+========================================================== */
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+/* ==========================================================
+   BODY
+========================================================== */
+
+body{
+
+    font-family:
+    "Inter",
+    Arial,
+    Helvetica,
+    sans-serif;
+
+    color:var(--text-dark);
+
+    background:var(--background);
+
+    line-height:1.7;
+
+    overflow-x:hidden;
+
+    padding-top:120px;
+
+}
+/* ==========================================================
+   IMAGES
+========================================================== */
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+/* ==========================================================
+   LINKS
+========================================================== */
+
+a{
+
+    text-decoration:none;
+
+    transition:var(--transition);
+
+}
+/* ==========================================================
+   LISTS
+========================================================== */
+
+ul,
+ol{
+
+    list-style:none;
+
+}
+/* ==========================================================
+   BUTTONS
+========================================================== */
+
+button{
+
+    font:inherit;
+
+    border:none;
+
+    cursor:pointer;
+
+    background:none;
+
+}
+/* ==========================================================
+   FORM ELEMENTS
+========================================================== */
+
+input,
+textarea,
+select{
+
+    font:inherit;
+
+    outline:none;
+
+}
+/* ==========================================================
+   SECTIONS
+========================================================== */
+
+section{
+
+    scroll-margin-top:120px;
+
+}
+/* ==========================================================
+   CONTAINERS
+========================================================== */
+
+.container{
+
+    width:min(92%,1320px);
+
+    margin:auto;
+
+}
+
+.container-small{
+
+    width:min(90%,1100px);
+
+    margin:auto;
+
+}
+
+.container-wide{
+
+    width:min(95%,1500px);
+
+    margin:auto;
+
+}
+/* ==========================================================
+   COMMON SECTION SPACING
+========================================================== */
+
+.section{
+
+    padding:90px 0;
+
+}
+
+.section-small{
+
+    padding:60px 0;
+
+}
+
+.section-large{
+
+    padding:120px 0;
+
+}
+/* ==========================================================
+   DISPLAY UTILITIES
+========================================================== */
+
+.d-block{
+    display:block;
+}
+
+.d-inline{
+    display:inline;
+}
+
+.d-inline-block{
+    display:inline-block;
+}
+
+.d-flex{
+    display:flex;
+}
+
+.d-grid{
+    display:grid;
+}
+
+.d-none{
+    display:none;
+}
+/* ==========================================================
+   FLEX UTILITIES
+========================================================== */
+
+.flex-center{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.flex-between{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.flex-start{
+    display:flex;
+    align-items:center;
+    justify-content:flex-start;
+}
+
+.flex-end{
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+}
+
+.flex-column{
+    display:flex;
+    flex-direction:column;
+}
+
+.flex-wrap{
+    flex-wrap:wrap;
+}
+/* ==========================================================
+   GRID UTILITIES
+========================================================== */
+
+.grid-2{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+}
+
+.grid-3{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.grid-4{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+/* ==========================================================
+   TEXT ALIGNMENT
+========================================================== */
+
+.text-left{
+    text-align:left;
+}
+
+.text-center{
+    text-align:center;
+}
+
+.text-right{
+    text-align:right;
+}
+/* ==========================================================
+   WIDTH UTILITIES
+========================================================== */
+
+.w-100{
+    width:100%;
+}
+
+.h-100{
+    height:100%;
+}
+/* ==========================================================
+   BORDER RADIUS
+========================================================== */
+
+.radius-sm{
+    border-radius:var(--radius-sm);
+}
+
+.radius-md{
+    border-radius:var(--radius-md);
+}
+
+.radius-lg{
+    border-radius:var(--radius-lg);
+}
+
+.radius-xl{
+    border-radius:var(--radius-xl);
+}
+
+.radius-round{
+    border-radius:50%;
+}
+/* ==========================================================
+   SHADOW UTILITIES
+========================================================== */
+
+.shadow-xs{
+    box-shadow:var(--shadow-xs);
+}
+
+.shadow-sm{
+    box-shadow:var(--shadow-sm);
+}
+
+.shadow-md{
+    box-shadow:var(--shadow-md);
+}
+
+.shadow-lg{
+    box-shadow:var(--shadow-lg);
+}
+/* ==========================================================
+   BACKGROUND HELPERS
+========================================================== */
+
+.bg-white{
+    background:var(--white);
+}
+
+.bg-light{
+    background:var(--background-light);
+}
+
+.bg-green{
+    background:var(--green);
+}
+
+.bg-soft{
+    background:var(--green-soft);
+}
+/* ==========================================================
+   OVERFLOW
+========================================================== */
+
+.overflow-hidden{
+    overflow:hidden;
+}
+
+.position-relative{
+    position:relative;
+}
+
+.position-absolute{
+    position:absolute;
+}
+/* ==========================================================
+   OBJECT FIT
+========================================================== */
+
+.object-cover{
+    object-fit:cover;
+}
+
+.object-contain{
+    object-fit:contain;
+}
+/* ==========================================================
+   BUTTON SYSTEM
+========================================================== */
+
+.btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    cursor:pointer;
+
+    border:none;
+
+    transition:var(--transition);
+
+    white-space:nowrap;
+
+}
+/* ==========================================================
+   PRIMARY BUTTON
+========================================================== */
+
+.btn-primary{
+
+    background:var(--green);
+
+    color:var(--white);
+
+    padding:15px 34px;
+
+    border-radius:999px;
+
+    box-shadow:var(--shadow-sm);
+
+}
+
+.btn-primary:hover{
+
+    background:var(--green-dark);
+
+    transform:translateY(-3px);
+
+    box-shadow:var(--shadow-md);
+
+}
+/* ==========================================================
+   SECONDARY BUTTON
+========================================================== */
+
+.btn-secondary{
+
+    background:var(--white);
+
+    color:var(--green);
+
+    border:2px solid var(--green);
+
+    padding:15px 34px;
+
+    border-radius:999px;
+
+}
+
+.btn-secondary:hover{
+
+    background:var(--green-soft);
+
+}
+/* ==========================================================
+   OUTLINE BUTTON
+========================================================== */
+
+.btn-outline{
+
+    background:transparent;
+
+    color:var(--white);
+
+    border:2px solid rgba(255,255,255,.65);
+
+    padding:15px 34px;
+
+    border-radius:999px;
+
+}
+
+.btn-outline:hover{
+
+    background:rgba(255,255,255,.12);
+
+}
+/* ==========================================================
+   SMALL BUTTON
+========================================================== */
+
+.btn-small{
+
+    padding:11px 24px;
+
+    font-size:14px;
+
+} 
+/* ==========================================================
+   LARGE BUTTON
+========================================================== */
+
+.btn-large{
+
+    padding:18px 42px;
+
+    font-size:18px;
+
+}
+/* ==========================================================
+   ICON BUTTONS
+========================================================== */
+
+.btn i{
+
+    font-size:1em;
+
+}
+/* ==========================================================
+   SECTION BADGE
+========================================================== */
+
+.section-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:10px 24px;
+
+    border-radius:999px;
+
+    background:var(--green-soft);
+
+    color:var(--green);
+
+    font-size:13px;
+
+    font-weight:700;
+
+    letter-spacing:1.8px;
+
+    text-transform:uppercase;
+
+}
+/* ==========================================================
+   DIVIDER
+========================================================== */
+
+.divider{
+
+    width:80px;
+
+    height:4px;
+
+    background:var(--green);
+
+    border-radius:999px;
+
+    margin:20px auto;
+
+}
+/* ==========================================================
+   ICON CIRCLE
+========================================================== */
+
+.icon-circle{
+
+    width:72px;
+
+    height:72px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:var(--green-soft);
+
+    color:var(--green);
+
+    font-size:28px;
+
+    flex-shrink:0;
+
+}
+/* ==========================================================
+   CARD
+========================================================== */
+
+.card{
+
+    background:#fff;
+
+    border-radius:var(--radius-lg);
+
+    box-shadow:var(--shadow-sm);
+
+    transition:var(--transition);
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:var(--shadow-md);
+
+}
+/* ==========================================================
+   SECTION TITLE
+========================================================== */
+
+.section-title{
+
+    font-size:clamp(32px,4vw,52px);
+
+    font-weight:700;
+
+    line-height:1.2;
+
+    color:var(--green-dark);
+
+}
+/* ==========================================================
+   SECTION SUBTITLE
+========================================================== */
+
+.section-subtitle{
+
+    margin-top:18px;
+
+    max-width:760px;
+
+    font-size:18px;
+
+    color:var(--text-medium);
+
+    line-height:1.8;
+
+}
+/* ==========================================================
+   HOVER LIFT
+========================================================== */
+
+.hover-lift{
+
+    transition:var(--transition);
+
+}
+
+.hover-lift:hover{
+
+    transform:translateY(-6px);
+
+}
+/* ==========================================================
+   FADE
+========================================================== */
+
+.fade{
+
+    transition:var(--transition);
+
+}
+/* ==========================================================
+   TEXT SELECTION
+========================================================== */
+
+::selection{
+
+    background:var(--green);
+
+    color:#fff;
+
+}
+/* ==========================================================
+   ACCESSIBILITY
+========================================================== */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible{
+
+    outline:3px solid rgba(23,114,69,.35);
+
+    outline-offset:3px;
+
+    border-radius:8px;
+
+}

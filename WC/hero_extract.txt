@@ -1,0 +1,1913 @@
+}
+
+.view-all-treatments-btn i{
+
+    transition:.3s ease;
+}
+
+.view-all-treatments-btn:hover i{
+
+    transform:translateX(4px);
+}
+For treatments.html
+
+I recommend making it much more than a simple list. Structure it like:
+
+Hero Section
+↓
+All Treatments Grid
+↓
+Neurological Disorders
+    - Parkinson's Disease
+    - Writer's Cramp
+    - Focal Dystonia
+    - Essential Tremors
+    - Cerebral & Cerebellar Atrophy
+
+General Disorders
+    - Migraine & Vertigo
+    - Kidney Disorders
+    - Skin & Hair Disorders
+    - Psychiatric Disorders
+
+Why Choose Us
+↓
+Appointment CTA
+↓
+Footer
+
+This will:
+
+Improve SEO significantly
+Create an internal linking hub
+Help Google discover all treatment pages
+Improve user navigation
+
+Since you're already creating individual treatment pages, treatments.html should become your main treatment directory page.
+
+yes help me make this list of disease is as follows, categorise as you think best.
+writer's cramp
+parkinson, dystonia,,paralysis, migraine,epilepsy,kidney failure, kidney stone,allergy,psoriasis,eczema,leucoderma,cancer,piles,neuralgia, neuro-psychiatricx diseases, vertigo,arthiritis,alopecia,sinusitis,ashtma, diebetes,liver disorders,thyroid diorders,ovarian cyst, uterine fibroid, fibroadenoma,sexual problems.
+you can make all them clickable boxes, but don't redirect others which page we haven't created. let's make a treatments page for now, we can create indiciual disease page later on.
+
+For a clinic website, I would organize them into 4 major categories instead of one giant list. It looks cleaner, improves SEO, and helps patients find conditions quickly.
+
+Suggested Structure
+
+==================================================
+
+Uploaded an image
+Uploaded an image
+look this image and make something like this,good icons colors, proper appointment form and map embed, and other links as well, everything you have added is okay but make it more professional
+
+I would completely redesign it instead of tweaking the current layout.
+
+Your website is already looking more premium than most homeopathy websites. The Contact page should feel like the page where patients gain confidence before making an appointment.
+
+I'd build it like this:
+
+Overall Layout
+──────────────────────────────────────
+HEADER
+──────────────────────────────────────
+
+Large Contact Hero
+Beautiful background image
+Gradient overlay
+Breadcrumb
+CTA buttons
+
+──────────────────────────────────────
+
+Quick Contact Cards (4)
+
+📍 Visit Clinic
+📞 Call
+💬 WhatsApp
+📧 Email
+
+──────────────────────────────────────
+
+Appointment + Google Map
+
+      FORM        |      MAP
+
+──────────────────────────────────────
+
+Why Choose Sanjeevani
+
+✔ 25+ Years Experience
+
+✔ Online Consultation
+
+✔ Personalised Treatment
+
+✔ No Side Effects
+
+✔ Easy Follow-up
+
+✔ Trusted by Thousands
+
+──────────────────────────────────────
+
+Visit Clinic Section
+
+==================================================
+
+Facebook
+
+Instagram
+
+YouTube
+
+Google Reviews
+
+──────────────────────────────────────
+
+FAQ
+
+──────────────────────────────────────
+
+Footer
+Hero
+
+Instead of only
+
+Contact Us
+
+I'd make it much more premium.
+
+Contact Dr. Shukla's
+Sanjeevani Homoeopathy
+
+Compassionate care for neurological,
+chronic and lifestyle disorders.
+
+[Book Appointment]
+
+[Call Now]
+
+Background
+
+Blurred clinic image
+
++
+
+Dark green gradient
+
++
+
+Floating shapes
+
+Height
+
+420px
+Quick Contact Cards
+
+Instead of side panels.
+
+One row.
+
+┌────────────┐
+
+==================================================
+
+Small description
+
+───────────────────────────────
+
+FORM            GOOGLE MAP
+
+───────────────────────────────
+
+Map
+
+Rounded
+Sun, Jun 28 at 5:08 PM
+Uploaded an image
+i want this image to become a cta which goes to call and a bit thinner with the home>contact thing
+
+I can absolutely design that hero section, and I think it will look much more premium than the current banner.
+
+Here's the concept I'd use:
+
+A soft, elegant homeopathy-themed background (glass homeopathic globules, green leaves, subtle bokeh, clean clinical aesthetic—not a busy stock photo).
+A dark emerald green gradient overlay on the left side so the text is crisp and readable while the right side remains brighter.
+A breadcrumb at the top:
+Home → Contact Us
+A large heading:
+Contact Dr. Shukla's Sanjeevani Homoeopathy
+A short supporting paragraph.
+Two prominent buttons:
+📞 Call Now
+💬 WhatsApp
+On the right side, a small circular portrait of Dr. Jitendra Shukla with a subtle white border and soft shadow, giving it a modern hospital-website look.
+
+I can generate that hero banner for you.
+
+One thing I need first: since the banner will include a real person (Dr. Jitendra Shukla), please upload a good-quality portrait of him in this conversation (preferably front-facing, waist-up or headshot). I can't accurately generate or edit an image of a real person without a reference photo provided in the current chat.
+
+Once you upload the photo, I'll create a polished hero banner that matches the rest of your website's green-and-white branding and is ready to use.
+
+create such image yourself@Create image 
+
+To include a real person (Dr. Jitendra Shukla) in the hero banner, I need a reference photo uploaded in this conversation. I can't accurately generate or invent the appearance of a real individual.
+
+Please upload a clear portrait of Dr. Jitendra Shukla (preferably head-and-shoulders or waist-up), and I'll create a premium website hero banner featuring:
+
+Soft homeopathy-themed background (green leaves, homeopathic globules, clean clinical aesthetic)
+Elegant emerald gradient overlay on the left
+Home → Contact Us breadcrumb
+Large headline: Contact Dr. Shukla's Sanjeevani Homoeopathy
+Supporting text
+Green Call Now button
+WhatsApp button
+A professionally integrated circular portrait of Dr. Shukla on the right with a subtle white border and soft shadow
+Uploaded an image
+it looks like this, fix it
+Uploaded an image
+correct the alignment of texts on left side
+
+==================================================
+
+
+Here's the concept I'd use:
+
+A soft, elegant homeopathy-themed background (glass homeopathic globules, green leaves, subtle bokeh, clean clinical aesthetic—not a busy stock photo).
+A dark emerald green gradient overlay on the left side so the text is crisp and readable while the right side remains brighter.
+A breadcrumb at the top:
+Home → Contact Us
+A large heading:
+Contact Dr. Shukla's Sanjeevani Homoeopathy
+A short supporting paragraph.
+Two prominent buttons:
+📞 Call Now
+💬 WhatsApp
+On the right side, a small circular portrait of Dr. Jitendra Shukla with a subtle white border and soft shadow, giving it a modern hospital-website look.
+
+I can generate that hero banner for you.
+
+One thing I need first: since the banner will include a real person (Dr. Jitendra Shukla), please upload a good-quality portrait of him in this conversation (preferably front-facing, waist-up or headshot). I can't accurately generate or edit an image of a real person without a reference photo provided in the current chat.
+
+Once you upload the photo, I'll create a polished hero banner that matches the rest of your website's green-and-white branding and is ready to use.
+
+create such image yourself@Create image 
+
+To include a real person (Dr. Jitendra Shukla) in the hero banner, I need a reference photo uploaded in this conversation. I can't accurately generate or invent the appearance of a real individual.
+
+Please upload a clear portrait of Dr. Jitendra Shukla (preferably head-and-shoulders or waist-up), and I'll create a premium website hero banner featuring:
+
+Soft homeopathy-themed background (green leaves, homeopathic globules, clean clinical aesthetic)
+Elegant emerald gradient overlay on the left
+Home → Contact Us breadcrumb
+Large headline: Contact Dr. Shukla's Sanjeevani Homoeopathy
+Supporting text
+Green Call Now button
+WhatsApp button
+A professionally integrated circular portrait of Dr. Shukla on the right with a subtle white border and soft shadow
+Uploaded an image
+it looks like this, fix it
+Uploaded an image
+correct the alignment of texts on left side
+Uploaded a file
+this is contact.css correct ecerything from points 1 to 10 and anything else you find as well, and give me corrected code which i can cpy paste
+Uploaded a file
+this is contact.css file, correct it entirely
+Uploaded a file
+correct this entirely
+
+Excellent. This is the last conversion section before the footer. Its job is simple:
+
+Convince visitors to contact the clinic before they leave the page.
+
+Rather than a plain green strip, we'll build something that feels like a premium private hospital.
+
+PHASE 9 — FINAL CALL TO ACTION
+
+Place this after the FAQ section and before the footer.
+
+==================================================
+
+A dark emerald green gradient overlay on the left side so the text is crisp and readable while the right side remains brighter.
+A breadcrumb at the top:
+Home → Contact Us
+A large heading:
+Contact Dr. Shukla's Sanjeevani Homoeopathy
+A short supporting paragraph.
+Two prominent buttons:
+📞 Call Now
+💬 WhatsApp
+On the right side, a small circular portrait of Dr. Jitendra Shukla with a subtle white border and soft shadow, giving it a modern hospital-website look.
+
+I can generate that hero banner for you.
+
+One thing I need first: since the banner will include a real person (Dr. Jitendra Shukla), please upload a good-quality portrait of him in this conversation (preferably front-facing, waist-up or headshot). I can't accurately generate or edit an image of a real person without a reference photo provided in the current chat.
+
+Once you upload the photo, I'll create a polished hero banner that matches the rest of your website's green-and-white branding and is ready to use.
+
+create such image yourself@Create image 
+
+To include a real person (Dr. Jitendra Shukla) in the hero banner, I need a reference photo uploaded in this conversation. I can't accurately generate or invent the appearance of a real individual.
+
+Please upload a clear portrait of Dr. Jitendra Shukla (preferably head-and-shoulders or waist-up), and I'll create a premium website hero banner featuring:
+
+Soft homeopathy-themed background (green leaves, homeopathic globules, clean clinical aesthetic)
+Elegant emerald gradient overlay on the left
+Home → Contact Us breadcrumb
+Large headline: Contact Dr. Shukla's Sanjeevani Homoeopathy
+Supporting text
+Green Call Now button
+WhatsApp button
+A professionally integrated circular portrait of Dr. Shukla on the right with a subtle white border and soft shadow
+Uploaded an image
+it looks like this, fix it
+Uploaded an image
+correct the alignment of texts on left side
+Uploaded a file
+this is contact.css correct ecerything from points 1 to 10 and anything else you find as well, and give me corrected code which i can cpy paste
+Uploaded a file
+this is contact.css file, correct it entirely
+Uploaded a file
+correct this entirely
+
+Excellent. This is the last conversion section before the footer. Its job is simple:
+
+Convince visitors to contact the clinic before they leave the page.
+
+Rather than a plain green strip, we'll build something that feels like a premium private hospital.
+
+PHASE 9 — FINAL CALL TO ACTION
+
+Place this after the FAQ section and before the footer.
+
+HTML
+<!-- =====================================================
+     FINAL CTA
+
+==================================================
+
+Contact Dr. Shukla's Sanjeevani Homoeopathy
+A short supporting paragraph.
+Two prominent buttons:
+📞 Call Now
+💬 WhatsApp
+On the right side, a small circular portrait of Dr. Jitendra Shukla with a subtle white border and soft shadow, giving it a modern hospital-website look.
+
+I can generate that hero banner for you.
+
+One thing I need first: since the banner will include a real person (Dr. Jitendra Shukla), please upload a good-quality portrait of him in this conversation (preferably front-facing, waist-up or headshot). I can't accurately generate or edit an image of a real person without a reference photo provided in the current chat.
+
+Once you upload the photo, I'll create a polished hero banner that matches the rest of your website's green-and-white branding and is ready to use.
+
+create such image yourself@Create image 
+
+To include a real person (Dr. Jitendra Shukla) in the hero banner, I need a reference photo uploaded in this conversation. I can't accurately generate or invent the appearance of a real individual.
+
+Please upload a clear portrait of Dr. Jitendra Shukla (preferably head-and-shoulders or waist-up), and I'll create a premium website hero banner featuring:
+
+Soft homeopathy-themed background (green leaves, homeopathic globules, clean clinical aesthetic)
+Elegant emerald gradient overlay on the left
+Home → Contact Us breadcrumb
+Large headline: Contact Dr. Shukla's Sanjeevani Homoeopathy
+Supporting text
+Green Call Now button
+WhatsApp button
+A professionally integrated circular portrait of Dr. Shukla on the right with a subtle white border and soft shadow
+Uploaded an image
+it looks like this, fix it
+Uploaded an image
+correct the alignment of texts on left side
+Uploaded a file
+this is contact.css correct ecerything from points 1 to 10 and anything else you find as well, and give me corrected code which i can cpy paste
+Uploaded a file
+this is contact.css file, correct it entirely
+Uploaded a file
+correct this entirely
+
+Excellent. This is the last conversion section before the footer. Its job is simple:
+
+Convince visitors to contact the clinic before they leave the page.
+
+Rather than a plain green strip, we'll build something that feels like a premium private hospital.
+
+PHASE 9 — FINAL CALL TO ACTION
+
+Place this after the FAQ section and before the footer.
+
+HTML
+<!-- =====================================================
+     FINAL CTA
+===================================================== -->
+
+<section class="final-cta">
+
+
+==================================================
+
+Two prominent buttons:
+📞 Call Now
+💬 WhatsApp
+On the right side, a small circular portrait of Dr. Jitendra Shukla with a subtle white border and soft shadow, giving it a modern hospital-website look.
+
+I can generate that hero banner for you.
+
+One thing I need first: since the banner will include a real person (Dr. Jitendra Shukla), please upload a good-quality portrait of him in this conversation (preferably front-facing, waist-up or headshot). I can't accurately generate or edit an image of a real person without a reference photo provided in the current chat.
+
+Once you upload the photo, I'll create a polished hero banner that matches the rest of your website's green-and-white branding and is ready to use.
+
+create such image yourself@Create image 
+
+To include a real person (Dr. Jitendra Shukla) in the hero banner, I need a reference photo uploaded in this conversation. I can't accurately generate or invent the appearance of a real individual.
+
+Please upload a clear portrait of Dr. Jitendra Shukla (preferably head-and-shoulders or waist-up), and I'll create a premium website hero banner featuring:
+
+Soft homeopathy-themed background (green leaves, homeopathic globules, clean clinical aesthetic)
+Elegant emerald gradient overlay on the left
+Home → Contact Us breadcrumb
+Large headline: Contact Dr. Shukla's Sanjeevani Homoeopathy
+Supporting text
+Green Call Now button
+WhatsApp button
+A professionally integrated circular portrait of Dr. Shukla on the right with a subtle white border and soft shadow
+Uploaded an image
+it looks like this, fix it
+Uploaded an image
+correct the alignment of texts on left side
+Uploaded a file
+this is contact.css correct ecerything from points 1 to 10 and anything else you find as well, and give me corrected code which i can cpy paste
+Uploaded a file
+this is contact.css file, correct it entirely
+Uploaded a file
+correct this entirely
+
+Excellent. This is the last conversion section before the footer. Its job is simple:
+
+Convince visitors to contact the clinic before they leave the page.
+
+Rather than a plain green strip, we'll build something that feels like a premium private hospital.
+
+PHASE 9 — FINAL CALL TO ACTION
+
+Place this after the FAQ section and before the footer.
+
+HTML
+<!-- =====================================================
+     FINAL CTA
+===================================================== -->
+
+<section class="final-cta">
+
+    <div class="cta-pattern"></div>
+
+
+==================================================
+
+
+.cta-buttons{
+
+flex-direction:column;
+
+}
+
+.cta-btn{
+
+width:100%;
+
+}
+
+}
+This looks like Uploaded an image
+before phase 11, fix the alignment of texts in hero, the bottom buttons are too close to edge and top home is too lose to endge as well, make it look better
+Uploaded an image
+it look okay now, but extend contact dr shukla's sanjeevani homeopathy. bit, it looks very cramped right now. also i remove some text and the hero got thinner, how can we fix it without adding more text?
+Uploaded a file
+before doing anything, check contact.css first
+i have pasted it entirely 
+Uploaded an image
+Uploaded an image
+global doesn't work, someplaces white text is needed and some places black looks good, in top bar i can't see anything with black text , which was white before
+
+This is exactly why I normally don't recommend making typography fully global.
+
+Looking at your screenshots, here's what's happening:
+
+Home hero → dark image → white text is correct.
+Treatments hero → dark overlay → white text is correct.
+Contact hero → dark green overlay → white + green is correct.
+Cards, forms, content → white background → dark text is correct.
+Top bar → green background → white text/icons are correct.
+
+If main.css now contains something like:
+
+body{
+    color:#333;
+}
+
+a{
+    color:#333;
+}
+
+p{
+    color:#333;
+}
+
+h1,h2,h3,h4,h5,h6{
+    color:#222;
+}
+
+or
+
+
+==================================================
+
+
+flex-direction:column;
+
+}
+
+.cta-btn{
+
+width:100%;
+
+}
+
+}
+This looks like Uploaded an image
+before phase 11, fix the alignment of texts in hero, the bottom buttons are too close to edge and top home is too lose to endge as well, make it look better
+Uploaded an image
+it look okay now, but extend contact dr shukla's sanjeevani homeopathy. bit, it looks very cramped right now. also i remove some text and the hero got thinner, how can we fix it without adding more text?
+Uploaded a file
+before doing anything, check contact.css first
+i have pasted it entirely 
+Uploaded an image
+Uploaded an image
+global doesn't work, someplaces white text is needed and some places black looks good, in top bar i can't see anything with black text , which was white before
+
+This is exactly why I normally don't recommend making typography fully global.
+
+Looking at your screenshots, here's what's happening:
+
+Home hero → dark image → white text is correct.
+Treatments hero → dark overlay → white text is correct.
+Contact hero → dark green overlay → white + green is correct.
+Cards, forms, content → white background → dark text is correct.
+Top bar → green background → white text/icons are correct.
+
+If main.css now contains something like:
+
+body{
+    color:#333;
+}
+
+a{
+    color:#333;
+}
+
+p{
+    color:#333;
+}
+
+h1,h2,h3,h4,h5,h6{
+    color:#222;
+}
+
+or
+
+*{
+    color:#333;
+
+==================================================
+
+This looks like Uploaded an image
+before phase 11, fix the alignment of texts in hero, the bottom buttons are too close to edge and top home is too lose to endge as well, make it look better
+Uploaded an image
+it look okay now, but extend contact dr shukla's sanjeevani homeopathy. bit, it looks very cramped right now. also i remove some text and the hero got thinner, how can we fix it without adding more text?
+Uploaded a file
+before doing anything, check contact.css first
+i have pasted it entirely 
+Uploaded an image
+Uploaded an image
+global doesn't work, someplaces white text is needed and some places black looks good, in top bar i can't see anything with black text , which was white before
+
+This is exactly why I normally don't recommend making typography fully global.
+
+Looking at your screenshots, here's what's happening:
+
+Home hero → dark image → white text is correct.
+Treatments hero → dark overlay → white text is correct.
+Contact hero → dark green overlay → white + green is correct.
+Cards, forms, content → white background → dark text is correct.
+Top bar → green background → white text/icons are correct.
+
+If main.css now contains something like:
+
+body{
+    color:#333;
+}
+
+a{
+    color:#333;
+}
+
+p{
+    color:#333;
+}
+
+h1,h2,h3,h4,h5,h6{
+    color:#222;
+}
+
+or
+
+*{
+    color:#333;
+}
+
+it will override many page-specific colors.
+
+What should be global
+
+Only these:
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    color:var(--text-dark);
+    background:#fff;
+
+==================================================
+
+before phase 11, fix the alignment of texts in hero, the bottom buttons are too close to edge and top home is too lose to endge as well, make it look better
+Uploaded an image
+it look okay now, but extend contact dr shukla's sanjeevani homeopathy. bit, it looks very cramped right now. also i remove some text and the hero got thinner, how can we fix it without adding more text?
+Uploaded a file
+before doing anything, check contact.css first
+i have pasted it entirely 
+Uploaded an image
+Uploaded an image
+global doesn't work, someplaces white text is needed and some places black looks good, in top bar i can't see anything with black text , which was white before
+
+This is exactly why I normally don't recommend making typography fully global.
+
+Looking at your screenshots, here's what's happening:
+
+Home hero → dark image → white text is correct.
+Treatments hero → dark overlay → white text is correct.
+Contact hero → dark green overlay → white + green is correct.
+Cards, forms, content → white background → dark text is correct.
+Top bar → green background → white text/icons are correct.
+
+If main.css now contains something like:
+
+body{
+    color:#333;
+}
+
+a{
+    color:#333;
+}
+
+p{
+    color:#333;
+}
+
+h1,h2,h3,h4,h5,h6{
+    color:#222;
+}
+
+or
+
+*{
+    color:#333;
+}
+
+it will override many page-specific colors.
+
+What should be global
+
+Only these:
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    color:var(--text-dark);
+    background:#fff;
+}
+
+==================================================
+
+Uploaded an image
+it look okay now, but extend contact dr shukla's sanjeevani homeopathy. bit, it looks very cramped right now. also i remove some text and the hero got thinner, how can we fix it without adding more text?
+Uploaded a file
+before doing anything, check contact.css first
+i have pasted it entirely 
+Uploaded an image
+Uploaded an image
+global doesn't work, someplaces white text is needed and some places black looks good, in top bar i can't see anything with black text , which was white before
+
+This is exactly why I normally don't recommend making typography fully global.
+
+Looking at your screenshots, here's what's happening:
+
+Home hero → dark image → white text is correct.
+Treatments hero → dark overlay → white text is correct.
+Contact hero → dark green overlay → white + green is correct.
+Cards, forms, content → white background → dark text is correct.
+Top bar → green background → white text/icons are correct.
+
+If main.css now contains something like:
+
+body{
+    color:#333;
+}
+
+a{
+    color:#333;
+}
+
+p{
+    color:#333;
+}
+
+h1,h2,h3,h4,h5,h6{
+    color:#222;
+}
+
+or
+
+*{
+    color:#333;
+}
+
+it will override many page-specific colors.
+
+What should be global
+
+Only these:
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    color:var(--text-dark);
+    background:#fff;
+}
+
+
+==================================================
+
+        transform:scale(1.35);
+
+        opacity:0;
+
+    }
+
+}
+
+.video-card:hover .play-btn i{
+
+    transform:scale(1.12);
+
+}
+2. Duration Badge
+Sat, Jul 18 at 9:44 PM
+before replacing html code, i want you to create 5 images relevant to the current 5 heros. code is givenbelow:
+    <div class="slide active"
+         style="background-image:url('images/Consultation.webp')">
+        <div class="hero-content">
+            <h1>Natural, Trusted & Personalized Homeopathic Care</h1>
+            <p>
+                Personalised, root-cause-based homoeopathic treatment
+                for chronic and acute conditions.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Book Appointment
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-2.jpg')">
+        <div class="hero-content">
+            <h1>Specialized Neurological & Movement Disorder Care</h1>
+            <p>
+                Specialised treatment for Parkinson's Disease,
+                Writer's Cramp, Tremors and Dystonia.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Consult Now
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-3.jpg')">
+        <div class="hero-content">
+            <h1>Safe. Gentle. Effective.</h1>
+            <p>
+                Homeopathic treatment tailored specifically to
+                your individual health condition.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Get Started
+            </a>
+
+==================================================
+
+
+    }
+
+}
+
+.video-card:hover .play-btn i{
+
+    transform:scale(1.12);
+
+}
+2. Duration Badge
+Sat, Jul 18 at 9:44 PM
+before replacing html code, i want you to create 5 images relevant to the current 5 heros. code is givenbelow:
+    <div class="slide active"
+         style="background-image:url('images/Consultation.webp')">
+        <div class="hero-content">
+            <h1>Natural, Trusted & Personalized Homeopathic Care</h1>
+            <p>
+                Personalised, root-cause-based homoeopathic treatment
+                for chronic and acute conditions.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Book Appointment
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-2.jpg')">
+        <div class="hero-content">
+            <h1>Specialized Neurological & Movement Disorder Care</h1>
+            <p>
+                Specialised treatment for Parkinson's Disease,
+                Writer's Cramp, Tremors and Dystonia.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Consult Now
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-3.jpg')">
+        <div class="hero-content">
+            <h1>Safe. Gentle. Effective.</h1>
+            <p>
+                Homeopathic treatment tailored specifically to
+                your individual health condition.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Get Started
+            </a>
+        </div>
+    </div>
+<!-- HERO 4 -->
+
+==================================================
+
+
+    transform:scale(1.12);
+
+}
+2. Duration Badge
+Sat, Jul 18 at 9:44 PM
+before replacing html code, i want you to create 5 images relevant to the current 5 heros. code is givenbelow:
+    <div class="slide active"
+         style="background-image:url('images/Consultation.webp')">
+        <div class="hero-content">
+            <h1>Natural, Trusted & Personalized Homeopathic Care</h1>
+            <p>
+                Personalised, root-cause-based homoeopathic treatment
+                for chronic and acute conditions.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Book Appointment
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-2.jpg')">
+        <div class="hero-content">
+            <h1>Specialized Neurological & Movement Disorder Care</h1>
+            <p>
+                Specialised treatment for Parkinson's Disease,
+                Writer's Cramp, Tremors and Dystonia.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Consult Now
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-3.jpg')">
+        <div class="hero-content">
+            <h1>Safe. Gentle. Effective.</h1>
+            <p>
+                Homeopathic treatment tailored specifically to
+                your individual health condition.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Get Started
+            </a>
+        </div>
+    </div>
+<!-- HERO 4 -->
+
+<div class="slide"
+     style="background-image:url('images/Teleconsultation.webp')">
+
+    <div class="hero-content">
+
+
+==================================================
+
+    <div class="slide active"
+         style="background-image:url('images/Consultation.webp')">
+        <div class="hero-content">
+            <h1>Natural, Trusted & Personalized Homeopathic Care</h1>
+            <p>
+                Personalised, root-cause-based homoeopathic treatment
+                for chronic and acute conditions.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Book Appointment
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-2.jpg')">
+        <div class="hero-content">
+            <h1>Specialized Neurological & Movement Disorder Care</h1>
+            <p>
+                Specialised treatment for Parkinson's Disease,
+                Writer's Cramp, Tremors and Dystonia.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Consult Now
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-3.jpg')">
+        <div class="hero-content">
+            <h1>Safe. Gentle. Effective.</h1>
+            <p>
+                Homeopathic treatment tailored specifically to
+                your individual health condition.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Get Started
+            </a>
+        </div>
+    </div>
+<!-- HERO 4 -->
+
+<div class="slide"
+     style="background-image:url('images/Teleconsultation.webp')">
+
+    <div class="hero-content">
+
+    </div>
+
+</div>
+
+<!-- HERO 5 -->
+
+<div class="slide"
+
+==================================================
+
+         style="background-image:url('images/Consultation.webp')">
+        <div class="hero-content">
+            <h1>Natural, Trusted & Personalized Homeopathic Care</h1>
+            <p>
+                Personalised, root-cause-based homoeopathic treatment
+                for chronic and acute conditions.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Book Appointment
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-2.jpg')">
+        <div class="hero-content">
+            <h1>Specialized Neurological & Movement Disorder Care</h1>
+            <p>
+                Specialised treatment for Parkinson's Disease,
+                Writer's Cramp, Tremors and Dystonia.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Consult Now
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-3.jpg')">
+        <div class="hero-content">
+            <h1>Safe. Gentle. Effective.</h1>
+            <p>
+                Homeopathic treatment tailored specifically to
+                your individual health condition.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Get Started
+            </a>
+        </div>
+    </div>
+<!-- HERO 4 -->
+
+<div class="slide"
+     style="background-image:url('images/Teleconsultation.webp')">
+
+    <div class="hero-content">
+
+    </div>
+
+</div>
+
+<!-- HERO 5 -->
+
+<div class="slide"
+     style="background-image:url('images/hero-5.jpg')">
+
+==================================================
+
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Book Appointment
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-2.jpg')">
+        <div class="hero-content">
+            <h1>Specialized Neurological & Movement Disorder Care</h1>
+            <p>
+                Specialised treatment for Parkinson's Disease,
+                Writer's Cramp, Tremors and Dystonia.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Consult Now
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-3.jpg')">
+        <div class="hero-content">
+            <h1>Safe. Gentle. Effective.</h1>
+            <p>
+                Homeopathic treatment tailored specifically to
+                your individual health condition.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Get Started
+            </a>
+        </div>
+    </div>
+<!-- HERO 4 -->
+
+<div class="slide"
+     style="background-image:url('images/Teleconsultation.webp')">
+
+    <div class="hero-content">
+
+    </div>
+
+</div>
+
+<!-- HERO 5 -->
+
+<div class="slide"
+     style="background-image:url('images/hero-5.jpg')">
+
+    <div class="hero-content">
+
+        <h1>
+            Trusted by 25,000+ Patients Across India
+        </h1>
+
+==================================================
+
+    <div class="slide"
+         style="background-image:url('images/hero-2.jpg')">
+        <div class="hero-content">
+            <h1>Specialized Neurological & Movement Disorder Care</h1>
+            <p>
+                Specialised treatment for Parkinson's Disease,
+                Writer's Cramp, Tremors and Dystonia.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Consult Now
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-3.jpg')">
+        <div class="hero-content">
+            <h1>Safe. Gentle. Effective.</h1>
+            <p>
+                Homeopathic treatment tailored specifically to
+                your individual health condition.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Get Started
+            </a>
+        </div>
+    </div>
+<!-- HERO 4 -->
+
+<div class="slide"
+     style="background-image:url('images/Teleconsultation.webp')">
+
+    <div class="hero-content">
+
+    </div>
+
+</div>
+
+<!-- HERO 5 -->
+
+<div class="slide"
+     style="background-image:url('images/hero-5.jpg')">
+
+    <div class="hero-content">
+
+        <h1>
+            Trusted by 25,000+ Patients Across India
+        </h1>
+
+        <p>
+            Serving patients from major metro cities, rural regions,
+            and remote hilly areas including Jammu & Kashmir and
+            Uttarakhand. Personalized exercise videos and diet charts
+            are provided according to each patient's diagnosis.
+        </p>
+
+==================================================
+
+         style="background-image:url('images/hero-2.jpg')">
+        <div class="hero-content">
+            <h1>Specialized Neurological & Movement Disorder Care</h1>
+            <p>
+                Specialised treatment for Parkinson's Disease,
+                Writer's Cramp, Tremors and Dystonia.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Consult Now
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-3.jpg')">
+        <div class="hero-content">
+            <h1>Safe. Gentle. Effective.</h1>
+            <p>
+                Homeopathic treatment tailored specifically to
+                your individual health condition.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Get Started
+            </a>
+        </div>
+    </div>
+<!-- HERO 4 -->
+
+<div class="slide"
+     style="background-image:url('images/Teleconsultation.webp')">
+
+    <div class="hero-content">
+
+    </div>
+
+</div>
+
+<!-- HERO 5 -->
+
+<div class="slide"
+     style="background-image:url('images/hero-5.jpg')">
+
+    <div class="hero-content">
+
+        <h1>
+            Trusted by 25,000+ Patients Across India
+        </h1>
+
+        <p>
+            Serving patients from major metro cities, rural regions,
+            and remote hilly areas including Jammu & Kashmir and
+            Uttarakhand. Personalized exercise videos and diet charts
+            are provided according to each patient's diagnosis.
+        </p>
+
+
+==================================================
+
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Consult Now
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-3.jpg')">
+        <div class="hero-content">
+            <h1>Safe. Gentle. Effective.</h1>
+            <p>
+                Homeopathic treatment tailored specifically to
+                your individual health condition.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Get Started
+            </a>
+        </div>
+    </div>
+<!-- HERO 4 -->
+
+<div class="slide"
+     style="background-image:url('images/Teleconsultation.webp')">
+
+    <div class="hero-content">
+
+    </div>
+
+</div>
+
+<!-- HERO 5 -->
+
+<div class="slide"
+     style="background-image:url('images/hero-5.jpg')">
+
+    <div class="hero-content">
+
+        <h1>
+            Trusted by 25,000+ Patients Across India
+        </h1>
+
+        <p>
+            Serving patients from major metro cities, rural regions,
+            and remote hilly areas including Jammu & Kashmir and
+            Uttarakhand. Personalized exercise videos and diet charts
+            are provided according to each patient's diagnosis.
+        </p>
+
+        <a href="appointment.html"
+           class="hero-btn">
+
+            Start Your Recovery Journey
+
+        </a>
+
+==================================================
+
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-3.jpg')">
+        <div class="hero-content">
+            <h1>Safe. Gentle. Effective.</h1>
+            <p>
+                Homeopathic treatment tailored specifically to
+                your individual health condition.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Get Started
+            </a>
+        </div>
+    </div>
+<!-- HERO 4 -->
+
+<div class="slide"
+     style="background-image:url('images/Teleconsultation.webp')">
+
+    <div class="hero-content">
+
+    </div>
+
+</div>
+
+<!-- HERO 5 -->
+
+<div class="slide"
+     style="background-image:url('images/hero-5.jpg')">
+
+    <div class="hero-content">
+
+        <h1>
+            Trusted by 25,000+ Patients Across India
+        </h1>
+
+        <p>
+            Serving patients from major metro cities, rural regions,
+            and remote hilly areas including Jammu & Kashmir and
+            Uttarakhand. Personalized exercise videos and diet charts
+            are provided according to each patient's diagnosis.
+        </p>
+
+        <a href="appointment.html"
+           class="hero-btn">
+
+            Start Your Recovery Journey
+
+        </a>
+
+    </div>
+
+</div>
+</section>@Create image 
+
+==================================================
+
+            <h1>Safe. Gentle. Effective.</h1>
+            <p>
+                Homeopathic treatment tailored specifically to
+                your individual health condition.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Get Started
+            </a>
+        </div>
+    </div>
+<!-- HERO 4 -->
+
+<div class="slide"
+     style="background-image:url('images/Teleconsultation.webp')">
+
+    <div class="hero-content">
+
+    </div>
+
+</div>
+
+<!-- HERO 5 -->
+
+<div class="slide"
+     style="background-image:url('images/hero-5.jpg')">
+
+    <div class="hero-content">
+
+        <h1>
+            Trusted by 25,000+ Patients Across India
+        </h1>
+
+        <p>
+            Serving patients from major metro cities, rural regions,
+            and remote hilly areas including Jammu & Kashmir and
+            Uttarakhand. Personalized exercise videos and diet charts
+            are provided according to each patient's diagnosis.
+        </p>
+
+        <a href="appointment.html"
+           class="hero-btn">
+
+            Start Your Recovery Journey
+
+        </a>
+
+    </div>
+
+</div>
+</section>@Create image 
+Sun, Jul 19 at 8:55 AM
+Uploaded a file
+okay i am sending you entire home.css again, look for any discrepencies and errors you can find to correct
+
+Uploaded an image
+
+==================================================
+
+                Get Started
+            </a>
+        </div>
+    </div>
+<!-- HERO 4 -->
+
+<div class="slide"
+     style="background-image:url('images/Teleconsultation.webp')">
+
+    <div class="hero-content">
+
+    </div>
+
+</div>
+
+<!-- HERO 5 -->
+
+<div class="slide"
+     style="background-image:url('images/hero-5.jpg')">
+
+    <div class="hero-content">
+
+        <h1>
+            Trusted by 25,000+ Patients Across India
+        </h1>
+
+        <p>
+            Serving patients from major metro cities, rural regions,
+            and remote hilly areas including Jammu & Kashmir and
+            Uttarakhand. Personalized exercise videos and diet charts
+            are provided according to each patient's diagnosis.
+        </p>
+
+        <a href="appointment.html"
+           class="hero-btn">
+
+            Start Your Recovery Journey
+
+        </a>
+
+    </div>
+
+</div>
+</section>@Create image 
+Sun, Jul 19 at 8:55 AM
+Uploaded a file
+okay i am sending you entire home.css again, look for any discrepencies and errors you can find to correct
+
+Uploaded an image
+make the hero carousel working on mobile versions as well
+Uploaded a file
+i am sharing my main.css 
+look for any errors in it and correct them 
+
+Uploaded an image
+
+==================================================
+
+    </div>
+<!-- HERO 4 -->
+
+<div class="slide"
+     style="background-image:url('images/Teleconsultation.webp')">
+
+    <div class="hero-content">
+
+    </div>
+
+</div>
+
+<!-- HERO 5 -->
+
+<div class="slide"
+     style="background-image:url('images/hero-5.jpg')">
+
+    <div class="hero-content">
+
+        <h1>
+            Trusted by 25,000+ Patients Across India
+        </h1>
+
+        <p>
+            Serving patients from major metro cities, rural regions,
+            and remote hilly areas including Jammu & Kashmir and
+            Uttarakhand. Personalized exercise videos and diet charts
+            are provided according to each patient's diagnosis.
+        </p>
+
+        <a href="appointment.html"
+           class="hero-btn">
+
+            Start Your Recovery Journey
+
+        </a>
+
+    </div>
+
+</div>
+</section>@Create image 
+Sun, Jul 19 at 8:55 AM
+Uploaded a file
+okay i am sending you entire home.css again, look for any discrepencies and errors you can find to correct
+
+Uploaded an image
+make the hero carousel working on mobile versions as well
+Uploaded a file
+i am sharing my main.css 
+look for any errors in it and correct them 
+
+Uploaded an image
+i want box outline to be darker in tratmewnts, so they look separate.
+and instead of only clicking on arror taking me to the page, i want entire box to take me there
+Uploaded an image
+
+==================================================
+
+
+<div class="slide"
+     style="background-image:url('images/Teleconsultation.webp')">
+
+    <div class="hero-content">
+
+    </div>
+
+</div>
+
+<!-- HERO 5 -->
+
+<div class="slide"
+     style="background-image:url('images/hero-5.jpg')">
+
+    <div class="hero-content">
+
+        <h1>
+            Trusted by 25,000+ Patients Across India
+        </h1>
+
+        <p>
+            Serving patients from major metro cities, rural regions,
+            and remote hilly areas including Jammu & Kashmir and
+            Uttarakhand. Personalized exercise videos and diet charts
+            are provided according to each patient's diagnosis.
+        </p>
+
+        <a href="appointment.html"
+           class="hero-btn">
+
+            Start Your Recovery Journey
+
+        </a>
+
+    </div>
+
+</div>
+</section>@Create image 
+Sun, Jul 19 at 8:55 AM
+Uploaded a file
+okay i am sending you entire home.css again, look for any discrepencies and errors you can find to correct
+
+Uploaded an image
+make the hero carousel working on mobile versions as well
+Uploaded a file
+i am sharing my main.css 
+look for any errors in it and correct them 
+
+Uploaded an image
+i want box outline to be darker in tratmewnts, so they look separate.
+and instead of only clicking on arror taking me to the page, i want entire box to take me there
+Uploaded an image
+MAKE THESE DOCTOR CARDS CLICKABLE
+rewrite this entire code and give it to me
+
+==================================================
+
+
+    <div class="hero-content">
+
+        <h1>
+            Trusted by 25,000+ Patients Across India
+        </h1>
+
+        <p>
+            Serving patients from major metro cities, rural regions,
+            and remote hilly areas including Jammu & Kashmir and
+            Uttarakhand. Personalized exercise videos and diet charts
+            are provided according to each patient's diagnosis.
+        </p>
+
+        <a href="appointment.html"
+           class="hero-btn">
+
+            Start Your Recovery Journey
+
+        </a>
+
+    </div>
+
+</div>
+</section>@Create image 
+Sun, Jul 19 at 8:55 AM
+Uploaded a file
+okay i am sending you entire home.css again, look for any discrepencies and errors you can find to correct
+
+Uploaded an image
+make the hero carousel working on mobile versions as well
+Uploaded a file
+i am sharing my main.css 
+look for any errors in it and correct them 
+
+Uploaded an image
+i want box outline to be darker in tratmewnts, so they look separate.
+and instead of only clicking on arror taking me to the page, i want entire box to take me there
+Uploaded an image
+MAKE THESE DOCTOR CARDS CLICKABLE
+rewrite this entire code and give it to me
+take drjitendra shukla one to drjitendra.html
+Uploaded an image
+remove double arrows from here
+home.css
+/* ===============================
+   SERVICE CARD
+================================ */
+
+.service-card{
+
+    position:relative;
+
+    display:flex;
+
+
+==================================================
+
+           class="hero-btn">
+
+            Start Your Recovery Journey
+
+        </a>
+
+    </div>
+
+</div>
+</section>@Create image 
+Sun, Jul 19 at 8:55 AM
+Uploaded a file
+okay i am sending you entire home.css again, look for any discrepencies and errors you can find to correct
+
+Uploaded an image
+make the hero carousel working on mobile versions as well
+Uploaded a file
+i am sharing my main.css 
+look for any errors in it and correct them 
+
+Uploaded an image
+i want box outline to be darker in tratmewnts, so they look separate.
+and instead of only clicking on arror taking me to the page, i want entire box to take me there
+Uploaded an image
+MAKE THESE DOCTOR CARDS CLICKABLE
+rewrite this entire code and give it to me
+take drjitendra shukla one to drjitendra.html
+Uploaded an image
+remove double arrows from here
+home.css
+/* ===============================
+   SERVICE CARD
+================================ */
+
+.service-card{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    min-height:140px;
+
+    padding:34px;
+
+    background:#fff;
+    text-decoration:none;
+
+    color:inherit;
+    border:1.5px solid #DCE7E2;
+
+    border-radius:20px;
+
+==================================================
+
+    justify-content:space-between;
+
+    padding:0 50px;
+
+    background:#f6f5f2;
+
+    border-bottom:1px solid rgba(0,0,0,.08);
+
+    box-shadow:0 2px 10px rgba(0,0,0,.05);
+
+    z-index:1000;
+}
+header.header{
+    margin-top:0 !important;
+}
+.hero-slider{
+    margin-top:0 !important;
+    padding-top:0 !important;
+}
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+.logo-link{
+  display:flex;
+  align-items:center;
+  text-decoration:none;
+  transform: translateY(8px);
+}
+
+.logo{
+  height:72px;
+  cursor:pointer;
+  transition:transform .25s ease;
+}
+
+.logo-link:hover .logo{
+  transform:scale(1.03);
+}
+
+/* =========================================================
+   NAVIGATION
+   ========================================================= */
+
+.nav{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:42px;
+    height:100%; transform: translateY(8px);
+}
+
+.nav a{
+    display:flex;
+    align-items:center;
+
+==================================================
+
+Instead of
+
+iframe.skiptranslate{
+
+use
+
+iframe.skiptranslate,
+.goog-te-banner-frame.skiptranslate{
+
+More reliable.
+
+✅ 12. Remove
+
+This block
+
+.hero-slider{
+
+    margin-top:0 !important;
+
+    padding-top:0 !important;
+
+}
+
+should not be in header.css.
+
+Hero belongs in home.css.
+
+Delete it.
+
+✅ 13. Add
+
+At the end
+
+.header{
+
+    transition:
+        background .3s ease,
+        box-shadow .3s ease;
+
+}
+
+Useful if later you add a sticky header effect.
+
+✅ 14. Mobile
+
+Instead of
+
+.header{
+
+    position:relative;
+
+}
+
+I recommend
+
+
+==================================================
+
+
+✅ 12. Remove
+
+This block
+
+.hero-slider{
+
+    margin-top:0 !important;
+
+    padding-top:0 !important;
+
+}
+
+should not be in header.css.
+
+Hero belongs in home.css.
+
+Delete it.
+
+✅ 13. Add
+
+At the end
+
+.header{
+
+    transition:
+        background .3s ease,
+        box-shadow .3s ease;
+
+}
+
+Useful if later you add a sticky header effect.
+
+✅ 14. Mobile
+
+Instead of
+
+.header{
+
+    position:relative;
+
+}
+
+I recommend
+
+.header{
+
+    position:fixed;
+
+    top:0;
+
+}
+
+Otherwise the header scrolls away on mobile. Fixed headers generally provide a better navigation experience on phones.
+
+
+==================================================
+
+Category	Rating
+Structure	10/10
+Responsive	9.5/10
+Maintainability	9.5/10
+Performance	10/10
+Production Ready	9.7/10
+
+Overall: 9.7/10
+
+The only must-fix items before launch are:
+
+✅ Variable names (--topbar-height, --header-height, --header-total)
+✅ Remove duplicate .top-cta
+✅ Remove duplicate body { top:0 }
+✅ Replace --transition-fast with --transition
+✅ Remove .hero-slider rules from header.css
+
+Everything else is an enhancement rather than a requirement. As you send each CSS file, I'll continue checking for duplicate .hidden definitions and any inconsistencies with main.css.
+
+footer.css:
+/* =====================================================
+FOOTER - SANJEEVANI HOMOEOPATHY
+===================================================== */
+
+.main-footer{
+
+background:
+linear-gradient(
+        180deg,
+        #1a8e5b 0%,
+        #13754a 25%,
+        #0f6b45 65%,
+        #0a4f32 100%
+);
+
+color:#fff;
+padding:60px 0 0;
+font-size:14px;
+line-height:1.7;
+position:relative;
+overflow:hidden;
+z-index:10;
+}
+
+/* =====================================
+DOT TEXTURE
+===================================== */
+
+.main-footer::before{
+
+    content:"";
+
+    position:absolute;
+    top:0;
+    left:0;
+
+==================================================

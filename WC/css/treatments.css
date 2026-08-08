@@ -1,0 +1,563 @@
+/* =====================================================
+   TREATMENTS HERO
+===================================================== */
+
+.treatments-hero{
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.55),
+        rgba(0,0,0,.55)
+    ),
+    url("../images/treatments-hero.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    padding:140px 40px;
+}
+
+.treatments-hero h1{
+
+    font-size:56px;
+
+    margin-bottom:20px;
+
+    max-width:800px;
+}
+
+.treatments-hero p{
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    max-width:700px;
+}
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+.treatments-intro{
+
+    padding:100px 40px;
+
+    background:#fff;
+}
+
+.treatments-intro-container{
+
+    max-width:1300px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    1.2fr 1fr;
+
+    gap:60px;
+
+    align-items:center;
+}
+
+.treatments-intro h2{
+
+    font-size:42px;
+
+    color:#0f6b45;
+
+    margin-bottom:25px;
+}
+
+.treatments-intro p{
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    color:#555;
+
+    margin-bottom:20px;
+}
+
+.section-tag{
+
+    display:inline-block;
+
+    color:#0f6b45;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+}
+
+/* =====================================================
+   STATS
+===================================================== */
+
+.treatment-stats{
+
+    padding:0 40px 100px;
+}
+
+.stats-container{
+
+    max-width:1300px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:30px;
+}
+
+.stat-box{
+
+    background:#f5faf7;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.05);
+}
+
+.stat-box h3{
+
+    font-size:42px;
+
+    color:#0f6b45;
+
+    margin-bottom:10px;
+}
+
+.stat-box p{
+
+    color:#666;
+
+    line-height:1.6;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:992px){
+
+    .treatments-intro-container{
+
+        grid-template-columns:1fr;
+    }
+
+    .stats-container{
+
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+
+    .treatments-hero h1{
+
+        font-size:42px;
+    }
+}
+
+@media(max-width:768px){
+
+    .stats-container{
+
+        grid-template-columns:1fr;
+    }
+
+    .treatments-hero{
+
+        padding:100px 25px;
+    }
+
+    .treatments-hero h1{
+
+        font-size:34px;
+    }
+
+    .treatments-hero p{
+
+        font-size:17px;
+    }
+}
+/* =====================================================
+   CATEGORY SECTION
+===================================================== */
+
+.treatment-category{
+
+    max-width:1400px;
+
+    margin:100px auto;
+
+    padding:0 40px;
+}
+
+.category-header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin-bottom:35px;
+}
+
+.category-header i{
+
+    font-size:34px;
+
+    color:#0f6b45;
+}
+
+.category-header h2{
+
+    color:#0f6b45;
+
+    font-size:34px;
+}
+
+.treatment-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+}
+
+.treatment-card{
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.06);
+
+    text-decoration:none;
+
+    color:inherit;
+
+    transition:.3s ease;
+}
+
+.treatment-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.12);
+}
+
+/* WHY US */
+
+.why-choose-us{
+
+    padding:100px 40px;
+
+    background:#f8fbf9;
+}
+
+.why-grid{
+
+    max-width:1400px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:25px;
+}
+
+.why-card{
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+}
+
+.why-card i{
+
+    font-size:40px;
+
+    color:#0f6b45;
+
+    margin-bottom:20px;
+}
+
+/* TELECONSULTATION */
+
+.teleconsultation{
+
+    padding:100px 40px;
+}
+
+.teleconsultation-content{
+
+    max-width:1400px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    1.2fr 1fr;
+
+    gap:50px;
+
+    align-items:center;
+}
+
+/* CTA */
+
+.treatments-cta{
+
+    background:#0f6b45;
+
+    color:#fff;
+
+    padding:90px 40px;
+
+    text-align:center;
+}
+
+.cta-book,
+.cta-call{
+
+    display:inline-block;
+
+    margin:10px;
+
+    padding:15px 30px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+}
+
+.cta-book{
+
+    background:#fff;
+
+    color:#0f6b45;
+}
+
+.cta-call{
+
+    border:2px solid #fff;
+
+    color:#fff;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .why-grid{
+
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+
+    .teleconsultation-content{
+
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .why-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .treatment-category{
+
+        padding:0 20px;
+    }
+
+}
+/* =====================================================
+   FAQ SECTION
+===================================================== */
+
+.treatments-faq{
+
+    padding:100px 40px;
+
+    background:#f8fbf9;
+}
+
+.faq-container{
+
+    max-width:1000px;
+
+    margin:auto;
+}
+
+.faq-container details{
+
+    background:#fff;
+
+    margin-bottom:18px;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.05);
+
+    transition:.3s ease;
+}
+
+.faq-container details:hover{
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.08);
+}
+
+.faq-container summary{
+
+    padding:24px 28px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    color:#0f6b45;
+
+    list-style:none;
+
+    position:relative;
+}
+
+.faq-container summary::-webkit-details-marker{
+
+    display:none;
+}
+
+.faq-container summary::after{
+
+    content:"+";
+
+    position:absolute;
+
+    right:28px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    font-size:26px;
+
+    font-weight:400;
+
+    transition:.3s ease;
+}
+
+.faq-container details[open] summary::after{
+
+    content:"−";
+}
+
+.faq-container details p{
+
+    padding:
+    0 28px 28px 28px;
+
+    color:#555;
+
+    line-height:1.9;
+
+    font-size:16px;
+}
+
+/* =====================================
+   FAQ ANIMATION
+===================================== */
+
+.faq-container details[open]{
+
+    animation:
+    faqOpen .25s ease;
+}
+
+@keyframes faqOpen{
+
+    from{
+
+        opacity:.7;
+
+        transform:translateY(-3px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+    }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media(max-width:768px){
+
+    .treatments-faq{
+
+        padding:70px 20px;
+    }
+
+    .faq-container summary{
+
+        font-size:16px;
+
+        padding:20px;
+    }
+
+    .faq-container details p{
+
+        padding:
+        0 20px 20px 20px;
+    }
+
+}
+.faq-container details{
+
+    border-left:4px solid transparent;
+}
+
+.faq-container details[open]{
+
+    border-left:4px solid #0f6b45;
+}

@@ -1,0 +1,1913 @@
+
+Your screenshot shows three separate issues:
+
+1. Toggle not working
+
+Your toggle code starts with:
+
+const patients =
+document.getElementById("patientVideos");
+
+const doctors =
+document.getElementById("doctorVideos");
+
+if(!patients || !doctors) return;
+
+If either ID is missing, the entire toggle exits silently.
+
+Open DevTools Console and run:
+
+document.getElementById("patientVideos")
+
+and
+
+document.getElementById("doctorVideos")
+
+Both should return actual HTML elements.
+
+If either returns:
+
+null
+
+then the IDs are not where the JS expects them.
+
+2. Check if click handler is firing
+
+Replace your toggle code temporarily with:
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    console.log("Toggle JS loaded");
+
+    const buttons =
+    document.querySelectorAll(".toggle-btn");
+
+    const patients =
+    document.getElementById("patientVideos");
+
+    const doctors =
+    document.getElementById("doctorVideos");
+
+    console.log(buttons);
+    console.log(patients);
+    console.log(doctors);
+
+    buttons.forEach(btn => {
+
+==================================================
+
+✅ Toggle buttons exist
+✅ doctorVideos already has the hidden class
+
+So the HTML is correct.
+
+Now let's test whether the click handler is actually running.
+
+Open Console and click the Doctors button, then run:
+
+document.getElementById("doctorVideos").className
+
+and tell me the result.
+Uploaded an image
+i want to make a doctor profile page like this
+Uploaded an image
+i want to add a view all treatments button at the bottom which takes me to treatments.html page, which we need to create next
+
+That section would benefit from a clear CTA at the bottom. Since you're planning a dedicated treatments.html page, add a button immediately below the treatments grid.
+
+HTML
+
+Place this after </div> of .services-grid and before </section>:
+
+<div class="services-footer">
+
+    <a href="treatments.html"
+       class="view-all-treatments-btn">
+
+        View All Treatments
+
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </a>
+
+</div>
+CSS
+
+Add this at the end of the Services section CSS:
+
+/* ======================================
+   VIEW ALL TREATMENTS BUTTON
+====================================== */
+
+.services-footer{
+
+    text-align:center;
+
+    margin-top:50px;
+}
+
+.view-all-treatments-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+==================================================
+
+
+So the HTML is correct.
+
+Now let's test whether the click handler is actually running.
+
+Open Console and click the Doctors button, then run:
+
+document.getElementById("doctorVideos").className
+
+and tell me the result.
+Uploaded an image
+i want to make a doctor profile page like this
+Uploaded an image
+i want to add a view all treatments button at the bottom which takes me to treatments.html page, which we need to create next
+
+That section would benefit from a clear CTA at the bottom. Since you're planning a dedicated treatments.html page, add a button immediately below the treatments grid.
+
+HTML
+
+Place this after </div> of .services-grid and before </section>:
+
+<div class="services-footer">
+
+    <a href="treatments.html"
+       class="view-all-treatments-btn">
+
+        View All Treatments
+
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </a>
+
+</div>
+CSS
+
+Add this at the end of the Services section CSS:
+
+/* ======================================
+   VIEW ALL TREATMENTS BUTTON
+====================================== */
+
+.services-footer{
+
+    text-align:center;
+
+    margin-top:50px;
+}
+
+.view-all-treatments-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+==================================================
+
+
+and tell me the result.
+Uploaded an image
+i want to make a doctor profile page like this
+Uploaded an image
+i want to add a view all treatments button at the bottom which takes me to treatments.html page, which we need to create next
+
+That section would benefit from a clear CTA at the bottom. Since you're planning a dedicated treatments.html page, add a button immediately below the treatments grid.
+
+HTML
+
+Place this after </div> of .services-grid and before </section>:
+
+<div class="services-footer">
+
+    <a href="treatments.html"
+       class="view-all-treatments-btn">
+
+        View All Treatments
+
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </a>
+
+</div>
+CSS
+
+Add this at the end of the Services section CSS:
+
+/* ======================================
+   VIEW ALL TREATMENTS BUTTON
+====================================== */
+
+.services-footer{
+
+    text-align:center;
+
+    margin-top:50px;
+}
+
+.view-all-treatments-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:16px 34px;
+
+    background:linear-gradient(
+        135deg,
+        #0f6b45,
+        #1c8c5c
+    );
+
+==================================================
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 12px 30px rgba(15,107,69,.25);
+}
+
+.view-all-treatments-btn i{
+
+    transition:.3s ease;
+}
+
+.view-all-treatments-btn:hover i{
+
+    transform:translateX(4px);
+}
+For treatments.html
+
+I recommend making it much more than a simple list. Structure it like:
+
+Hero Section
+↓
+All Treatments Grid
+↓
+Neurological Disorders
+    - Parkinson's Disease
+    - Writer's Cramp
+    - Focal Dystonia
+    - Essential Tremors
+    - Cerebral & Cerebellar Atrophy
+
+General Disorders
+    - Migraine & Vertigo
+    - Kidney Disorders
+    - Skin & Hair Disorders
+    - Psychiatric Disorders
+
+Why Choose Us
+↓
+Appointment CTA
+↓
+Footer
+
+This will:
+
+Improve SEO significantly
+Create an internal linking hub
+Help Google discover all treatment pages
+Improve user navigation
+
+Since you're already creating individual treatment pages, treatments.html should become your main treatment directory page.
+
+yes help me make this list of disease is as follows, categorise as you think best.
+writer's cramp
+parkinson, dystonia,,paralysis, migraine,epilepsy,kidney failure, kidney stone,allergy,psoriasis,eczema,leucoderma,cancer,piles,neuralgia, neuro-psychiatricx diseases, vertigo,arthiritis,alopecia,sinusitis,ashtma, diebetes,liver disorders,thyroid diorders,ovarian cyst, uterine fibroid, fibroadenoma,sexual problems.
+you can make all them clickable boxes, but don't redirect others which page we haven't created. let's make a treatments page for now, we can create indiciual disease page later on.
+
+==================================================
+
+General Disorders
+    - Migraine & Vertigo
+    - Kidney Disorders
+    - Skin & Hair Disorders
+    - Psychiatric Disorders
+
+Why Choose Us
+↓
+Appointment CTA
+↓
+Footer
+
+This will:
+
+Improve SEO significantly
+Create an internal linking hub
+Help Google discover all treatment pages
+Improve user navigation
+
+Since you're already creating individual treatment pages, treatments.html should become your main treatment directory page.
+
+yes help me make this list of disease is as follows, categorise as you think best.
+writer's cramp
+parkinson, dystonia,,paralysis, migraine,epilepsy,kidney failure, kidney stone,allergy,psoriasis,eczema,leucoderma,cancer,piles,neuralgia, neuro-psychiatricx diseases, vertigo,arthiritis,alopecia,sinusitis,ashtma, diebetes,liver disorders,thyroid diorders,ovarian cyst, uterine fibroid, fibroadenoma,sexual problems.
+you can make all them clickable boxes, but don't redirect others which page we haven't created. let's make a treatments page for now, we can create indiciual disease page later on.
+
+For a clinic website, I would organize them into 4 major categories instead of one giant list. It looks cleaner, improves SEO, and helps patients find conditions quickly.
+
+Suggested Structure
+Neurological Disorders
+Writer's Cramp
+Parkinson's Disease
+Dystonia
+Paralysis
+Epilepsy
+Neuralgia
+Migraine
+Vertigo
+Neuro-Psychiatric Disorders
+Uploaded an image
+i want something like an underline or something better to make a gap between footer titles, such as get in touch, useful links etc, to make it look better on the eye, and subtle backgorund which goes with with this color to color the foooter look better 
+Uploaded an image
+anything other than vertical colums is not showing on live server after doing everything
+
+Yes. Right now the footer looks clean, but it still has a fairly flat green appearance. For a modern hospital/clinic website, I'd use a very subtle multi-tone green gradient rather than a dramatic one.
+
+Replace your current footer background:
+
+.main-footer{
+    background:#0f6b45;
+}
+
+with:
+
+.main-footer{
+
+==================================================
+
+    - Psychiatric Disorders
+
+Why Choose Us
+↓
+Appointment CTA
+↓
+Footer
+
+This will:
+
+Improve SEO significantly
+Create an internal linking hub
+Help Google discover all treatment pages
+Improve user navigation
+
+Since you're already creating individual treatment pages, treatments.html should become your main treatment directory page.
+
+yes help me make this list of disease is as follows, categorise as you think best.
+writer's cramp
+parkinson, dystonia,,paralysis, migraine,epilepsy,kidney failure, kidney stone,allergy,psoriasis,eczema,leucoderma,cancer,piles,neuralgia, neuro-psychiatricx diseases, vertigo,arthiritis,alopecia,sinusitis,ashtma, diebetes,liver disorders,thyroid diorders,ovarian cyst, uterine fibroid, fibroadenoma,sexual problems.
+you can make all them clickable boxes, but don't redirect others which page we haven't created. let's make a treatments page for now, we can create indiciual disease page later on.
+
+For a clinic website, I would organize them into 4 major categories instead of one giant list. It looks cleaner, improves SEO, and helps patients find conditions quickly.
+
+Suggested Structure
+Neurological Disorders
+Writer's Cramp
+Parkinson's Disease
+Dystonia
+Paralysis
+Epilepsy
+Neuralgia
+Migraine
+Vertigo
+Neuro-Psychiatric Disorders
+Uploaded an image
+i want something like an underline or something better to make a gap between footer titles, such as get in touch, useful links etc, to make it look better on the eye, and subtle backgorund which goes with with this color to color the foooter look better 
+Uploaded an image
+anything other than vertical colums is not showing on live server after doing everything
+
+Yes. Right now the footer looks clean, but it still has a fairly flat green appearance. For a modern hospital/clinic website, I'd use a very subtle multi-tone green gradient rather than a dramatic one.
+
+Replace your current footer background:
+
+.main-footer{
+    background:#0f6b45;
+}
+
+with:
+
+.main-footer{
+
+    background:
+    linear-gradient(
+        135deg,
+
+==================================================
+
+↓
+Footer
+
+This will:
+
+Improve SEO significantly
+Create an internal linking hub
+Help Google discover all treatment pages
+Improve user navigation
+
+Since you're already creating individual treatment pages, treatments.html should become your main treatment directory page.
+
+yes help me make this list of disease is as follows, categorise as you think best.
+writer's cramp
+parkinson, dystonia,,paralysis, migraine,epilepsy,kidney failure, kidney stone,allergy,psoriasis,eczema,leucoderma,cancer,piles,neuralgia, neuro-psychiatricx diseases, vertigo,arthiritis,alopecia,sinusitis,ashtma, diebetes,liver disorders,thyroid diorders,ovarian cyst, uterine fibroid, fibroadenoma,sexual problems.
+you can make all them clickable boxes, but don't redirect others which page we haven't created. let's make a treatments page for now, we can create indiciual disease page later on.
+
+For a clinic website, I would organize them into 4 major categories instead of one giant list. It looks cleaner, improves SEO, and helps patients find conditions quickly.
+
+Suggested Structure
+Neurological Disorders
+Writer's Cramp
+Parkinson's Disease
+Dystonia
+Paralysis
+Epilepsy
+Neuralgia
+Migraine
+Vertigo
+Neuro-Psychiatric Disorders
+Uploaded an image
+i want something like an underline or something better to make a gap between footer titles, such as get in touch, useful links etc, to make it look better on the eye, and subtle backgorund which goes with with this color to color the foooter look better 
+Uploaded an image
+anything other than vertical colums is not showing on live server after doing everything
+
+Yes. Right now the footer looks clean, but it still has a fairly flat green appearance. For a modern hospital/clinic website, I'd use a very subtle multi-tone green gradient rather than a dramatic one.
+
+Replace your current footer background:
+
+.main-footer{
+    background:#0f6b45;
+}
+
+with:
+
+.main-footer{
+
+    background:
+    linear-gradient(
+        135deg,
+        #15784d 0%,
+        #126c46 35%,
+        #106740 70%,
+        #0d5d39 100%
+    );
+
+==================================================
+
+
+Modern look
+Premium healthcare feel
+Better depth
+Doesn't distract from content
+Matches your green branding perfectly
+
+Looking at your screenshot, I would keep the dot texture, keep the column separators, and only add the gradient + glow layer. That will make the footer look noticeably more expensive without overdesigning it.
+
+these are breakingt he footer layout
+
+That's because your footer already uses:
+
+.main-footer::before
+
+for the dot texture (or another effect), and when you added another ::before or ::after, one pseudo-element overwrote the other. Also, large absolutely-positioned radial gradients can sometimes create overflow and affect layout calculations.
+
+Instead of adding pseudo-elements, use a multi-layer background directly on .main-footer.
+
+Replace only the background line with this:
+
+.main-footer {
+
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(255,255,255,0.04) 0%,
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #16784e 0%,
+      #126c46 40%,
+      #106740 100%
+    );
+
+}
+
+Or an even more subtle version:
+
+.main-footer {
+
+  background:
+    linear-gradient(
+      135deg,
+      #16784e 0%,
+      #136d46 50%,
+      #0f6b45 100%
+    );
+
+}
+
+This cannot break the layout because it doesn't introduce any new positioned elements.
+
+Another thing I noticed
+
+==================================================
+
+A dark emerald green gradient overlay on the left side so the text is crisp and readable while the right side remains brighter.
+A breadcrumb at the top:
+Home → Contact Us
+A large heading:
+Contact Dr. Shukla's Sanjeevani Homoeopathy
+A short supporting paragraph.
+Two prominent buttons:
+📞 Call Now
+💬 WhatsApp
+On the right side, a small circular portrait of Dr. Jitendra Shukla with a subtle white border and soft shadow, giving it a modern hospital-website look.
+
+I can generate that hero banner for you.
+
+One thing I need first: since the banner will include a real person (Dr. Jitendra Shukla), please upload a good-quality portrait of him in this conversation (preferably front-facing, waist-up or headshot). I can't accurately generate or edit an image of a real person without a reference photo provided in the current chat.
+
+Once you upload the photo, I'll create a polished hero banner that matches the rest of your website's green-and-white branding and is ready to use.
+
+create such image yourself@Create image 
+
+To include a real person (Dr. Jitendra Shukla) in the hero banner, I need a reference photo uploaded in this conversation. I can't accurately generate or invent the appearance of a real individual.
+
+Please upload a clear portrait of Dr. Jitendra Shukla (preferably head-and-shoulders or waist-up), and I'll create a premium website hero banner featuring:
+
+Soft homeopathy-themed background (green leaves, homeopathic globules, clean clinical aesthetic)
+Elegant emerald gradient overlay on the left
+Home → Contact Us breadcrumb
+Large headline: Contact Dr. Shukla's Sanjeevani Homoeopathy
+Supporting text
+Green Call Now button
+WhatsApp button
+A professionally integrated circular portrait of Dr. Shukla on the right with a subtle white border and soft shadow
+Uploaded an image
+it looks like this, fix it
+Uploaded an image
+correct the alignment of texts on left side
+Uploaded a file
+this is contact.css correct ecerything from points 1 to 10 and anything else you find as well, and give me corrected code which i can cpy paste
+Uploaded a file
+this is contact.css file, correct it entirely
+Uploaded a file
+correct this entirely
+
+Excellent. This is the last conversion section before the footer. Its job is simple:
+
+Convince visitors to contact the clinic before they leave the page.
+
+Rather than a plain green strip, we'll build something that feels like a premium private hospital.
+
+PHASE 9 — FINAL CALL TO ACTION
+
+Place this after the FAQ section and before the footer.
+
+HTML
+<!-- =====================================================
+     FINAL CTA
+
+==================================================
+
+Home → Contact Us
+A large heading:
+Contact Dr. Shukla's Sanjeevani Homoeopathy
+A short supporting paragraph.
+Two prominent buttons:
+📞 Call Now
+💬 WhatsApp
+On the right side, a small circular portrait of Dr. Jitendra Shukla with a subtle white border and soft shadow, giving it a modern hospital-website look.
+
+I can generate that hero banner for you.
+
+One thing I need first: since the banner will include a real person (Dr. Jitendra Shukla), please upload a good-quality portrait of him in this conversation (preferably front-facing, waist-up or headshot). I can't accurately generate or edit an image of a real person without a reference photo provided in the current chat.
+
+Once you upload the photo, I'll create a polished hero banner that matches the rest of your website's green-and-white branding and is ready to use.
+
+create such image yourself@Create image 
+
+To include a real person (Dr. Jitendra Shukla) in the hero banner, I need a reference photo uploaded in this conversation. I can't accurately generate or invent the appearance of a real individual.
+
+Please upload a clear portrait of Dr. Jitendra Shukla (preferably head-and-shoulders or waist-up), and I'll create a premium website hero banner featuring:
+
+Soft homeopathy-themed background (green leaves, homeopathic globules, clean clinical aesthetic)
+Elegant emerald gradient overlay on the left
+Home → Contact Us breadcrumb
+Large headline: Contact Dr. Shukla's Sanjeevani Homoeopathy
+Supporting text
+Green Call Now button
+WhatsApp button
+A professionally integrated circular portrait of Dr. Shukla on the right with a subtle white border and soft shadow
+Uploaded an image
+it looks like this, fix it
+Uploaded an image
+correct the alignment of texts on left side
+Uploaded a file
+this is contact.css correct ecerything from points 1 to 10 and anything else you find as well, and give me corrected code which i can cpy paste
+Uploaded a file
+this is contact.css file, correct it entirely
+Uploaded a file
+correct this entirely
+
+Excellent. This is the last conversion section before the footer. Its job is simple:
+
+Convince visitors to contact the clinic before they leave the page.
+
+Rather than a plain green strip, we'll build something that feels like a premium private hospital.
+
+PHASE 9 — FINAL CALL TO ACTION
+
+Place this after the FAQ section and before the footer.
+
+HTML
+<!-- =====================================================
+     FINAL CTA
+===================================================== -->
+
+
+==================================================
+
+Two prominent buttons:
+📞 Call Now
+💬 WhatsApp
+On the right side, a small circular portrait of Dr. Jitendra Shukla with a subtle white border and soft shadow, giving it a modern hospital-website look.
+
+I can generate that hero banner for you.
+
+One thing I need first: since the banner will include a real person (Dr. Jitendra Shukla), please upload a good-quality portrait of him in this conversation (preferably front-facing, waist-up or headshot). I can't accurately generate or edit an image of a real person without a reference photo provided in the current chat.
+
+Once you upload the photo, I'll create a polished hero banner that matches the rest of your website's green-and-white branding and is ready to use.
+
+create such image yourself@Create image 
+
+To include a real person (Dr. Jitendra Shukla) in the hero banner, I need a reference photo uploaded in this conversation. I can't accurately generate or invent the appearance of a real individual.
+
+Please upload a clear portrait of Dr. Jitendra Shukla (preferably head-and-shoulders or waist-up), and I'll create a premium website hero banner featuring:
+
+Soft homeopathy-themed background (green leaves, homeopathic globules, clean clinical aesthetic)
+Elegant emerald gradient overlay on the left
+Home → Contact Us breadcrumb
+Large headline: Contact Dr. Shukla's Sanjeevani Homoeopathy
+Supporting text
+Green Call Now button
+WhatsApp button
+A professionally integrated circular portrait of Dr. Shukla on the right with a subtle white border and soft shadow
+Uploaded an image
+it looks like this, fix it
+Uploaded an image
+correct the alignment of texts on left side
+Uploaded a file
+this is contact.css correct ecerything from points 1 to 10 and anything else you find as well, and give me corrected code which i can cpy paste
+Uploaded a file
+this is contact.css file, correct it entirely
+Uploaded a file
+correct this entirely
+
+Excellent. This is the last conversion section before the footer. Its job is simple:
+
+Convince visitors to contact the clinic before they leave the page.
+
+Rather than a plain green strip, we'll build something that feels like a premium private hospital.
+
+PHASE 9 — FINAL CALL TO ACTION
+
+Place this after the FAQ section and before the footer.
+
+HTML
+<!-- =====================================================
+     FINAL CTA
+===================================================== -->
+
+<section class="final-cta">
+
+    <div class="cta-pattern"></div>
+
+
+==================================================
+
+        transform:scale(1.35);
+
+        opacity:0;
+
+    }
+
+}
+
+.video-card:hover .play-btn i{
+
+    transform:scale(1.12);
+
+}
+2. Duration Badge
+Sat, Jul 18 at 9:44 PM
+before replacing html code, i want you to create 5 images relevant to the current 5 heros. code is givenbelow:
+    <div class="slide active"
+         style="background-image:url('images/Consultation.webp')">
+        <div class="hero-content">
+            <h1>Natural, Trusted & Personalized Homeopathic Care</h1>
+            <p>
+                Personalised, root-cause-based homoeopathic treatment
+                for chronic and acute conditions.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Book Appointment
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-2.jpg')">
+        <div class="hero-content">
+            <h1>Specialized Neurological & Movement Disorder Care</h1>
+            <p>
+                Specialised treatment for Parkinson's Disease,
+                Writer's Cramp, Tremors and Dystonia.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Consult Now
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-3.jpg')">
+        <div class="hero-content">
+            <h1>Safe. Gentle. Effective.</h1>
+            <p>
+                Homeopathic treatment tailored specifically to
+                your individual health condition.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Get Started
+            </a>
+
+==================================================
+
+
+    transform:scale(1.12);
+
+}
+2. Duration Badge
+Sat, Jul 18 at 9:44 PM
+before replacing html code, i want you to create 5 images relevant to the current 5 heros. code is givenbelow:
+    <div class="slide active"
+         style="background-image:url('images/Consultation.webp')">
+        <div class="hero-content">
+            <h1>Natural, Trusted & Personalized Homeopathic Care</h1>
+            <p>
+                Personalised, root-cause-based homoeopathic treatment
+                for chronic and acute conditions.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Book Appointment
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-2.jpg')">
+        <div class="hero-content">
+            <h1>Specialized Neurological & Movement Disorder Care</h1>
+            <p>
+                Specialised treatment for Parkinson's Disease,
+                Writer's Cramp, Tremors and Dystonia.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Consult Now
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-3.jpg')">
+        <div class="hero-content">
+            <h1>Safe. Gentle. Effective.</h1>
+            <p>
+                Homeopathic treatment tailored specifically to
+                your individual health condition.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Get Started
+            </a>
+        </div>
+    </div>
+<!-- HERO 4 -->
+
+<div class="slide"
+     style="background-image:url('images/Teleconsultation.webp')">
+
+    <div class="hero-content">
+
+
+==================================================
+
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Book Appointment
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-2.jpg')">
+        <div class="hero-content">
+            <h1>Specialized Neurological & Movement Disorder Care</h1>
+            <p>
+                Specialised treatment for Parkinson's Disease,
+                Writer's Cramp, Tremors and Dystonia.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Consult Now
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-3.jpg')">
+        <div class="hero-content">
+            <h1>Safe. Gentle. Effective.</h1>
+            <p>
+                Homeopathic treatment tailored specifically to
+                your individual health condition.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Get Started
+            </a>
+        </div>
+    </div>
+<!-- HERO 4 -->
+
+<div class="slide"
+     style="background-image:url('images/Teleconsultation.webp')">
+
+    <div class="hero-content">
+
+    </div>
+
+</div>
+
+<!-- HERO 5 -->
+
+<div class="slide"
+     style="background-image:url('images/hero-5.jpg')">
+
+    <div class="hero-content">
+
+        <h1>
+            Trusted by 25,000+ Patients Across India
+        </h1>
+
+==================================================
+
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Consult Now
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-3.jpg')">
+        <div class="hero-content">
+            <h1>Safe. Gentle. Effective.</h1>
+            <p>
+                Homeopathic treatment tailored specifically to
+                your individual health condition.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Get Started
+            </a>
+        </div>
+    </div>
+<!-- HERO 4 -->
+
+<div class="slide"
+     style="background-image:url('images/Teleconsultation.webp')">
+
+    <div class="hero-content">
+
+    </div>
+
+</div>
+
+<!-- HERO 5 -->
+
+<div class="slide"
+     style="background-image:url('images/hero-5.jpg')">
+
+    <div class="hero-content">
+
+        <h1>
+            Trusted by 25,000+ Patients Across India
+        </h1>
+
+        <p>
+            Serving patients from major metro cities, rural regions,
+            and remote hilly areas including Jammu & Kashmir and
+            Uttarakhand. Personalized exercise videos and diet charts
+            are provided according to each patient's diagnosis.
+        </p>
+
+        <a href="appointment.html"
+           class="hero-btn">
+
+            Start Your Recovery Journey
+
+        </a>
+
+==================================================
+
+     style="background-image:url('images/hero-5.jpg')">
+
+    <div class="hero-content">
+
+        <h1>
+            Trusted by 25,000+ Patients Across India
+        </h1>
+
+        <p>
+            Serving patients from major metro cities, rural regions,
+            and remote hilly areas including Jammu & Kashmir and
+            Uttarakhand. Personalized exercise videos and diet charts
+            are provided according to each patient's diagnosis.
+        </p>
+
+        <a href="appointment.html"
+           class="hero-btn">
+
+            Start Your Recovery Journey
+
+        </a>
+
+    </div>
+
+</div>
+</section>@Create image 
+Sun, Jul 19 at 8:55 AM
+Uploaded a file
+okay i am sending you entire home.css again, look for any discrepencies and errors you can find to correct
+
+Uploaded an image
+make the hero carousel working on mobile versions as well
+Uploaded a file
+i am sharing my main.css 
+look for any errors in it and correct them 
+
+Uploaded an image
+i want box outline to be darker in tratmewnts, so they look separate.
+and instead of only clicking on arror taking me to the page, i want entire box to take me there
+Uploaded an image
+MAKE THESE DOCTOR CARDS CLICKABLE
+rewrite this entire code and give it to me
+take drjitendra shukla one to drjitendra.html
+Uploaded an image
+remove double arrows from here
+home.css
+/* ===============================
+   SERVICE CARD
+================================ */
+
+.service-card{
+
+    position:relative;
+
+    display:flex;
+
+==================================================
+
+            and remote hilly areas including Jammu & Kashmir and
+            Uttarakhand. Personalized exercise videos and diet charts
+            are provided according to each patient's diagnosis.
+        </p>
+
+        <a href="appointment.html"
+           class="hero-btn">
+
+            Start Your Recovery Journey
+
+        </a>
+
+    </div>
+
+</div>
+</section>@Create image 
+Sun, Jul 19 at 8:55 AM
+Uploaded a file
+okay i am sending you entire home.css again, look for any discrepencies and errors you can find to correct
+
+Uploaded an image
+make the hero carousel working on mobile versions as well
+Uploaded a file
+i am sharing my main.css 
+look for any errors in it and correct them 
+
+Uploaded an image
+i want box outline to be darker in tratmewnts, so they look separate.
+and instead of only clicking on arror taking me to the page, i want entire box to take me there
+Uploaded an image
+MAKE THESE DOCTOR CARDS CLICKABLE
+rewrite this entire code and give it to me
+take drjitendra shukla one to drjitendra.html
+Uploaded an image
+remove double arrows from here
+home.css
+/* ===============================
+   SERVICE CARD
+================================ */
+
+.service-card{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    min-height:140px;
+
+    padding:34px;
+
+    background:#fff;
+
+==================================================
+
+Uploaded a file
+okay i am sending you entire home.css again, look for any discrepencies and errors you can find to correct
+
+Uploaded an image
+make the hero carousel working on mobile versions as well
+Uploaded a file
+i am sharing my main.css 
+look for any errors in it and correct them 
+
+Uploaded an image
+i want box outline to be darker in tratmewnts, so they look separate.
+and instead of only clicking on arror taking me to the page, i want entire box to take me there
+Uploaded an image
+MAKE THESE DOCTOR CARDS CLICKABLE
+rewrite this entire code and give it to me
+take drjitendra shukla one to drjitendra.html
+Uploaded an image
+remove double arrows from here
+home.css
+/* ===============================
+   SERVICE CARD
+================================ */
+
+.service-card{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    min-height:140px;
+
+    padding:34px;
+
+    background:#fff;
+    text-decoration:none;
+
+    color:inherit;
+    border:1.5px solid #DCE7E2;
+
+    border-radius:20px;
+
+    box-shadow:0 8px 24px rgba(0,0,0,.05);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease,
+        border-color .3s ease;
+
+}
+
+.service-card:hover{
+
+==================================================
+
+
+}
+
+/* ===============================
+   REDUCED MOTION SUPPORT
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .service-card,
+  .service-card::after {
+    transition: none;
+  }
+}
+
+
+home.html
+
+<!-- =====================================================
+     TREATMENTS
+===================================================== -->
+
+<section class="services" id="services">
+
+    <h2>Our Treatments</h2>
+
+    <p class="services-subtitle">
+        We provide advanced homoeopathic care for complex neurological,
+        chronic and lifestyle disorders with zero side effects.
+    </p>
+
+    <div class="services-grid">
+
+        <a href="writers_cramp.html"
+           class="service-card"
+           aria-label="Writer's Cramp Treatment">
+
+            <h3>Writer's Cramp</h3>
+
+            <p>
+                Functional hand dystonia causing writing difficulty
+                and tremors.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="parkinsons.html"
+           class="service-card"
+           aria-label="Parkinson's Disease Treatment">
+
+            <h3>Parkinson's Disease</h3>
+
+
+==================================================
+
+<!-- =====================================================
+     TREATMENTS
+===================================================== -->
+
+<section class="services" id="services">
+
+    <h2>Our Treatments</h2>
+
+    <p class="services-subtitle">
+        We provide advanced homoeopathic care for complex neurological,
+        chronic and lifestyle disorders with zero side effects.
+    </p>
+
+    <div class="services-grid">
+
+        <a href="writers_cramp.html"
+           class="service-card"
+           aria-label="Writer's Cramp Treatment">
+
+            <h3>Writer's Cramp</h3>
+
+            <p>
+                Functional hand dystonia causing writing difficulty
+                and tremors.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="parkinsons.html"
+           class="service-card"
+           aria-label="Parkinson's Disease Treatment">
+
+            <h3>Parkinson's Disease</h3>
+
+            <p>
+                Individualised treatment to slow progression
+                and improve quality of life.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="focal_dystonia.html"
+           class="service-card"
+           aria-label="Focal Dystonia Treatment">
+
+            <h3>Focal Dystonia</h3>
+
+
+==================================================
+
+           aria-label="Writer's Cramp Treatment">
+
+            <h3>Writer's Cramp</h3>
+
+            <p>
+                Functional hand dystonia causing writing difficulty
+                and tremors.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="parkinsons.html"
+           class="service-card"
+           aria-label="Parkinson's Disease Treatment">
+
+            <h3>Parkinson's Disease</h3>
+
+            <p>
+                Individualised treatment to slow progression
+                and improve quality of life.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="focal_dystonia.html"
+           class="service-card"
+           aria-label="Focal Dystonia Treatment">
+
+            <h3>Focal Dystonia</h3>
+
+            <p>
+                Abnormal muscle contractions affecting
+                specific body parts.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="tremors.html"
+           class="service-card"
+           aria-label="Essential Tremors Treatment">
+
+            <h3>Essential Tremors</h3>
+
+
+==================================================
+
+           aria-label="Parkinson's Disease Treatment">
+
+            <h3>Parkinson's Disease</h3>
+
+            <p>
+                Individualised treatment to slow progression
+                and improve quality of life.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="focal_dystonia.html"
+           class="service-card"
+           aria-label="Focal Dystonia Treatment">
+
+            <h3>Focal Dystonia</h3>
+
+            <p>
+                Abnormal muscle contractions affecting
+                specific body parts.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="tremors.html"
+           class="service-card"
+           aria-label="Essential Tremors Treatment">
+
+            <h3>Essential Tremors</h3>
+
+            <p>
+                Involuntary rhythmic shaking of hands,
+                head or voice.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="cerebral_cerebellar_atrophy.html"
+           class="service-card"
+           aria-label="Cerebral and Cerebellar Atrophy Treatment">
+
+            <h3>Cerebral &amp; Cerebellar Atrophy</h3>
+
+
+==================================================
+
+           aria-label="Focal Dystonia Treatment">
+
+            <h3>Focal Dystonia</h3>
+
+            <p>
+                Abnormal muscle contractions affecting
+                specific body parts.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="tremors.html"
+           class="service-card"
+           aria-label="Essential Tremors Treatment">
+
+            <h3>Essential Tremors</h3>
+
+            <p>
+                Involuntary rhythmic shaking of hands,
+                head or voice.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="cerebral_cerebellar_atrophy.html"
+           class="service-card"
+           aria-label="Cerebral and Cerebellar Atrophy Treatment">
+
+            <h3>Cerebral &amp; Cerebellar Atrophy</h3>
+
+            <p>
+                Degenerative neurological conditions with
+                balance and memory issues.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="migraine_vertigo.html"
+           class="service-card"
+           aria-label="Migraine and Vertigo Treatment">
+
+            <h3>Migraine &amp; Vertigo</h3>
+
+
+==================================================
+
+           aria-label="Essential Tremors Treatment">
+
+            <h3>Essential Tremors</h3>
+
+            <p>
+                Involuntary rhythmic shaking of hands,
+                head or voice.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="cerebral_cerebellar_atrophy.html"
+           class="service-card"
+           aria-label="Cerebral and Cerebellar Atrophy Treatment">
+
+            <h3>Cerebral &amp; Cerebellar Atrophy</h3>
+
+            <p>
+                Degenerative neurological conditions with
+                balance and memory issues.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="migraine_vertigo.html"
+           class="service-card"
+           aria-label="Migraine and Vertigo Treatment">
+
+            <h3>Migraine &amp; Vertigo</h3>
+
+            <p>
+                Chronic headaches, dizziness and
+                nerve pain management.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="kidney_disorders.html"
+           class="service-card"
+           aria-label="Kidney Disorders Treatment">
+
+            <h3>Kidney Disorders</h3>
+
+
+==================================================
+
+           aria-label="Cerebral and Cerebellar Atrophy Treatment">
+
+            <h3>Cerebral &amp; Cerebellar Atrophy</h3>
+
+            <p>
+                Degenerative neurological conditions with
+                balance and memory issues.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="migraine_vertigo.html"
+           class="service-card"
+           aria-label="Migraine and Vertigo Treatment">
+
+            <h3>Migraine &amp; Vertigo</h3>
+
+            <p>
+                Chronic headaches, dizziness and
+                nerve pain management.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="kidney_disorders.html"
+           class="service-card"
+           aria-label="Kidney Disorders Treatment">
+
+            <h3>Kidney Disorders</h3>
+
+            <p>
+                CRF, ARF, UTI and renal functional support.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="skin.html"
+           class="service-card"
+           aria-label="Skin and Hair Disorders Treatment">
+
+            <h3>Skin &amp; Hair Disorders</h3>
+
+            <p>
+
+==================================================
+
+           aria-label="Migraine and Vertigo Treatment">
+
+            <h3>Migraine &amp; Vertigo</h3>
+
+            <p>
+                Chronic headaches, dizziness and
+                nerve pain management.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="kidney_disorders.html"
+           class="service-card"
+           aria-label="Kidney Disorders Treatment">
+
+            <h3>Kidney Disorders</h3>
+
+            <p>
+                CRF, ARF, UTI and renal functional support.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="skin.html"
+           class="service-card"
+           aria-label="Skin and Hair Disorders Treatment">
+
+            <h3>Skin &amp; Hair Disorders</h3>
+
+            <p>
+                Psoriasis, eczema, leucoderma and
+                hair fall treatment.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="psychiatry.html"
+           class="service-card"
+           aria-label="Psychiatric Disorders Treatment">
+
+            <h3>Psychiatric Disorders</h3>
+
+            <p>
+
+==================================================
+
+           class="service-card"
+           aria-label="Kidney Disorders Treatment">
+
+            <h3>Kidney Disorders</h3>
+
+            <p>
+                CRF, ARF, UTI and renal functional support.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="skin.html"
+           class="service-card"
+           aria-label="Skin and Hair Disorders Treatment">
+
+            <h3>Skin &amp; Hair Disorders</h3>
+
+            <p>
+                Psoriasis, eczema, leucoderma and
+                hair fall treatment.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="psychiatry.html"
+           class="service-card"
+           aria-label="Psychiatric Disorders Treatment">
+
+            <h3>Psychiatric Disorders</h3>
+
+            <p>
+                Anxiety, depression, panic disorders
+                and sleep issues.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+    </div>
+
+    <div class="services-footer">
+
+        <a href="treatments.html"
+           class="view-all-treatments-btn">
+
+==================================================
+
+           aria-label="Skin and Hair Disorders Treatment">
+
+            <h3>Skin &amp; Hair Disorders</h3>
+
+            <p>
+                Psoriasis, eczema, leucoderma and
+                hair fall treatment.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="psychiatry.html"
+           class="service-card"
+           aria-label="Psychiatric Disorders Treatment">
+
+            <h3>Psychiatric Disorders</h3>
+
+            <p>
+                Anxiety, depression, panic disorders
+                and sleep issues.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+    </div>
+
+    <div class="services-footer">
+
+        <a href="treatments.html"
+           class="view-all-treatments-btn">
+
+            View All Treatments
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</section>
+Uploaded an image
+Uploaded a file
+boxes are not showing in treatments.html as in home.html, make it so that all these elements are well defined and consistent through all pages
+i ma sharing entire treatments.html, look for nay issues and let me know and correct any issues and give corrected code for it 
+
+Uploaded an image
+Uploaded an image
+
+==================================================
+
+            <p>
+                Anxiety, depression, panic disorders
+                and sleep issues.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+    </div>
+
+    <div class="services-footer">
+
+        <a href="treatments.html"
+           class="view-all-treatments-btn">
+
+            View All Treatments
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</section>
+Uploaded an image
+Uploaded a file
+boxes are not showing in treatments.html as in home.html, make it so that all these elements are well defined and consistent through all pages
+i ma sharing entire treatments.html, look for nay issues and let me know and correct any issues and give corrected code for it 
+
+Uploaded an image
+Uploaded an image
+Uploaded an image
+first fix the alignment of text issue in faq and why choose us and icons not showing in footer issue here before changing anything else
+Uploaded a file
+main.css
+
+
+I've reviewed your main.css thoroughly. Overall, it's a solid production-grade base stylesheet (≈9.5/10).
+
+For your website, I would not rewrite it. Instead, I recommend a few targeted improvements.
+
+✅ Keep As-Is
+
+These sections are well designed:
+
+CSS variables
+Reset
+Body
+Container system
+Button system
+Accessibility
+Utility classes
+
+==================================================
+
+
+        <a href="treatments.html"
+           class="view-all-treatments-btn">
+
+            View All Treatments
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</section>
+Uploaded an image
+Uploaded a file
+boxes are not showing in treatments.html as in home.html, make it so that all these elements are well defined and consistent through all pages
+i ma sharing entire treatments.html, look for nay issues and let me know and correct any issues and give corrected code for it 
+
+Uploaded an image
+Uploaded an image
+Uploaded an image
+first fix the alignment of text issue in faq and why choose us and icons not showing in footer issue here before changing anything else
+Uploaded a file
+main.css
+
+
+I've reviewed your main.css thoroughly. Overall, it's a solid production-grade base stylesheet (≈9.5/10).
+
+For your website, I would not rewrite it. Instead, I recommend a few targeted improvements.
+
+✅ Keep As-Is
+
+These sections are well designed:
+
+CSS variables
+Reset
+Body
+Container system
+Button system
+Accessibility
+Utility classes
+Responsive grids
+Focus-visible states
+Card system
+Shadows
+Radius variables
+Typography using clamp()
+
+No changes needed.
+
+1. Add Better Font Rendering
+
+Immediately after body{} add:
+
+-webkit-font-smoothing: antialiased;
+
+==================================================
+
+        <a href="treatments.html"
+           class="view-all-treatments-btn">
+
+            View All Treatments
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</section>
+Uploaded an image
+Uploaded a file
+boxes are not showing in treatments.html as in home.html, make it so that all these elements are well defined and consistent through all pages
+i ma sharing entire treatments.html, look for nay issues and let me know and correct any issues and give corrected code for it 
+
+Uploaded an image
+Uploaded an image
+Uploaded an image
+first fix the alignment of text issue in faq and why choose us and icons not showing in footer issue here before changing anything else
+Uploaded a file
+main.css
+
+
+I've reviewed your main.css thoroughly. Overall, it's a solid production-grade base stylesheet (≈9.5/10).
+
+For your website, I would not rewrite it. Instead, I recommend a few targeted improvements.
+
+✅ Keep As-Is
+
+These sections are well designed:
+
+CSS variables
+Reset
+Body
+Container system
+Button system
+Accessibility
+Utility classes
+Responsive grids
+Focus-visible states
+Card system
+Shadows
+Radius variables
+Typography using clamp()
+
+No changes needed.
+
+1. Add Better Font Rendering
+
+Immediately after body{} add:
+
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+
+==================================================
+
+
+2. Footer Width
+
+Current
+
+.footer-container{
+
+max-width:1200px;
+
+Replace with
+
+.footer-container{
+
+max-width:var(--container);
+
+You already created that in main.css.
+
+Do the same here
+
+.footer-bottom-inner{
+
+max-width:1200px;
+
+↓
+
+max-width:var(--container);
+3. Footer Links
+
+Current
+
+.footer-col a{
+
+transition:
+color .25s ease,
+padding-left .25s ease;
+
+Instead
+
+.footer-col a{
+
+transition:var(--transition);
+
+Cleaner.
+
+4. Footer Direction Button
+
+Current
+
+transition:.3s ease;
+
+Replace
+
+transition:var(--transition);
+5. Social Icons
+
+
+==================================================

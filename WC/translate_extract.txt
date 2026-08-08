@@ -1,0 +1,1797 @@
+    color:#fff;
+
+    border-radius:50px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    transition:.3s ease;
+}
+
+.view-all-treatments-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 12px 30px rgba(15,107,69,.25);
+}
+
+.view-all-treatments-btn i{
+
+    transition:.3s ease;
+}
+
+.view-all-treatments-btn:hover i{
+
+    transform:translateX(4px);
+}
+For treatments.html
+
+I recommend making it much more than a simple list. Structure it like:
+
+Hero Section
+↓
+All Treatments Grid
+↓
+Neurological Disorders
+    - Parkinson's Disease
+    - Writer's Cramp
+    - Focal Dystonia
+    - Essential Tremors
+    - Cerebral & Cerebellar Atrophy
+
+General Disorders
+    - Migraine & Vertigo
+    - Kidney Disorders
+    - Skin & Hair Disorders
+    - Psychiatric Disorders
+
+Why Choose Us
+↓
+Appointment CTA
+↓
+
+==================================================
+
+.view-all-treatments-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 12px 30px rgba(15,107,69,.25);
+}
+
+.view-all-treatments-btn i{
+
+    transition:.3s ease;
+}
+
+.view-all-treatments-btn:hover i{
+
+    transform:translateX(4px);
+}
+For treatments.html
+
+I recommend making it much more than a simple list. Structure it like:
+
+Hero Section
+↓
+All Treatments Grid
+↓
+Neurological Disorders
+    - Parkinson's Disease
+    - Writer's Cramp
+    - Focal Dystonia
+    - Essential Tremors
+    - Cerebral & Cerebellar Atrophy
+
+General Disorders
+    - Migraine & Vertigo
+    - Kidney Disorders
+    - Skin & Hair Disorders
+    - Psychiatric Disorders
+
+Why Choose Us
+↓
+Appointment CTA
+↓
+Footer
+
+This will:
+
+Improve SEO significantly
+Create an internal linking hub
+Help Google discover all treatment pages
+Improve user navigation
+
+Since you're already creating individual treatment pages, treatments.html should become your main treatment directory page.
+
+yes help me make this list of disease is as follows, categorise as you think best.
+writer's cramp
+
+==================================================
+
+
+}
+
+/* Primary */
+
+.cta-btn.primary{
+
+    background:#ffffff;
+
+    color:#0f6b45;
+
+}
+
+.cta-btn.primary:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 18px 40px rgba(0,0,0,.18);
+
+}
+
+/* WhatsApp */
+
+.cta-btn.whatsapp{
+
+    background:#25D366;
+
+    color:#ffffff;
+
+}
+
+.cta-btn.whatsapp:hover{
+
+    transform:translateY(-4px);
+
+}
+
+/* Outline */
+
+.cta-btn.outline{
+
+    border:2px solid rgba(255,255,255,.7);
+
+    color:#ffffff;
+
+}
+
+.cta-btn.outline:hover{
+
+    background:#ffffff;
+
+    color:#0f6b45;
+
+    transform:translateY(-4px);
+
+==================================================
+
+
+}
+
+/* WhatsApp */
+
+.cta-btn.whatsapp{
+
+    background:#25D366;
+
+    color:#ffffff;
+
+}
+
+.cta-btn.whatsapp:hover{
+
+    transform:translateY(-4px);
+
+}
+
+/* Outline */
+
+.cta-btn.outline{
+
+    border:2px solid rgba(255,255,255,.7);
+
+    color:#ffffff;
+
+}
+
+.cta-btn.outline:hover{
+
+    background:#ffffff;
+
+    color:#0f6b45;
+
+    transform:translateY(-4px);
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+.final-cta{
+
+padding:80px 18px;
+
+}
+
+.final-cta h2{
+
+font-size:36px;
+
+
+==================================================
+
+
+.cta-btn.outline{
+
+    border:2px solid rgba(255,255,255,.7);
+
+    color:#ffffff;
+
+}
+
+.cta-btn.outline:hover{
+
+    background:#ffffff;
+
+    color:#0f6b45;
+
+    transform:translateY(-4px);
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+.final-cta{
+
+padding:80px 18px;
+
+}
+
+.final-cta h2{
+
+font-size:36px;
+
+}
+
+.final-cta p{
+
+font-size:17px;
+
+}
+
+.cta-buttons{
+
+flex-direction:column;
+
+}
+
+.cta-btn{
+
+width:100%;
+
+}
+
+
+==================================================
+
+    border:1.5px solid #DCE7E2;
+
+    border-radius:20px;
+
+    box-shadow:0 8px 24px rgba(0,0,0,.05);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease,
+        border-color .3s ease;
+
+}
+
+.service-card:hover{
+
+    transform:translateY(-6px);
+
+    border-color:var(--green);
+
+    box-shadow:0 18px 40px rgba(15,107,69,.12);
+
+}
+
+/* Title */
+.service-card h3 {
+  color: var(--green-dark);
+  margin-bottom: 10px;
+  font-size: 18px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Text */
+.service-card p {
+  font-size: 14px;
+  color: var(--text-medium);
+  line-height: 1.6;
+  position: relative;
+  z-index: 2;
+}
+
+/* ===============================
+   SERVICE CARD ARROW
+================================ */
+
+.service-card{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+
+==================================================
+
+    font-size:18px;
+
+    color:var(--green-main);
+
+    opacity:.55;
+
+    transition:
+        transform .3s ease,
+        opacity .3s ease,
+        color .3s ease;
+
+}
+
+.service-card:hover::after{
+
+    transform:translateX(8px);
+
+    opacity:1;
+
+    color:var(--green-dark);
+
+}
+
+/* ===============================
+   REDUCED MOTION SUPPORT
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .service-card,
+  .service-card::after {
+    transition: none;
+  }
+}
+
+
+home.html
+
+<!-- =====================================================
+     TREATMENTS
+===================================================== -->
+
+<section class="services" id="services">
+
+    <h2>Our Treatments</h2>
+
+    <p class="services-subtitle">
+        We provide advanced homoeopathic care for complex neurological,
+        chronic and lifestyle disorders with zero side effects.
+    </p>
+
+    <div class="services-grid">
+
+        <a href="writers_cramp.html"
+           class="service-card"
+           aria-label="Writer's Cramp Treatment">
+
+==================================================
+
+
+    background:rgba(23,114,69,.18);
+
+    color:var(--green-dark);
+
+}
+
+Much more elegant.
+
+5. Improve Hover Animation
+
+Current
+
+.hover-lift:hover{
+
+    transform:translateY(-6px);
+
+}
+
+Replace
+
+.hover-lift:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:var(--shadow-md);
+
+}
+6. Add Universal SVG Support
+
+After
+
+img
+
+add
+
+svg{
+
+    display:block;
+
+    max-width:100%;
+
+}
+7. Better Responsive Typography
+
+At the end, replace
+
+h1{
+
+    font-size:clamp(2.3rem,5vw,4rem);
+
+}
+
+h2{
+
+
+==================================================
+
+
+5. Improve Hover Animation
+
+Current
+
+.hover-lift:hover{
+
+    transform:translateY(-6px);
+
+}
+
+Replace
+
+.hover-lift:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:var(--shadow-md);
+
+}
+6. Add Universal SVG Support
+
+After
+
+img
+
+add
+
+svg{
+
+    display:block;
+
+    max-width:100%;
+
+}
+7. Better Responsive Typography
+
+At the end, replace
+
+h1{
+
+    font-size:clamp(2.3rem,5vw,4rem);
+
+}
+
+h2{
+
+    font-size:clamp(1.9rem,4vw,3rem);
+
+}
+
+h3{
+
+    font-size:clamp(1.3rem,3vw,2rem);
+
+
+==================================================
+
+    justify-content:center;
+
+    font-size:15px;
+
+    color:#ffffff;
+
+    margin-right:8px;
+
+    transition:.25s ease;
+}
+
+.info-item:hover .info-icon{
+
+    color:#d4f3e5;
+
+    transform:translateY(-1px);
+}
+.info-item{
+
+    display:flex;
+    align-items:center;
+
+    gap:6px;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    transition:.25s ease;
+}
+
+.info-item:hover{
+
+    color:#d4f3e5;
+}
+
+/* =========================================================
+   HEADER & NAVIGATION
+   ========================================================= */
+.header{
+    position: fixed;
+    top: 44px;
+    left: 0;
+
+    width: 100%;
+    height: 84px;
+
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+
+    padding:0 50px;
+
+    background:#f6f5f2;
+
+
+==================================================
+
+header.header{
+    margin-top:0 !important;
+}
+.hero-slider{
+    margin-top:0 !important;
+    padding-top:0 !important;
+}
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+.logo-link{
+  display:flex;
+  align-items:center;
+  text-decoration:none;
+  transform: translateY(8px);
+}
+
+.logo{
+  height:72px;
+  cursor:pointer;
+  transition:transform .25s ease;
+}
+
+.logo-link:hover .logo{
+  transform:scale(1.03);
+}
+
+/* =========================================================
+   NAVIGATION
+   ========================================================= */
+
+.nav{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:42px;
+    height:100%; transform: translateY(8px);
+}
+
+.nav a{
+    display:flex;
+    align-items:center;
+
+    height:100%;
+
+    color:var(--green-dark);
+
+    font-size:16px;
+
+    font-weight:600;
+
+    position:relative;
+
+    transition:
+
+==================================================
+
+}
+
+.logo-link:hover .logo{
+  transform:scale(1.03);
+}
+
+/* =========================================================
+   NAVIGATION
+   ========================================================= */
+
+.nav{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:42px;
+    height:100%; transform: translateY(8px);
+}
+
+.nav a{
+    display:flex;
+    align-items:center;
+
+    height:100%;
+
+    color:var(--green-dark);
+
+    font-size:16px;
+
+    font-weight:600;
+
+    position:relative;
+
+    transition:
+        color .25s ease,
+        transform .25s ease;
+}
+
+/* Hover */
+
+.nav a:hover{
+    color:#0b5e3c;
+    transform:translateY(-1px);
+}
+
+/* Underline */
+
+.nav a::after{
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:18px;
+
+    width:0;
+
+==================================================
+
+    font-size:16px;
+
+    font-weight:600;
+
+    position:relative;
+
+    transition:
+        color .25s ease,
+        transform .25s ease;
+}
+
+/* Hover */
+
+.nav a:hover{
+    color:#0b5e3c;
+    transform:translateY(-1px);
+}
+
+/* Underline */
+
+.nav a::after{
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:18px;
+
+    width:0;
+    height:3px;
+
+    background:var(--green-dark);
+
+    border-radius:999px;
+
+    transition:width .25s ease;
+}
+
+.nav a:hover::after{
+    width:100%;
+}
+
+/* Active page */
+
+.nav a.active::after{
+    width:100%;
+}
+/* =========================================================
+   GOOGLE TRANSLATE
+   ========================================================= */
+
+.translate-btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+==================================================
+
+    border-radius:999px;
+
+    transition:width .25s ease;
+}
+
+.nav a:hover::after{
+    width:100%;
+}
+
+/* Active page */
+
+.nav a.active::after{
+    width:100%;
+}
+/* =========================================================
+   GOOGLE TRANSLATE
+   ========================================================= */
+
+.translate-btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+
+    min-width:95px;
+    height:38px;
+
+    padding:0 16px;
+
+    border:none;
+    border-radius:999px;
+
+    background:rgba(255,255,255,.15);
+
+    color:#fff;
+
+    font-size:13px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:all .25s ease;
+}
+
+.translate-btn:hover{
+    background:#fff;
+    color:var(--green-dark);
+    transform:translateY(-2px);
+}
+
+.translate-btn.active{
+    background:#ffffff;
+    color:var(--green-dark);
+}
+
+
+==================================================
+
+}
+
+.nav a:hover::after{
+    width:100%;
+}
+
+/* Active page */
+
+.nav a.active::after{
+    width:100%;
+}
+/* =========================================================
+   GOOGLE TRANSLATE
+   ========================================================= */
+
+.translate-btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+
+    min-width:95px;
+    height:38px;
+
+    padding:0 16px;
+
+    border:none;
+    border-radius:999px;
+
+    background:rgba(255,255,255,.15);
+
+    color:#fff;
+
+    font-size:13px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:all .25s ease;
+}
+
+.translate-btn:hover{
+    background:#fff;
+    color:var(--green-dark);
+    transform:translateY(-2px);
+}
+
+.translate-btn.active{
+    background:#ffffff;
+    color:var(--green-dark);
+}
+
+/* Hide Google widget */
+#google_translate_element{
+    display:none !important;
+
+==================================================
+
+    border:none;
+    border-radius:999px;
+
+    background:rgba(255,255,255,.15);
+
+    color:#fff;
+
+    font-size:13px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:all .25s ease;
+}
+
+.translate-btn:hover{
+    background:#fff;
+    color:var(--green-dark);
+    transform:translateY(-2px);
+}
+
+.translate-btn.active{
+    background:#ffffff;
+    color:var(--green-dark);
+}
+
+/* Hide Google widget */
+#google_translate_element{
+    display:none !important;
+}
+
+body{
+    top:0 !important;
+}
+
+iframe.skiptranslate{
+    visibility:hidden !important;
+    height:0 !important;
+}
+
+.goog-te-banner-frame{
+    visibility:hidden !important;
+    height:0 !important;
+}
+/* Hide Google branding */
+.goog-logo-link{
+    display:none !important;
+}
+
+.goog-te-gadget{
+    font-size:0 !important;
+}
+
+/* Remove Google-added spacing */
+body{
+
+==================================================
+
+    background:rgba(255,255,255,.15);
+
+    color:#fff;
+
+    font-size:13px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:all .25s ease;
+}
+
+.translate-btn:hover{
+    background:#fff;
+    color:var(--green-dark);
+    transform:translateY(-2px);
+}
+
+.translate-btn.active{
+    background:#ffffff;
+    color:var(--green-dark);
+}
+
+/* Hide Google widget */
+#google_translate_element{
+    display:none !important;
+}
+
+body{
+    top:0 !important;
+}
+
+iframe.skiptranslate{
+    visibility:hidden !important;
+    height:0 !important;
+}
+
+.goog-te-banner-frame{
+    visibility:hidden !important;
+    height:0 !important;
+}
+/* Hide Google branding */
+.goog-logo-link{
+    display:none !important;
+}
+
+.goog-te-gadget{
+    font-size:0 !important;
+}
+
+/* Remove Google-added spacing */
+body{
+    top:0 !important;
+}
+
+
+==================================================
+
+
+    font-size:13px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:all .25s ease;
+}
+
+.translate-btn:hover{
+    background:#fff;
+    color:var(--green-dark);
+    transform:translateY(-2px);
+}
+
+.translate-btn.active{
+    background:#ffffff;
+    color:var(--green-dark);
+}
+
+/* Hide Google widget */
+#google_translate_element{
+    display:none !important;
+}
+
+body{
+    top:0 !important;
+}
+
+iframe.skiptranslate{
+    visibility:hidden !important;
+    height:0 !important;
+}
+
+.goog-te-banner-frame{
+    visibility:hidden !important;
+    height:0 !important;
+}
+/* Hide Google branding */
+.goog-logo-link{
+    display:none !important;
+}
+
+.goog-te-gadget{
+    font-size:0 !important;
+}
+
+/* Remove Google-added spacing */
+body{
+    top:0 !important;
+}
+
+/* Hide translate tooltip */
+.goog-tooltip{
+    display:none !important;
+
+==================================================
+
+    transition:all .25s ease;
+}
+
+.translate-btn:hover{
+    background:#fff;
+    color:var(--green-dark);
+    transform:translateY(-2px);
+}
+
+.translate-btn.active{
+    background:#ffffff;
+    color:var(--green-dark);
+}
+
+/* Hide Google widget */
+#google_translate_element{
+    display:none !important;
+}
+
+body{
+    top:0 !important;
+}
+
+iframe.skiptranslate{
+    visibility:hidden !important;
+    height:0 !important;
+}
+
+.goog-te-banner-frame{
+    visibility:hidden !important;
+    height:0 !important;
+}
+/* Hide Google branding */
+.goog-logo-link{
+    display:none !important;
+}
+
+.goog-te-gadget{
+    font-size:0 !important;
+}
+
+/* Remove Google-added spacing */
+body{
+    top:0 !important;
+}
+
+/* Hide translate tooltip */
+.goog-tooltip{
+    display:none !important;
+}
+
+.goog-tooltip:hover{
+    display:none !important;
+}
+
+
+==================================================
+
+
+.translate-btn.active{
+    background:#ffffff;
+    color:var(--green-dark);
+}
+
+/* Hide Google widget */
+#google_translate_element{
+    display:none !important;
+}
+
+body{
+    top:0 !important;
+}
+
+iframe.skiptranslate{
+    visibility:hidden !important;
+    height:0 !important;
+}
+
+.goog-te-banner-frame{
+    visibility:hidden !important;
+    height:0 !important;
+}
+/* Hide Google branding */
+.goog-logo-link{
+    display:none !important;
+}
+
+.goog-te-gadget{
+    font-size:0 !important;
+}
+
+/* Remove Google-added spacing */
+body{
+    top:0 !important;
+}
+
+/* Hide translate tooltip */
+.goog-tooltip{
+    display:none !important;
+}
+
+.goog-tooltip:hover{
+    display:none !important;
+}
+
+.goog-text-highlight{
+    background:none !important;
+    box-shadow:none !important;
+}
+
+/* Hide popup frame */
+iframe.goog-te-banner-frame{
+    display:none !important;
+
+==================================================
+
+}
+/* Hide Google branding */
+.goog-logo-link{
+    display:none !important;
+}
+
+.goog-te-gadget{
+    font-size:0 !important;
+}
+
+/* Remove Google-added spacing */
+body{
+    top:0 !important;
+}
+
+/* Hide translate tooltip */
+.goog-tooltip{
+    display:none !important;
+}
+
+.goog-tooltip:hover{
+    display:none !important;
+}
+
+.goog-text-highlight{
+    background:none !important;
+    box-shadow:none !important;
+}
+
+/* Hide popup frame */
+iframe.goog-te-banner-frame{
+    display:none !important;
+}
+/* =========================================================
+   APPOINTMENT BUTTON
+   ========================================================= */
+
+.top-cta{
+  background:#ef4444;
+
+  color:#fff !important;
+
+  padding:12px 24px;
+
+  border-radius:6px;
+
+  font-weight:700;
+
+  transition:all .25s ease;
+}
+
+.top-cta:hover{
+  background:#dc2626;
+
+  transform:translateY(-2px);
+
+==================================================
+
+
+  color:#fff !important;
+
+  padding:12px 24px;
+
+  border-radius:6px;
+
+  font-weight:700;
+
+  transition:all .25s ease;
+}
+
+.top-cta:hover{
+  background:#dc2626;
+
+  transform:translateY(-2px);
+}
+
+/* Remove underline from CTA button */
+
+.top-cta::after{
+  display:none;
+}
+/* =========================================
+   TABLET HEADER FIX
+========================================= */
+
+@media (min-width:768px) and (max-width:1024px) and (orientation:portrait) {
+
+  :root{
+    --top-bar-height:52px;
+    --main-header-height:80px;
+    --fixed-header-total:
+      calc(var(--top-bar-height) + var(--main-header-height));
+  }
+
+}
+
+@media (min-width:768px) and (max-width:1024px) and (orientation:landscape) {
+
+  :root{
+    --top-bar-height:56px;
+    --main-header-height:92px;
+    --fixed-header-total:
+      calc(var(--top-bar-height) + var(--main-header-height));
+  }
+
+}
+
+/* =========================================
+   MOBILE HEADER
+========================================= */
+
+@media (max-width:700px){
+
+
+==================================================
+
+
+Small improvement.
+
+✅ 10. Add
+
+Inside
+
+.header{
+
+add
+
+backdrop-filter:blur(8px);
+
+Looks more premium.
+
+✅ 11. Google Translate Cleanup
+
+Instead of
+
+iframe.skiptranslate{
+
+use
+
+iframe.skiptranslate,
+.goog-te-banner-frame.skiptranslate{
+
+More reliable.
+
+✅ 12. Remove
+
+This block
+
+.hero-slider{
+
+    margin-top:0 !important;
+
+    padding-top:0 !important;
+
+}
+
+should not be in header.css.
+
+Hero belongs in home.css.
+
+Delete it.
+
+✅ 13. Add
+
+At the end
+
+.header{
+
+    transition:
+        background .3s ease,
+        box-shadow .3s ease;
+
+==================================================
+
+
+Inside
+
+.header{
+
+add
+
+backdrop-filter:blur(8px);
+
+Looks more premium.
+
+✅ 11. Google Translate Cleanup
+
+Instead of
+
+iframe.skiptranslate{
+
+use
+
+iframe.skiptranslate,
+.goog-te-banner-frame.skiptranslate{
+
+More reliable.
+
+✅ 12. Remove
+
+This block
+
+.hero-slider{
+
+    margin-top:0 !important;
+
+    padding-top:0 !important;
+
+}
+
+should not be in header.css.
+
+Hero belongs in home.css.
+
+Delete it.
+
+✅ 13. Add
+
+At the end
+
+.header{
+
+    transition:
+        background .3s ease,
+        box-shadow .3s ease;
+
+}
+
+Useful if later you add a sticky header effect.
+
+==================================================
+
+
+add
+
+backdrop-filter:blur(8px);
+
+Looks more premium.
+
+✅ 11. Google Translate Cleanup
+
+Instead of
+
+iframe.skiptranslate{
+
+use
+
+iframe.skiptranslate,
+.goog-te-banner-frame.skiptranslate{
+
+More reliable.
+
+✅ 12. Remove
+
+This block
+
+.hero-slider{
+
+    margin-top:0 !important;
+
+    padding-top:0 !important;
+
+}
+
+should not be in header.css.
+
+Hero belongs in home.css.
+
+Delete it.
+
+✅ 13. Add
+
+At the end
+
+.header{
+
+    transition:
+        background .3s ease,
+        box-shadow .3s ease;
+
+}
+
+Useful if later you add a sticky header effect.
+
+✅ 14. Mobile
+
+Instead of
+
+==================================================
+
+add
+
+backdrop-filter:blur(8px);
+
+Looks more premium.
+
+✅ 11. Google Translate Cleanup
+
+Instead of
+
+iframe.skiptranslate{
+
+use
+
+iframe.skiptranslate,
+.goog-te-banner-frame.skiptranslate{
+
+More reliable.
+
+✅ 12. Remove
+
+This block
+
+.hero-slider{
+
+    margin-top:0 !important;
+
+    padding-top:0 !important;
+
+}
+
+should not be in header.css.
+
+Hero belongs in home.css.
+
+Delete it.
+
+✅ 13. Add
+
+At the end
+
+.header{
+
+    transition:
+        background .3s ease,
+        box-shadow .3s ease;
+
+}
+
+Useful if later you add a sticky header effect.
+
+✅ 14. Mobile
+
+Instead of
+
+
+==================================================
+
+
+font-weight:600;
+
+border-radius:999px;
+
+transition:.3s ease;
+ 
+
+}
+
+.footer-direction-btn:hover{
+
+ 
+background:#9adfbd;
+
+transform:translateY(-2px);
+
+box-shadow:
+0 10px 22px rgba(0,0,0,.25);
+ 
+
+}
+
+/* =====================================
+SOCIAL ICONS
+===================================== */
+
+.footer-social{
+
+ 
+display:flex;
+
+gap:12px;
+
+margin-top:15px;
+ 
+
+}
+
+.footer-social a{
+
+ 
+width:40px;
+height:40px;
+
+border-radius:50%;
+
+display:flex;
+
+align-items:center;
+justify-content:center;
+
+background:
+rgba(255,255,255,.12);
+
+
+==================================================
+
+color:#fff;
+
+transition:.3s ease;
+ 
+
+}
+
+.footer-social a:hover{
+
+ 
+background:#fff;
+
+color:#0f6b45;
+
+transform:
+translateY(-4px);
+ 
+
+}
+
+/* =====================================
+FOOTER BOTTOM
+===================================== */
+
+.footer-bottom{
+
+ 
+background:
+linear-gradient(
+    180deg,
+    rgba(0,0,0,.08),
+    rgba(0,0,0,.18)
+);
+
+border-top:
+1px solid rgba(255,255,255,.08);
+
+padding:12px 0;
+ 
+
+}
+
+.footer-bottom-inner{
+
+ 
+max-width:1200px;
+
+margin:auto;
+
+padding:0 20px;
+
+display:grid;
+
+grid-template-columns:auto 1fr auto;
+
+
+==================================================
+
+
+flex-direction:column;
+
+align-items:center;
+
+cursor:pointer;
+
+transition:.3s ease;
+ 
+
+}
+
+#backToTop:hover{
+
+ 
+transform:translateY(-3px);
+ 
+
+}
+
+#backToTop .arrow{
+
+ 
+font-size:22px;
+ 
+
+}
+
+#backToTop .label{
+
+ 
+font-size:11px;
+ 
+
+}
+
+/* =====================================
+COPYRIGHT
+===================================== */
+
+.footer-copy{
+
+ 
+text-align:center;
+
+color:#d8eee3;
+
+font-size:13px;
+ 
+
+}
+
+/* =====================================
+ACCORDION
+===================================== */
+
+==================================================
+
+padding:10px 12px;
+
+Better
+
+padding:12px;
+
+Symmetrical spacing.
+
+14. Improve Hover
+
+Current
+
+.footer-social a:hover{
+
+transform:
+translateY(-4px);
+
+}
+
+I'd use
+
+transform:
+translateY(-4px)
+scale(1.06);
+
+Much nicer.
+
+15. Better Footer Bottom
+
+Instead of
+
+padding:12px 0;
+
+I'd use
+
+padding:16px 0;
+
+Gives the copyright line a little more breathing room.
+
+16. Mobile Accordion Animation
+
+Instead of
+
+max-height:500px;
+
+Use
+
+max-height:800px;
+
+Some columns have many links and could get clipped.
+
+17. WhatsApp Button
+
+Add
+
+
+==================================================
+
+
+14. Improve Hover
+
+Current
+
+.footer-social a:hover{
+
+transform:
+translateY(-4px);
+
+}
+
+I'd use
+
+transform:
+translateY(-4px)
+scale(1.06);
+
+Much nicer.
+
+15. Better Footer Bottom
+
+Instead of
+
+padding:12px 0;
+
+I'd use
+
+padding:16px 0;
+
+Gives the copyright line a little more breathing room.
+
+16. Mobile Accordion Animation
+
+Instead of
+
+max-height:500px;
+
+Use
+
+max-height:800px;
+
+Some columns have many links and could get clipped.
+
+17. WhatsApp Button
+
+Add
+
+-webkit-tap-highlight-color:transparent;
+
+inside
+
+.whatsapp-float
+
+for a better touch experience.
+
+==================================================

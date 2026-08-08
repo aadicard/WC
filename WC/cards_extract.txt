@@ -1,0 +1,2957 @@
+    );
+
+    color:#fff;
+
+    border-radius:50px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    transition:.3s ease;
+}
+
+.view-all-treatments-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 12px 30px rgba(15,107,69,.25);
+}
+
+.view-all-treatments-btn i{
+
+    transition:.3s ease;
+}
+
+.view-all-treatments-btn:hover i{
+
+    transform:translateX(4px);
+}
+For treatments.html
+
+I recommend making it much more than a simple list. Structure it like:
+
+Hero Section
+↓
+All Treatments Grid
+↓
+Neurological Disorders
+    - Parkinson's Disease
+    - Writer's Cramp
+    - Focal Dystonia
+    - Essential Tremors
+    - Cerebral & Cerebellar Atrophy
+
+General Disorders
+    - Migraine & Vertigo
+    - Kidney Disorders
+    - Skin & Hair Disorders
+    - Psychiatric Disorders
+
+Why Choose Us
+↓
+
+==================================================
+
+}
+
+.view-all-treatments-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 12px 30px rgba(15,107,69,.25);
+}
+
+.view-all-treatments-btn i{
+
+    transition:.3s ease;
+}
+
+.view-all-treatments-btn:hover i{
+
+    transform:translateX(4px);
+}
+For treatments.html
+
+I recommend making it much more than a simple list. Structure it like:
+
+Hero Section
+↓
+All Treatments Grid
+↓
+Neurological Disorders
+    - Parkinson's Disease
+    - Writer's Cramp
+    - Focal Dystonia
+    - Essential Tremors
+    - Cerebral & Cerebellar Atrophy
+
+General Disorders
+    - Migraine & Vertigo
+    - Kidney Disorders
+    - Skin & Hair Disorders
+    - Psychiatric Disorders
+
+Why Choose Us
+↓
+Appointment CTA
+↓
+Footer
+
+This will:
+
+Improve SEO significantly
+Create an internal linking hub
+Help Google discover all treatment pages
+Improve user navigation
+
+Since you're already creating individual treatment pages, treatments.html should become your main treatment directory page.
+
+
+==================================================
+
+Reply within minutes
+
+└────────────┘
+
+┌────────────┐
+📧
+
+Email
+
+drjitendra...
+
+Business Queries
+
+└────────────┘
+
+Hover
+
+Lift
+
+Soft green glow
+
+Appointment Section
+
+Instead of only form
+
+───────────────────────────────
+
+Book Your Appointment
+
+Small description
+
+───────────────────────────────
+
+FORM            GOOGLE MAP
+
+───────────────────────────────
+
+Map
+
+Rounded
+Sun, Jun 28 at 5:08 PM
+Uploaded an image
+i want this image to become a cta which goes to call and a bit thinner with the home>contact thing
+
+I can absolutely design that hero section, and I think it will look much more premium than the current banner.
+
+Here's the concept I'd use:
+
+A soft, elegant homeopathy-themed background (glass homeopathic globules, green leaves, subtle bokeh, clean clinical aesthetic—not a busy stock photo).
+A dark emerald green gradient overlay on the left side so the text is crisp and readable while the right side remains brighter.
+A breadcrumb at the top:
+Home → Contact Us
+A large heading:
+Contact Dr. Shukla's Sanjeevani Homoeopathy
+A short supporting paragraph.
+
+==================================================
+
+
+    transition:.35s;
+
+}
+
+/* Primary */
+
+.cta-btn.primary{
+
+    background:#ffffff;
+
+    color:#0f6b45;
+
+}
+
+.cta-btn.primary:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 18px 40px rgba(0,0,0,.18);
+
+}
+
+/* WhatsApp */
+
+.cta-btn.whatsapp{
+
+    background:#25D366;
+
+    color:#ffffff;
+
+}
+
+.cta-btn.whatsapp:hover{
+
+    transform:translateY(-4px);
+
+}
+
+/* Outline */
+
+.cta-btn.outline{
+
+    border:2px solid rgba(255,255,255,.7);
+
+    color:#ffffff;
+
+}
+
+.cta-btn.outline:hover{
+
+    background:#ffffff;
+
+    color:#0f6b45;
+
+==================================================
+
+    box-shadow:
+    0 18px 40px rgba(0,0,0,.18);
+
+}
+
+/* WhatsApp */
+
+.cta-btn.whatsapp{
+
+    background:#25D366;
+
+    color:#ffffff;
+
+}
+
+.cta-btn.whatsapp:hover{
+
+    transform:translateY(-4px);
+
+}
+
+/* Outline */
+
+.cta-btn.outline{
+
+    border:2px solid rgba(255,255,255,.7);
+
+    color:#ffffff;
+
+}
+
+.cta-btn.outline:hover{
+
+    background:#ffffff;
+
+    color:#0f6b45;
+
+    transform:translateY(-4px);
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+.final-cta{
+
+padding:80px 18px;
+
+}
+
+.final-cta h2{
+
+
+==================================================
+
+
+    transform:translateY(-4px);
+
+}
+
+/* Outline */
+
+.cta-btn.outline{
+
+    border:2px solid rgba(255,255,255,.7);
+
+    color:#ffffff;
+
+}
+
+.cta-btn.outline:hover{
+
+    background:#ffffff;
+
+    color:#0f6b45;
+
+    transform:translateY(-4px);
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+.final-cta{
+
+padding:80px 18px;
+
+}
+
+.final-cta h2{
+
+font-size:36px;
+
+}
+
+.final-cta p{
+
+font-size:17px;
+
+}
+
+.cta-buttons{
+
+flex-direction:column;
+
+}
+
+
+==================================================
+
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    color:var(--text-dark);
+    background:#fff;
+}
+
+That's it.
+
+Don't globally style
+Uploaded an image
+this is not clicking and i want it in landscape
+
+Yes. I would add these refinements—they make the section feel much more premium without changing the layout.
+
+1. Play Button Ripple (Replace your .play-btn i)
+.play-btn i{
+
+    width:72px;
+    height:72px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.94);
+
+    color:var(--green-dark);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:24px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.20);
+
+    transition:.35s ease;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.play-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:88px;
+    height:88px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.22);
+
+==================================================
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    color:var(--text-dark);
+    background:#fff;
+}
+
+That's it.
+
+Don't globally style
+Uploaded an image
+this is not clicking and i want it in landscape
+
+Yes. I would add these refinements—they make the section feel much more premium without changing the layout.
+
+1. Play Button Ripple (Replace your .play-btn i)
+.play-btn i{
+
+    width:72px;
+    height:72px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.94);
+
+    color:var(--green-dark);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:24px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.20);
+
+    transition:.35s ease;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.play-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:88px;
+    height:88px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.22);
+
+
+==================================================
+
+    align-items:center;
+    justify-content:center;
+
+    font-size:24px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.20);
+
+    transition:.35s ease;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.play-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:88px;
+    height:88px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.22);
+
+    animation:playRipple 2.2s infinite;
+
+}
+
+@keyframes playRipple{
+
+    0%{
+
+        transform:scale(.9);
+
+        opacity:.9;
+
+    }
+
+    100%{
+
+        transform:scale(1.35);
+
+        opacity:0;
+
+    }
+
+}
+
+.video-card:hover .play-btn i{
+
+    transform:scale(1.12);
+
+==================================================
+
+
+        opacity:.9;
+
+    }
+
+    100%{
+
+        transform:scale(1.35);
+
+        opacity:0;
+
+    }
+
+}
+
+.video-card:hover .play-btn i{
+
+    transform:scale(1.12);
+
+}
+2. Duration Badge
+Sat, Jul 18 at 9:44 PM
+before replacing html code, i want you to create 5 images relevant to the current 5 heros. code is givenbelow:
+    <div class="slide active"
+         style="background-image:url('images/Consultation.webp')">
+        <div class="hero-content">
+            <h1>Natural, Trusted & Personalized Homeopathic Care</h1>
+            <p>
+                Personalised, root-cause-based homoeopathic treatment
+                for chronic and acute conditions.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Book Appointment
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-2.jpg')">
+        <div class="hero-content">
+            <h1>Specialized Neurological & Movement Disorder Care</h1>
+            <p>
+                Specialised treatment for Parkinson's Disease,
+                Writer's Cramp, Tremors and Dystonia.
+            </p>
+            <a href="appointment.html" class="hero-btn">
+                Consult Now
+            </a>
+        </div>
+    </div>
+
+    <div class="slide"
+         style="background-image:url('images/hero-3.jpg')">
+        <div class="hero-content">
+            <h1>Safe. Gentle. Effective.</h1>
+
+==================================================
+
+
+Uploaded an image
+i want box outline to be darker in tratmewnts, so they look separate.
+and instead of only clicking on arror taking me to the page, i want entire box to take me there
+Uploaded an image
+MAKE THESE DOCTOR CARDS CLICKABLE
+rewrite this entire code and give it to me
+take drjitendra shukla one to drjitendra.html
+Uploaded an image
+remove double arrows from here
+home.css
+/* ===============================
+   SERVICE CARD
+================================ */
+
+.service-card{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    min-height:140px;
+
+    padding:34px;
+
+    background:#fff;
+    text-decoration:none;
+
+    color:inherit;
+    border:1.5px solid #DCE7E2;
+
+    border-radius:20px;
+
+    box-shadow:0 8px 24px rgba(0,0,0,.05);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease,
+        border-color .3s ease;
+
+}
+
+.service-card:hover{
+
+    transform:translateY(-6px);
+
+    border-color:var(--green);
+
+    box-shadow:0 18px 40px rgba(15,107,69,.12);
+
+}
+
+==================================================
+
+
+    color:inherit;
+    border:1.5px solid #DCE7E2;
+
+    border-radius:20px;
+
+    box-shadow:0 8px 24px rgba(0,0,0,.05);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease,
+        border-color .3s ease;
+
+}
+
+.service-card:hover{
+
+    transform:translateY(-6px);
+
+    border-color:var(--green);
+
+    box-shadow:0 18px 40px rgba(15,107,69,.12);
+
+}
+
+/* Title */
+.service-card h3 {
+  color: var(--green-dark);
+  margin-bottom: 10px;
+  font-size: 18px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Text */
+.service-card p {
+  font-size: 14px;
+  color: var(--text-medium);
+  line-height: 1.6;
+  position: relative;
+  z-index: 2;
+}
+
+/* ===============================
+   SERVICE CARD ARROW
+================================ */
+
+.service-card{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+
+==================================================
+
+        border-color .3s ease;
+
+}
+
+.service-card:hover{
+
+    transform:translateY(-6px);
+
+    border-color:var(--green);
+
+    box-shadow:0 18px 40px rgba(15,107,69,.12);
+
+}
+
+/* Title */
+.service-card h3 {
+  color: var(--green-dark);
+  margin-bottom: 10px;
+  font-size: 18px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Text */
+.service-card p {
+  font-size: 14px;
+  color: var(--text-medium);
+  line-height: 1.6;
+  position: relative;
+  z-index: 2;
+}
+
+/* ===============================
+   SERVICE CARD ARROW
+================================ */
+
+.service-card{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+.service-card::after{
+
+    content:"\f061";
+
+==================================================
+
+
+    box-shadow:0 18px 40px rgba(15,107,69,.12);
+
+}
+
+/* Title */
+.service-card h3 {
+  color: var(--green-dark);
+  margin-bottom: 10px;
+  font-size: 18px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Text */
+.service-card p {
+  font-size: 14px;
+  color: var(--text-medium);
+  line-height: 1.6;
+  position: relative;
+  z-index: 2;
+}
+
+/* ===============================
+   SERVICE CARD ARROW
+================================ */
+
+.service-card{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+.service-card::after{
+
+    content:"\f061";
+
+    font-family:"Font Awesome 6 Free";
+
+    font-weight:900;
+
+    position:absolute;
+
+    bottom:24px;
+
+
+==================================================
+
+}
+
+/* Text */
+.service-card p {
+  font-size: 14px;
+  color: var(--text-medium);
+  line-height: 1.6;
+  position: relative;
+  z-index: 2;
+}
+
+/* ===============================
+   SERVICE CARD ARROW
+================================ */
+
+.service-card{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+.service-card::after{
+
+    content:"\f061";
+
+    font-family:"Font Awesome 6 Free";
+
+    font-weight:900;
+
+    position:absolute;
+
+    bottom:24px;
+
+    right:24px;
+
+    font-size:18px;
+
+    color:var(--green-main);
+
+    opacity:.55;
+
+    transition:
+        transform .3s ease,
+        opacity .3s ease,
+        color .3s ease;
+
+==================================================
+
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+.service-card::after{
+
+    content:"\f061";
+
+    font-family:"Font Awesome 6 Free";
+
+    font-weight:900;
+
+    position:absolute;
+
+    bottom:24px;
+
+    right:24px;
+
+    font-size:18px;
+
+    color:var(--green-main);
+
+    opacity:.55;
+
+    transition:
+        transform .3s ease,
+        opacity .3s ease,
+        color .3s ease;
+
+}
+
+.service-card:hover::after{
+
+    transform:translateX(8px);
+
+    opacity:1;
+
+    color:var(--green-dark);
+
+}
+
+/* ===============================
+   REDUCED MOTION SUPPORT
+================================ */
+
+==================================================
+
+    right:24px;
+
+    font-size:18px;
+
+    color:var(--green-main);
+
+    opacity:.55;
+
+    transition:
+        transform .3s ease,
+        opacity .3s ease,
+        color .3s ease;
+
+}
+
+.service-card:hover::after{
+
+    transform:translateX(8px);
+
+    opacity:1;
+
+    color:var(--green-dark);
+
+}
+
+/* ===============================
+   REDUCED MOTION SUPPORT
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .service-card,
+  .service-card::after {
+    transition: none;
+  }
+}
+
+
+home.html
+
+<!-- =====================================================
+     TREATMENTS
+===================================================== -->
+
+<section class="services" id="services">
+
+    <h2>Our Treatments</h2>
+
+    <p class="services-subtitle">
+        We provide advanced homoeopathic care for complex neurological,
+        chronic and lifestyle disorders with zero side effects.
+    </p>
+
+    <div class="services-grid">
+
+        <a href="writers_cramp.html"
+
+==================================================
+
+.service-card:hover::after{
+
+    transform:translateX(8px);
+
+    opacity:1;
+
+    color:var(--green-dark);
+
+}
+
+/* ===============================
+   REDUCED MOTION SUPPORT
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .service-card,
+  .service-card::after {
+    transition: none;
+  }
+}
+
+
+home.html
+
+<!-- =====================================================
+     TREATMENTS
+===================================================== -->
+
+<section class="services" id="services">
+
+    <h2>Our Treatments</h2>
+
+    <p class="services-subtitle">
+        We provide advanced homoeopathic care for complex neurological,
+        chronic and lifestyle disorders with zero side effects.
+    </p>
+
+    <div class="services-grid">
+
+        <a href="writers_cramp.html"
+           class="service-card"
+           aria-label="Writer's Cramp Treatment">
+
+            <h3>Writer's Cramp</h3>
+
+            <p>
+                Functional hand dystonia causing writing difficulty
+                and tremors.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+==================================================
+
+
+    transform:translateX(8px);
+
+    opacity:1;
+
+    color:var(--green-dark);
+
+}
+
+/* ===============================
+   REDUCED MOTION SUPPORT
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .service-card,
+  .service-card::after {
+    transition: none;
+  }
+}
+
+
+home.html
+
+<!-- =====================================================
+     TREATMENTS
+===================================================== -->
+
+<section class="services" id="services">
+
+    <h2>Our Treatments</h2>
+
+    <p class="services-subtitle">
+        We provide advanced homoeopathic care for complex neurological,
+        chronic and lifestyle disorders with zero side effects.
+    </p>
+
+    <div class="services-grid">
+
+        <a href="writers_cramp.html"
+           class="service-card"
+           aria-label="Writer's Cramp Treatment">
+
+            <h3>Writer's Cramp</h3>
+
+            <p>
+                Functional hand dystonia causing writing difficulty
+                and tremors.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+
+==================================================
+
+     TREATMENTS
+===================================================== -->
+
+<section class="services" id="services">
+
+    <h2>Our Treatments</h2>
+
+    <p class="services-subtitle">
+        We provide advanced homoeopathic care for complex neurological,
+        chronic and lifestyle disorders with zero side effects.
+    </p>
+
+    <div class="services-grid">
+
+        <a href="writers_cramp.html"
+           class="service-card"
+           aria-label="Writer's Cramp Treatment">
+
+            <h3>Writer's Cramp</h3>
+
+            <p>
+                Functional hand dystonia causing writing difficulty
+                and tremors.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="parkinsons.html"
+           class="service-card"
+           aria-label="Parkinson's Disease Treatment">
+
+            <h3>Parkinson's Disease</h3>
+
+            <p>
+                Individualised treatment to slow progression
+                and improve quality of life.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="focal_dystonia.html"
+           class="service-card"
+           aria-label="Focal Dystonia Treatment">
+
+            <h3>Focal Dystonia</h3>
+
+            <p>
+
+==================================================
+
+
+            <h3>Writer's Cramp</h3>
+
+            <p>
+                Functional hand dystonia causing writing difficulty
+                and tremors.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="parkinsons.html"
+           class="service-card"
+           aria-label="Parkinson's Disease Treatment">
+
+            <h3>Parkinson's Disease</h3>
+
+            <p>
+                Individualised treatment to slow progression
+                and improve quality of life.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="focal_dystonia.html"
+           class="service-card"
+           aria-label="Focal Dystonia Treatment">
+
+            <h3>Focal Dystonia</h3>
+
+            <p>
+                Abnormal muscle contractions affecting
+                specific body parts.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="tremors.html"
+           class="service-card"
+           aria-label="Essential Tremors Treatment">
+
+            <h3>Essential Tremors</h3>
+
+            <p>
+
+==================================================
+
+
+            <h3>Parkinson's Disease</h3>
+
+            <p>
+                Individualised treatment to slow progression
+                and improve quality of life.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="focal_dystonia.html"
+           class="service-card"
+           aria-label="Focal Dystonia Treatment">
+
+            <h3>Focal Dystonia</h3>
+
+            <p>
+                Abnormal muscle contractions affecting
+                specific body parts.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="tremors.html"
+           class="service-card"
+           aria-label="Essential Tremors Treatment">
+
+            <h3>Essential Tremors</h3>
+
+            <p>
+                Involuntary rhythmic shaking of hands,
+                head or voice.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="cerebral_cerebellar_atrophy.html"
+           class="service-card"
+           aria-label="Cerebral and Cerebellar Atrophy Treatment">
+
+            <h3>Cerebral &amp; Cerebellar Atrophy</h3>
+
+            <p>
+
+==================================================
+
+
+            <h3>Focal Dystonia</h3>
+
+            <p>
+                Abnormal muscle contractions affecting
+                specific body parts.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="tremors.html"
+           class="service-card"
+           aria-label="Essential Tremors Treatment">
+
+            <h3>Essential Tremors</h3>
+
+            <p>
+                Involuntary rhythmic shaking of hands,
+                head or voice.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="cerebral_cerebellar_atrophy.html"
+           class="service-card"
+           aria-label="Cerebral and Cerebellar Atrophy Treatment">
+
+            <h3>Cerebral &amp; Cerebellar Atrophy</h3>
+
+            <p>
+                Degenerative neurological conditions with
+                balance and memory issues.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="migraine_vertigo.html"
+           class="service-card"
+           aria-label="Migraine and Vertigo Treatment">
+
+            <h3>Migraine &amp; Vertigo</h3>
+
+            <p>
+
+==================================================
+
+
+            <h3>Essential Tremors</h3>
+
+            <p>
+                Involuntary rhythmic shaking of hands,
+                head or voice.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="cerebral_cerebellar_atrophy.html"
+           class="service-card"
+           aria-label="Cerebral and Cerebellar Atrophy Treatment">
+
+            <h3>Cerebral &amp; Cerebellar Atrophy</h3>
+
+            <p>
+                Degenerative neurological conditions with
+                balance and memory issues.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="migraine_vertigo.html"
+           class="service-card"
+           aria-label="Migraine and Vertigo Treatment">
+
+            <h3>Migraine &amp; Vertigo</h3>
+
+            <p>
+                Chronic headaches, dizziness and
+                nerve pain management.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="kidney_disorders.html"
+           class="service-card"
+           aria-label="Kidney Disorders Treatment">
+
+            <h3>Kidney Disorders</h3>
+
+            <p>
+
+==================================================
+
+
+            <h3>Cerebral &amp; Cerebellar Atrophy</h3>
+
+            <p>
+                Degenerative neurological conditions with
+                balance and memory issues.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="migraine_vertigo.html"
+           class="service-card"
+           aria-label="Migraine and Vertigo Treatment">
+
+            <h3>Migraine &amp; Vertigo</h3>
+
+            <p>
+                Chronic headaches, dizziness and
+                nerve pain management.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="kidney_disorders.html"
+           class="service-card"
+           aria-label="Kidney Disorders Treatment">
+
+            <h3>Kidney Disorders</h3>
+
+            <p>
+                CRF, ARF, UTI and renal functional support.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="skin.html"
+           class="service-card"
+           aria-label="Skin and Hair Disorders Treatment">
+
+            <h3>Skin &amp; Hair Disorders</h3>
+
+            <p>
+                Psoriasis, eczema, leucoderma and
+
+==================================================
+
+
+            <h3>Migraine &amp; Vertigo</h3>
+
+            <p>
+                Chronic headaches, dizziness and
+                nerve pain management.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="kidney_disorders.html"
+           class="service-card"
+           aria-label="Kidney Disorders Treatment">
+
+            <h3>Kidney Disorders</h3>
+
+            <p>
+                CRF, ARF, UTI and renal functional support.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="skin.html"
+           class="service-card"
+           aria-label="Skin and Hair Disorders Treatment">
+
+            <h3>Skin &amp; Hair Disorders</h3>
+
+            <p>
+                Psoriasis, eczema, leucoderma and
+                hair fall treatment.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="psychiatry.html"
+           class="service-card"
+           aria-label="Psychiatric Disorders Treatment">
+
+            <h3>Psychiatric Disorders</h3>
+
+            <p>
+                Anxiety, depression, panic disorders
+
+==================================================
+
+           aria-label="Kidney Disorders Treatment">
+
+            <h3>Kidney Disorders</h3>
+
+            <p>
+                CRF, ARF, UTI and renal functional support.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="skin.html"
+           class="service-card"
+           aria-label="Skin and Hair Disorders Treatment">
+
+            <h3>Skin &amp; Hair Disorders</h3>
+
+            <p>
+                Psoriasis, eczema, leucoderma and
+                hair fall treatment.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="psychiatry.html"
+           class="service-card"
+           aria-label="Psychiatric Disorders Treatment">
+
+            <h3>Psychiatric Disorders</h3>
+
+            <p>
+                Anxiety, depression, panic disorders
+                and sleep issues.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+    </div>
+
+    <div class="services-footer">
+
+        <a href="treatments.html"
+           class="view-all-treatments-btn">
+
+
+==================================================
+
+
+            <h3>Skin &amp; Hair Disorders</h3>
+
+            <p>
+                Psoriasis, eczema, leucoderma and
+                hair fall treatment.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+        <a href="psychiatry.html"
+           class="service-card"
+           aria-label="Psychiatric Disorders Treatment">
+
+            <h3>Psychiatric Disorders</h3>
+
+            <p>
+                Anxiety, depression, panic disorders
+                and sleep issues.
+            </p>
+
+            <span class="service-arrow">
+                <i class="fa-solid fa-arrow-right"></i>
+            </span>
+
+        </a>
+
+    </div>
+
+    <div class="services-footer">
+
+        <a href="treatments.html"
+           class="view-all-treatments-btn">
+
+            View All Treatments
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</section>
+Uploaded an image
+Uploaded a file
+boxes are not showing in treatments.html as in home.html, make it so that all these elements are well defined and consistent through all pages
+i ma sharing entire treatments.html, look for nay issues and let me know and correct any issues and give corrected code for it 
+
+Uploaded an image
+Uploaded an image
+Uploaded an image
+
+==================================================
+
+
+}
+
+use
+
+::selection{
+
+    background:rgba(23,114,69,.18);
+
+    color:var(--green-dark);
+
+}
+
+Much more elegant.
+
+5. Improve Hover Animation
+
+Current
+
+.hover-lift:hover{
+
+    transform:translateY(-6px);
+
+}
+
+Replace
+
+.hover-lift:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:var(--shadow-md);
+
+}
+6. Add Universal SVG Support
+
+After
+
+img
+
+add
+
+svg{
+
+    display:block;
+
+    max-width:100%;
+
+}
+7. Better Responsive Typography
+
+At the end, replace
+
+h1{
+
+
+==================================================
+
+
+::selection{
+
+    background:rgba(23,114,69,.18);
+
+    color:var(--green-dark);
+
+}
+
+Much more elegant.
+
+5. Improve Hover Animation
+
+Current
+
+.hover-lift:hover{
+
+    transform:translateY(-6px);
+
+}
+
+Replace
+
+.hover-lift:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:var(--shadow-md);
+
+}
+6. Add Universal SVG Support
+
+After
+
+img
+
+add
+
+svg{
+
+    display:block;
+
+    max-width:100%;
+
+}
+7. Better Responsive Typography
+
+At the end, replace
+
+h1{
+
+    font-size:clamp(2.3rem,5vw,4rem);
+
+}
+
+
+==================================================
+
+
+Much more elegant.
+
+5. Improve Hover Animation
+
+Current
+
+.hover-lift:hover{
+
+    transform:translateY(-6px);
+
+}
+
+Replace
+
+.hover-lift:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:var(--shadow-md);
+
+}
+6. Add Universal SVG Support
+
+After
+
+img
+
+add
+
+svg{
+
+    display:block;
+
+    max-width:100%;
+
+}
+7. Better Responsive Typography
+
+At the end, replace
+
+h1{
+
+    font-size:clamp(2.3rem,5vw,4rem);
+
+}
+
+h2{
+
+    font-size:clamp(1.9rem,4vw,3rem);
+
+}
+
+h3{
+
+
+==================================================
+
+    line-height:1.2;
+
+}
+
+h3{
+
+    font-size:clamp(1.35rem,3vw,2rem);
+
+    line-height:1.3;
+
+}
+8. Add Utility for Smooth Scaling
+
+Useful throughout the site.
+
+.scale-hover{
+
+    transition:transform .3s ease;
+
+}
+
+.scale-hover:hover{
+
+    transform:scale(1.03);
+
+}
+9. Improve Button Tap Experience
+
+Inside
+
+.btn{
+
+add
+
+-webkit-tap-highlight-color:transparent;
+
+touch-action:manipulation;
+10. Add Better Mobile Images
+
+At the end
+
+@media(max-width:768px){
+
+    img{
+
+        image-rendering:auto;
+
+    }
+
+}
+11. Remove Duplicate .hidden Definitions
+
+You already have
+
+.hidden{
+
+==================================================
+
+    font-size:clamp(1.35rem,3vw,2rem);
+
+    line-height:1.3;
+
+}
+8. Add Utility for Smooth Scaling
+
+Useful throughout the site.
+
+.scale-hover{
+
+    transition:transform .3s ease;
+
+}
+
+.scale-hover:hover{
+
+    transform:scale(1.03);
+
+}
+9. Improve Button Tap Experience
+
+Inside
+
+.btn{
+
+add
+
+-webkit-tap-highlight-color:transparent;
+
+touch-action:manipulation;
+10. Add Better Mobile Images
+
+At the end
+
+@media(max-width:768px){
+
+    img{
+
+        image-rendering:auto;
+
+    }
+
+}
+11. Remove Duplicate .hidden Definitions
+
+You already have
+
+.hidden{
+
+    display:none !important;
+
+}
+
+If home.css, contact.css, appointment.css, or any other stylesheet also defines .hidden, remove those duplicates and rely only on the one in main.css. This avoids inconsistent behavior.
+
+==================================================
+
+  align-items: center;
+  gap: 18px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 40px;
+}
+
+.top-bar a {
+  color: var(--white);
+  transition: opacity var(--transition-fast);
+}
+
+.top-bar a:hover {
+  opacity: 0.8;
+}
+
+.top-cta {
+  background: #e53935;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: bold;
+}
+.info-icon{
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:15px;
+
+    color:#ffffff;
+
+    margin-right:8px;
+
+    transition:.25s ease;
+}
+
+.info-item:hover .info-icon{
+
+    color:#d4f3e5;
+
+    transform:translateY(-1px);
+}
+.info-item{
+
+    display:flex;
+    align-items:center;
+
+    gap:6px;
+
+    color:#fff;
+
+==================================================
+
+.info-icon{
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:15px;
+
+    color:#ffffff;
+
+    margin-right:8px;
+
+    transition:.25s ease;
+}
+
+.info-item:hover .info-icon{
+
+    color:#d4f3e5;
+
+    transform:translateY(-1px);
+}
+.info-item{
+
+    display:flex;
+    align-items:center;
+
+    gap:6px;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    transition:.25s ease;
+}
+
+.info-item:hover{
+
+    color:#d4f3e5;
+}
+
+/* =========================================================
+   HEADER & NAVIGATION
+   ========================================================= */
+.header{
+    position: fixed;
+    top: 44px;
+    left: 0;
+
+    width: 100%;
+    height: 84px;
+
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+
+
+==================================================
+
+}
+.info-item{
+
+    display:flex;
+    align-items:center;
+
+    gap:6px;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    transition:.25s ease;
+}
+
+.info-item:hover{
+
+    color:#d4f3e5;
+}
+
+/* =========================================================
+   HEADER & NAVIGATION
+   ========================================================= */
+.header{
+    position: fixed;
+    top: 44px;
+    left: 0;
+
+    width: 100%;
+    height: 84px;
+
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+
+    padding:0 50px;
+
+    background:#f6f5f2;
+
+    border-bottom:1px solid rgba(0,0,0,.08);
+
+    box-shadow:0 2px 10px rgba(0,0,0,.05);
+
+    z-index:1000;
+}
+header.header{
+    margin-top:0 !important;
+}
+.hero-slider{
+    margin-top:0 !important;
+    padding-top:0 !important;
+}
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+==================================================
+
+   ========================================================= */
+
+.logo-link{
+  display:flex;
+  align-items:center;
+  text-decoration:none;
+  transform: translateY(8px);
+}
+
+.logo{
+  height:72px;
+  cursor:pointer;
+  transition:transform .25s ease;
+}
+
+.logo-link:hover .logo{
+  transform:scale(1.03);
+}
+
+/* =========================================================
+   NAVIGATION
+   ========================================================= */
+
+.nav{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:42px;
+    height:100%; transform: translateY(8px);
+}
+
+.nav a{
+    display:flex;
+    align-items:center;
+
+    height:100%;
+
+    color:var(--green-dark);
+
+    font-size:16px;
+
+    font-weight:600;
+
+    position:relative;
+
+    transition:
+        color .25s ease,
+        transform .25s ease;
+}
+
+/* Hover */
+
+.nav a:hover{
+    color:#0b5e3c;
+    transform:translateY(-1px);
+
+==================================================
+
+    height:100%;
+
+    color:var(--green-dark);
+
+    font-size:16px;
+
+    font-weight:600;
+
+    position:relative;
+
+    transition:
+        color .25s ease,
+        transform .25s ease;
+}
+
+/* Hover */
+
+.nav a:hover{
+    color:#0b5e3c;
+    transform:translateY(-1px);
+}
+
+/* Underline */
+
+.nav a::after{
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:18px;
+
+    width:0;
+    height:3px;
+
+    background:var(--green-dark);
+
+    border-radius:999px;
+
+    transition:width .25s ease;
+}
+
+.nav a:hover::after{
+    width:100%;
+}
+
+/* Active page */
+
+.nav a.active::after{
+    width:100%;
+}
+/* =========================================================
+   GOOGLE TRANSLATE
+   ========================================================= */
+
+
+==================================================
+
+    color:var(--green-dark);
+
+    font-size:16px;
+
+    font-weight:600;
+
+    position:relative;
+
+    transition:
+        color .25s ease,
+        transform .25s ease;
+}
+
+/* Hover */
+
+.nav a:hover{
+    color:#0b5e3c;
+    transform:translateY(-1px);
+}
+
+/* Underline */
+
+.nav a::after{
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:18px;
+
+    width:0;
+    height:3px;
+
+    background:var(--green-dark);
+
+    border-radius:999px;
+
+    transition:width .25s ease;
+}
+
+.nav a:hover::after{
+    width:100%;
+}
+
+/* Active page */
+
+.nav a.active::after{
+    width:100%;
+}
+/* =========================================================
+   GOOGLE TRANSLATE
+   ========================================================= */
+
+.translate-btn{
+    display:flex;
+
+==================================================
+
+    position:absolute;
+
+    left:0;
+    bottom:18px;
+
+    width:0;
+    height:3px;
+
+    background:var(--green-dark);
+
+    border-radius:999px;
+
+    transition:width .25s ease;
+}
+
+.nav a:hover::after{
+    width:100%;
+}
+
+/* Active page */
+
+.nav a.active::after{
+    width:100%;
+}
+/* =========================================================
+   GOOGLE TRANSLATE
+   ========================================================= */
+
+.translate-btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+
+    min-width:95px;
+    height:38px;
+
+    padding:0 16px;
+
+    border:none;
+    border-radius:999px;
+
+    background:rgba(255,255,255,.15);
+
+    color:#fff;
+
+    font-size:13px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:all .25s ease;
+}
+
+.translate-btn:hover{
+
+==================================================
+
+    border:none;
+    border-radius:999px;
+
+    background:rgba(255,255,255,.15);
+
+    color:#fff;
+
+    font-size:13px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:all .25s ease;
+}
+
+.translate-btn:hover{
+    background:#fff;
+    color:var(--green-dark);
+    transform:translateY(-2px);
+}
+
+.translate-btn.active{
+    background:#ffffff;
+    color:var(--green-dark);
+}
+
+/* Hide Google widget */
+#google_translate_element{
+    display:none !important;
+}
+
+body{
+    top:0 !important;
+}
+
+iframe.skiptranslate{
+    visibility:hidden !important;
+    height:0 !important;
+}
+
+.goog-te-banner-frame{
+    visibility:hidden !important;
+    height:0 !important;
+}
+/* Hide Google branding */
+.goog-logo-link{
+    display:none !important;
+}
+
+.goog-te-gadget{
+    font-size:0 !important;
+}
+
+/* Remove Google-added spacing */
+body{
+
+==================================================
+
+
+.goog-te-gadget{
+    font-size:0 !important;
+}
+
+/* Remove Google-added spacing */
+body{
+    top:0 !important;
+}
+
+/* Hide translate tooltip */
+.goog-tooltip{
+    display:none !important;
+}
+
+.goog-tooltip:hover{
+    display:none !important;
+}
+
+.goog-text-highlight{
+    background:none !important;
+    box-shadow:none !important;
+}
+
+/* Hide popup frame */
+iframe.goog-te-banner-frame{
+    display:none !important;
+}
+/* =========================================================
+   APPOINTMENT BUTTON
+   ========================================================= */
+
+.top-cta{
+  background:#ef4444;
+
+  color:#fff !important;
+
+  padding:12px 24px;
+
+  border-radius:6px;
+
+  font-weight:700;
+
+  transition:all .25s ease;
+}
+
+.top-cta:hover{
+  background:#dc2626;
+
+  transform:translateY(-2px);
+}
+
+/* Remove underline from CTA button */
+
+.top-cta::after{
+
+==================================================
+
+
+.top-cta{
+  background:#ef4444;
+
+  color:#fff !important;
+
+  padding:12px 24px;
+
+  border-radius:6px;
+
+  font-weight:700;
+
+  transition:all .25s ease;
+}
+
+.top-cta:hover{
+  background:#dc2626;
+
+  transform:translateY(-2px);
+}
+
+/* Remove underline from CTA button */
+
+.top-cta::after{
+  display:none;
+}
+/* =========================================
+   TABLET HEADER FIX
+========================================= */
+
+@media (min-width:768px) and (max-width:1024px) and (orientation:portrait) {
+
+  :root{
+    --top-bar-height:52px;
+    --main-header-height:80px;
+    --fixed-header-total:
+      calc(var(--top-bar-height) + var(--main-header-height));
+  }
+
+}
+
+@media (min-width:768px) and (max-width:1024px) and (orientation:landscape) {
+
+  :root{
+    --top-bar-height:56px;
+    --main-header-height:92px;
+    --fixed-header-total:
+      calc(var(--top-bar-height) + var(--main-header-height));
+  }
+
+}
+
+/* =========================================
+   MOBILE HEADER
+========================================= */
+
+==================================================
+
+bottom:0;
+
+width:48px;
+height:3px;
+
+border-radius:999px;
+
+background:
+linear-gradient(
+    90deg,
+    #ffffff,
+    rgba(255,255,255,.25)
+);
+}
+
+.accordion-header:hover{
+color:#dff7ea;
+}
+
+/* =====================================
+TEXT
+===================================== */
+
+.footer-col p{
+color:#e5f3ec;
+margin-bottom:14px;
+}
+
+/* =====================================
+LISTS
+===================================== */
+
+.footer-col ul{
+list-style:none;
+
+padding:0;
+margin:0;
+}
+
+.footer-col ul li{
+
+
+margin-bottom:12px;
+}
+
+/* =====================================
+LINKS
+===================================== */
+
+.footer-col a{
+
+
+color:#ffffff;
+
+text-decoration:none;
+
+==================================================
+
+
+.footer-col a{
+
+
+color:#ffffff;
+
+text-decoration:none;
+
+transition:
+color .25s ease,
+padding-left .25s ease;
+ 
+
+}
+
+.footer-col a:hover{
+
+ 
+color:#c8f0dd;
+
+padding-left:6px;
+ 
+
+}
+
+/* =====================================
+CONTACT LINKS
+===================================== */
+
+.footer-contact a{
+
+ 
+color:#9adfbd;
+
+font-weight:500;
+ 
+
+}
+
+/* =====================================
+GET DIRECTIONS BUTTON
+===================================== */
+
+.footer-direction-btn{
+
+ 
+display:inline-flex;
+
+align-items:center;
+
+gap:8px;
+
+margin:14px 0 18px;
+
+padding:12px 20px;
+
+==================================================
+
+background:#fff;
+
+color:#0f6b45 !important;
+
+font-size:14px;
+
+font-weight:600;
+
+border-radius:999px;
+
+transition:.3s ease;
+ 
+
+}
+
+.footer-direction-btn:hover{
+
+ 
+background:#9adfbd;
+
+transform:translateY(-2px);
+
+box-shadow:
+0 10px 22px rgba(0,0,0,.25);
+ 
+
+}
+
+/* =====================================
+SOCIAL ICONS
+===================================== */
+
+.footer-social{
+
+ 
+display:flex;
+
+gap:12px;
+
+margin-top:15px;
+ 
+
+}
+
+.footer-social a{
+
+ 
+width:40px;
+height:40px;
+
+border-radius:50%;
+
+display:flex;
+
+align-items:center;
+
+==================================================
+
+justify-content:center;
+
+background:
+rgba(255,255,255,.12);
+
+border:
+1px solid rgba(255,255,255,.15);
+
+color:#fff;
+
+transition:.3s ease;
+ 
+
+}
+
+.footer-social a:hover{
+
+ 
+background:#fff;
+
+color:#0f6b45;
+
+transform:
+translateY(-4px);
+ 
+
+}
+
+/* =====================================
+FOOTER BOTTOM
+===================================== */
+
+.footer-bottom{
+
+ 
+background:
+linear-gradient(
+    180deg,
+    rgba(0,0,0,.08),
+    rgba(0,0,0,.18)
+);
+
+border-top:
+1px solid rgba(255,255,255,.08);
+
+padding:12px 0;
+ 
+
+}
+
+.footer-bottom-inner{
+
+ 
+max-width:1200px;
+
+
+==================================================
+
+color:#fff;
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+cursor:pointer;
+
+transition:.3s ease;
+ 
+
+}
+
+#backToTop:hover{
+
+ 
+transform:translateY(-3px);
+ 
+
+}
+
+#backToTop .arrow{
+
+ 
+font-size:22px;
+ 
+
+}
+
+#backToTop .label{
+
+ 
+font-size:11px;
+ 
+
+}
+
+/* =====================================
+COPYRIGHT
+===================================== */
+
+.footer-copy{
+
+ 
+text-align:center;
+
+color:#d8eee3;
+
+font-size:13px;
+ 
+
+}
+
+
+==================================================
+
+  bottom: 20px;
+  width: 56px;
+  height: 56px;
+  background: #25d366;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  z-index: 999;
+  transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+}
+/* ======================================
+   MOBILE STICKY CTA (CALL NOW)
+====================================== */
+
+.mobile-sticky-cta {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+
+  display: none; /* hidden by default */
+  justify-content: center;
+  align-items: center;
+
+  background: #0f6b45;
+  padding: 10px 12px;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.mobile-sticky-cta .cta-call {
+  width: 100%;
+  max-width: 480px;
+
+  background: #ffd400;
+  color: #000;
+  text-align: center;
+
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+
+  padding: 14px 16px;
+  border-radius: 8px;
+
+  display: block;
+}
+
+==================================================
+
+
+since your mobile CTA is already 9999.
+
+13. Mobile CTA
+
+Current
+
+padding:10px 12px;
+
+Better
+
+padding:12px;
+
+Symmetrical spacing.
+
+14. Improve Hover
+
+Current
+
+.footer-social a:hover{
+
+transform:
+translateY(-4px);
+
+}
+
+I'd use
+
+transform:
+translateY(-4px)
+scale(1.06);
+
+Much nicer.
+
+15. Better Footer Bottom
+
+Instead of
+
+padding:12px 0;
+
+I'd use
+
+padding:16px 0;
+
+Gives the copyright line a little more breathing room.
+
+16. Mobile Accordion Animation
+
+Instead of
+
+max-height:500px;
+
+Use
+
+max-height:800px;
+
+==================================================
+
+
+Current
+
+padding:10px 12px;
+
+Better
+
+padding:12px;
+
+Symmetrical spacing.
+
+14. Improve Hover
+
+Current
+
+.footer-social a:hover{
+
+transform:
+translateY(-4px);
+
+}
+
+I'd use
+
+transform:
+translateY(-4px)
+scale(1.06);
+
+Much nicer.
+
+15. Better Footer Bottom
+
+Instead of
+
+padding:12px 0;
+
+I'd use
+
+padding:16px 0;
+
+Gives the copyright line a little more breathing room.
+
+16. Mobile Accordion Animation
+
+Instead of
+
+max-height:500px;
+
+Use
+
+max-height:800px;
+
+Some columns have many links and could get clipped.
+
+17. WhatsApp Button
+
+==================================================
